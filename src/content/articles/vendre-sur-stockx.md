@@ -113,17 +113,19 @@ Comprendre la structure de frais est indispensable avant de fixer un prix. Stock
 | Frais de paiement (Payment Processing) | 3 % | Prix de vente |
 | Frais d'expédition | Variable | Selon pays et catégorie |
 
-La commission de 9 % peut descendre pour les vendeurs à fort volume (programme "Seller Level") : des paliers existent à 8 %, 7 % et moins selon le nombre de ventes réalisées sur une période glissante.
+La commission de 9 % peut descendre pour les vendeurs à fort volume (programme "Seller Level") : StockX applique cinq paliers (9 %, 8,5 %, 8 %, 7,5 % et 7 % au niveau 5), selon le nombre de ventes réalisées sur une période glissante. Les 3 % de frais de paiement, eux, restent inchangés quel que soit le niveau.
 
 ### Exemple de calcul
 
 Pour une paire vendue 200 euros :
 
-- Commission 9 % : 18 euros
+- Commission 9 % (niveau 1) : 18 euros
 - Frais de paiement 3 % : 6 euros
-- Expédition (exemple France) : environ 10 euros
-- **Total frais : ~34 euros**
-- **Montant net perçu : ~166 euros**
+- Expédition vendeur France (tarif de base StockX, article seul) : 7 euros
+- **Total frais : ~31 euros**
+- **Montant net perçu : ~169 euros**
+
+Le tarif d'expédition vendeur grimpe pour les colis plus lourds ou volumineux (sneakers haut de gamme, vêtements multiples). Si vous passez au niveau 5 (7 % de commission), le net remonte à environ 173 euros sur la même vente à 200 €.
 
 <figure style="border:1px solid rgba(10,10,10,0.06);border-radius:16px;overflow:hidden;margin:2rem 0">
   <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
@@ -141,14 +143,14 @@ Pour une paire vendue 200 euros :
         <div style="font-size:13px;color:#3A3A3A;margin-top:0.5rem">6 €</div>
       </div>
       <div style="background:#FAFAFA;border:1px solid rgba(10,10,10,0.06);border-radius:12px;padding:1rem;text-align:center">
-        <div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A">~10 €</div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A">7 €</div>
         <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-top:0.25rem">Expédition</div>
-        <div style="font-size:13px;color:#3A3A3A;margin-top:0.5rem">Selon pays</div>
+        <div style="font-size:13px;color:#3A3A3A;margin-top:0.5rem">France, article seul</div>
       </div>
     </div>
     <div style="background:linear-gradient(135deg,rgba(30,58,138,0.05),rgba(255,107,107,0.05));border:1px solid rgba(30,58,138,0.15);border-radius:12px;padding:1rem;margin-top:0.75rem;display:flex;justify-content:space-between;align-items:center">
       <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Montant net perçu</div>
-      <div style="font-family:'Archivo Black',sans-serif;font-size:22px;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent">~166 €</div>
+      <div style="font-family:'Archivo Black',sans-serif;font-size:22px;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent">~169 €</div>
     </div>
   </div>
 </figure>
@@ -213,7 +215,7 @@ StockX affiche l'historique complet des transactions pour chaque article. Un Ask
 
 ### Surveiller les paliers de commission vendeur
 
-StockX récompense les vendeurs actifs avec des taux de commission réduits. Les paliers "Seller Level" (Level 1, 2, 3, 4) offrent des taux descendant jusqu'à 8 %, 7 % ou moins. Chaque point de commission économisé améliore directement votre marge nette.
+StockX récompense les vendeurs actifs avec des taux de commission réduits. Le programme "Seller Level" compte cinq paliers : 9 % au niveau 1, puis 8,5 %, 8 %, 7,5 % et enfin 7 % au niveau 5. Chaque demi-point de commission économisé améliore directement votre marge nette : sur une vente à 200 €, passer du niveau 1 au niveau 5 vous rapporte 4 € supplémentaires.
 
 ### Vendre en période de forte demande
 
