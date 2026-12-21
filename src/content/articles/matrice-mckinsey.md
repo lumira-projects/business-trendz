@@ -184,7 +184,7 @@ Les implications stratégiques concrètes de la matrice se traduisent dans trois
 - **La roadmap produit** : les DAS en zone verte reçoivent les nouvelles fonctionnalités et les investissements R&D prioritaires ; les DAS en zone rouge entrent en mode maintenance ou exploitation
 - **Le plan marketing** : les priorités de croissance, les marchés cibles et les messages sont définis en fonction de la position sur la matrice ; un DAS en zone rouge ne justifie pas un budget d'acquisition élevé
 
-La matrice McKinsey peut également alimenter d'autres outils stratégiques : une analyse SWOT approfondie par DAS, un plan de développement commercial, une présentation aux investisseurs pour justifier les choix d'allocation du capital, ou encore une roadmap de fusions-acquisitions.
+La matrice McKinsey peut également alimenter d'autres outils stratégiques : une [analyse SWOT](/analyse-swot/) approfondie par DAS, un plan de développement commercial, une présentation aux investisseurs pour justifier les choix d'allocation du capital, ou encore une roadmap de fusions-acquisitions.
 
 ## Matrice McKinsey vs Matrice BCG : Le tableau comparatif pour choisir
 
