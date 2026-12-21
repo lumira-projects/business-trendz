@@ -157,6 +157,8 @@ function checkArticle(slug) {
   for (const phrase of BANNED_PHRASES) {
     if (lower.includes(phrase)) warnings.push(`formulation à éviter : « ${phrase} »`);
   }
+  const claim = lower.match(/(la plupart des|peu de|aucun des|beaucoup de) [^.!?]{0,40}(oublient|ignorent|négligent|n'expliquent|ne disent|omettent|passent sous silence)/);
+  if (claim) warnings.push(`affirmation invérifiable sur les autres : « ${claim[0]} »`);
   if (/^## (Conclusion|En conclusion)\b/m.test(body)) warnings.push('H2 « Conclusion » : préférer « Ce qu\'il faut retenir »');
   const expected = Math.max(1, Math.round(words / 250));
   if (typeof data.readingTime === 'number' && Math.abs(data.readingTime - expected) > Math.max(2, expected * 0.3)) {

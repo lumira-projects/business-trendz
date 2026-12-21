@@ -47,7 +47,7 @@ Rien d'autre n'est nécessaire : l'image hero est générée automatiquement. Si
 4. **Vérification des chiffres** : tout chiffre susceptible d'évoluer (taux, seuils, frais, prix, salaires, barèmes) est vérifié par une recherche web sur une source officielle ou la source primaire (service-public.fr, impots.gouv.fr, URSSAF, INSEE, site officiel de la marque). Citer la source dans le texte avec un lien. Un chiffre qui ne peut pas être vérifié est retiré, jamais estimé.
 5. **Maillage interne**, dans les deux sens :
    - **Sortants** : 2 à 4 liens vers des articles existants réellement liés au sujet, au fil du texte, 1 par section H2 au maximum, avec une ancre descriptive qui nomme le sujet de la page cible : `[ancre descriptive](/slug-existant/)`. Jamais « cliquez ici », « en savoir plus », « ici ». Ne lier qu'à des slugs qui existent dans `src/content/articles/`.
-   - **Entrants** : dans 1 à 2 articles existants qui évoquent le sujet sans le développer, transformer une phrase existante en lien vers le nouvel article (modification minimale : une phrase, pas de réécriture, ne pas toucher au titre ni à `updatedDate`). Si aucun article ne s'y prête, ne rien forcer.
+   - **Entrants** : dans 1 à 2 articles existants qui évoquent le sujet sans le développer, transformer une phrase existante en lien vers le nouvel article (modification minimale : une phrase, pas de réécriture, ne pas toucher au titre ni à `updatedDate`). Si aucun article ne s'y prête, ne rien forcer. Exception : si le paragraphe qui reçoit le lien contient une erreur factuelle avérée (contredite par une source officielle ou par le nouvel article), corriger aussi cette erreur, au plus le paragraphe concerné, et la signaler dans le récapitulatif avec la source.
 6. **Image hero** : générer l'image (voir « Image hero »), puis la regarder avant de continuer.
 7. **Vérification automatique**, sur le nouvel article et sur chaque article modifié pour les liens entrants :
    ```bash
@@ -169,6 +169,8 @@ Les moteurs de recherche et les IA (AI Overviews, ChatGPT, Perplexity) extraient
 
 « Dans cet article », « au fil des prochaines sections », « vous allez découvrir », « pour conclure », « en conclusion », « il est important de noter », « il convient de », « sans aucun doute », « n'hésitez pas », « incontournable », « véritable », et les adverbes de remplissage (« vraiment », « absolument », « tout simplement »). `npm run check` signale les principales.
 
+Pas non plus d'affirmation invérifiable sur ce que font les autres : « la plupart des simulateurs oublient… », « peu de guides expliquent… », « ce que les autres sites ne disent pas… ». Notre angle se montre en le traitant, pas en le revendiquant.
+
 ### Relecture avant publication
 
 Checklist du relecteur (étape 8 du pipeline) :
@@ -176,7 +178,7 @@ Checklist du relecteur (étape 8 du pipeline) :
 - La requête principale est dans le `title`, l'intro répond dès les 2 premières phrases.
 - Chaque chiffre a une source vérifiable citée avec un lien ; aucun chiffre, nom, citation ou avis inventé.
 - Les H2 couvrent ce que couvre le top Google, plus l'angle différenciant.
-- Aucune règle éditoriale enfreinte (tiret cadratin, emoji, H1, formulations interdites, année hors règle evergreen).
+- Aucune règle éditoriale enfreinte (tiret cadratin, emoji, H1, formulations interdites, affirmation sur ce que font les autres, année hors règle evergreen).
 - FAQ et JSON-LD FAQPage identiques (mêmes questions, mêmes réponses).
 - Liens internes pertinents, ancres descriptives ; liens entrants limités à une phrase chacun.
 - `description` de 140 à 160 caractères, avec la requête et une valeur différenciante.
