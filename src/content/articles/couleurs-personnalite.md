@@ -12,9 +12,6 @@ heroImage: "/uploads/2024/07/hugo.primelis_Create_a_realistic_image_of_a_single_
 heroImageAlt: "Couleurs et personnalités : la méthode DISC"
 readingTime: 4
 ---
-
-# **Couleur et personnalité : comment les couleurs révèlent votre caractère**
-
 Avez-vous déjà remarqué comment vous vous entendez plus facilement avec certaines personnes et moins avec d'autres  ? Ou pourquoi certains environnements vous dynamisent tandis que d'autres vous épuisent  ? La réponse pourrait bien résider dans la couleur et la personnalité. L'une des méthodes pour comprendre cette connexion est le modèle DISC, qui attribue à chaque personnalité une couleur spécifique  : rouge, jaune, bleu et vert. Explorons ensemble comment ces couleurs peuvent influencer nos interactions personnelles et professionnelles.
 
 ## **Comprendre le modèle DISC**

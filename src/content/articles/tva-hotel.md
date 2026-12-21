@@ -193,30 +193,6 @@ La TVA est ensuite la différence entre le TTC et le HT calculé. Par exemple, u
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "TVA hôtel en France : taux applicables, récupération et règles 2026",
-  "description": "TVA hôtel en France : taux de 10% sur l'hébergement, quels services passent à 20%, et comment les professionnels récupèrent la TVA. Guide complet 2026.",
-  "datePublished": "2026-06-02",
-  "dateModified": "2026-06-02",
-  "author": {
-    "@type": "Person",
-    "name": "François Aublin"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Business Trendz",
-    "url": "https://business-trendz.com"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://business-trendz.com/articles/tva-hotel"
-  }
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {
