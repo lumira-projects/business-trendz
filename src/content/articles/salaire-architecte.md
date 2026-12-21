@@ -304,7 +304,7 @@ Avec 10 ans d'expérience, un architecte salarié peut prétendre à une fourche
 
 ### Quel est le salaire d'un architecte d'intérieur comparé à un architecte HMONP ?
 
-Ces deux profils ont des formations et des responsabilités différentes. Un architecte d'intérieur (non inscrit à l'Ordre) peut atteindre des revenus comparables à court terme, surtout en libéral avec un TJM élevé. Mais le **plafond de rémunération est structurellement plus bas** : sans HMONP, il n'est pas possible de signer en nom propre, de conduire la maîtrise d'œuvre globale d'un projet ou de devenir associé dans une agence d'architecture au sens strict.
+Ces deux profils ont des formations et des responsabilités différentes. Un [architecte d'intérieur](/salaire-architecte-d-interieur/) (non inscrit à l'Ordre) peut atteindre des revenus comparables à court terme, surtout en libéral avec un TJM élevé. Mais le **plafond de rémunération est structurellement plus bas** : sans HMONP, il n'est pas possible de signer en nom propre, de conduire la maîtrise d'œuvre globale d'un projet ou de devenir associé dans une agence d'architecture au sens strict.
 
 ### Quel TJM peut facturer un architecte freelance ?
 
