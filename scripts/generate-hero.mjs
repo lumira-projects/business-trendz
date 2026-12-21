@@ -1,24 +1,26 @@
 #!/usr/bin/env node
 /**
- * Generate a hero image using Hugging Face Inference API (free tier).
- * Requires: HF_TOKEN env variable (token gratuit sur huggingface.co)
- * Converts to .webp quality 85 and saves in public/uploads/YYYY/MM/[slug].webp
+ * Génère une image hero avec Cloudflare Workers AI (FLUX.2 klein 4B, quota gratuit quotidien).
+ * Écrit public/uploads/YYYY/MM/[slug].webp (webp qualité 85, 1344x768) et affiche la valeur heroImage.
  *
- * Usage:
- *   HF_TOKEN=hf_xxx node scripts/generate-hero.mjs [slug] "[prompt]"
+ * Variables requises dans .env.local :
+ *   CLOUDFLARE_ACCOUNT_ID=...
+ *   CLOUDFLARE_API_TOKEN=...   (token avec la permission « Workers AI »)
  *
- * Ou avec le token dans .env.local :
- *   node scripts/generate-hero.mjs [slug] "[prompt]"
+ * Usage :
+ *   node scripts/generate-hero.mjs [slug] "[prompt en anglais]"
  */
 
-import { createWriteStream, mkdirSync, unlinkSync, existsSync, readFileSync } from 'fs';
+import { mkdirSync, existsSync, readFileSync } from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import sharp from 'sharp';
 
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
-const SITE_ROOT = path.resolve(__dirname, '..');
+const SITE_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const MODEL = '@cf/black-forest-labs/flux-2-klein-4b';
+const WIDTH = 1344;
+const HEIGHT = 768;
 
-// Load .env.local if present
 const envPath = path.join(SITE_ROOT, '.env.local');
 if (existsSync(envPath)) {
   readFileSync(envPath, 'utf8').split('\n').forEach((line) => {
@@ -29,71 +31,51 @@ if (existsSync(envPath)) {
   });
 }
 
-const HF_TOKEN = process.env.HF_TOKEN;
-if (!HF_TOKEN) {
-  console.error('Erreur : HF_TOKEN manquant.');
-  console.error('1. Crée un token gratuit sur https://huggingface.co/settings/tokens');
-  console.error('2. Ajoute HF_TOKEN=hf_xxx dans le fichier .env.local à la racine du site');
+const { CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN } = process.env;
+if (!CLOUDFLARE_ACCOUNT_ID || !CLOUDFLARE_API_TOKEN) {
+  console.error('Erreur : CLOUDFLARE_ACCOUNT_ID et CLOUDFLARE_API_TOKEN doivent être définis dans .env.local');
+  console.error('Token : https://dash.cloudflare.com/profile/api-tokens > Create Token > modèle « Workers AI »');
   process.exit(1);
 }
 
-const [,, slug, ...promptParts] = process.argv;
-const prompt = promptParts.join(' ');
-
+const [, , slug, ...promptParts] = process.argv;
+const prompt = promptParts.join(' ').trim();
 if (!slug || !prompt) {
-  console.error('Usage: node scripts/generate-hero.mjs [slug] "[prompt]"');
+  console.error('Usage : node scripts/generate-hero.mjs [slug] "[prompt]"');
   process.exit(1);
 }
 
-// Target directory
 const now = new Date();
-const year = now.getFullYear();
+const year = String(now.getFullYear());
 const month = String(now.getMonth() + 1).padStart(2, '0');
-const uploadDir = path.join(SITE_ROOT, 'public', 'uploads', String(year), month);
+const uploadDir = path.join(SITE_ROOT, 'public', 'uploads', year, month);
 const webpPath = path.join(uploadDir, `${slug}.webp`);
-const tmpPath = path.join(uploadDir, `${slug}_tmp.bin`);
 
-mkdirSync(uploadDir, { recursive: true });
+console.log(`Génération de l'image pour "${slug}" (${MODEL})...`);
 
-console.log(`Generating image for "${slug}"...`);
-console.log(`Prompt: ${prompt}\n`);
+const form = new FormData();
+form.append('prompt', prompt);
+form.append('width', String(WIDTH));
+form.append('height', String(HEIGHT));
 
-// Call HuggingFace Inference API — FLUX.1-schnell (free, fast)
-// New endpoint since 2025: router.huggingface.co
-const HF_MODEL = 'black-forest-labs/FLUX.1-schnell';
 const response = await fetch(
-  `https://router.huggingface.co/hf-inference/models/${HF_MODEL}`,
-  {
-    method: 'POST',
-    headers: {
-      Authorization: `Bearer ${HF_TOKEN}`,
-      'Content-Type': 'application/json',
-    },
-    body: JSON.stringify({
-      inputs: prompt,
-      parameters: { width: 1344, height: 768 },
-    }),
-  }
+  `https://api.cloudflare.com/client/v4/accounts/${CLOUDFLARE_ACCOUNT_ID}/ai/run/${MODEL}`,
+  { method: 'POST', headers: { Authorization: `Bearer ${CLOUDFLARE_API_TOKEN}` }, body: form }
 );
 
-if (!response.ok) {
-  const err = await response.text();
-  console.error(`HuggingFace error ${response.status}: ${err}`);
+const payload = await response.json().catch(() => null);
+const base64 = payload?.result?.image;
+if (!response.ok || !base64) {
+  console.error(`Erreur Cloudflare ${response.status} : ${JSON.stringify(payload?.errors ?? payload)}`);
+  if (response.status === 429) console.error('Quota gratuit du jour atteint : réessayer après 00:00 UTC.');
   process.exit(1);
 }
 
-// Write binary response to tmp file
-const buffer = Buffer.from(await response.arrayBuffer());
-import { writeFileSync } from 'fs';
-writeFileSync(tmpPath, buffer);
-console.log(`Image téléchargée (${Math.round(buffer.length / 1024)} Ko)`);
+mkdirSync(uploadDir, { recursive: true });
+await sharp(Buffer.from(base64, 'base64'))
+  .resize(WIDTH, HEIGHT, { fit: 'cover' })
+  .webp({ quality: 85 })
+  .toFile(webpPath);
 
-// Convert to webp
-const { default: sharp } = await import('sharp');
-await sharp(tmpPath).webp({ quality: 85 }).toFile(webpPath);
-console.log(`Converti en webp : ${webpPath}`);
-
-unlinkSync(tmpPath);
-
-const heroImagePath = `/uploads/${year}/${month}/${slug}.webp`;
-console.log(`\nheroImage: "${heroImagePath}"`);
+console.log(`Image enregistrée : ${path.relative(SITE_ROOT, webpPath)}`);
+console.log(`\nheroImage: "/uploads/${year}/${month}/${slug}.webp"`);
