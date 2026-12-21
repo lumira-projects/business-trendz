@@ -33,6 +33,7 @@ Rien d'autre n'est nécessaire : l'image hero est générée automatiquement. Si
    grep -h "^title:" src/content/articles/*.md | grep -i "[mot-clé]"
    ```
    Si un article couvre déjà la même intention, **ne pas en créer un second** : s'arrêter et proposer de mettre à jour l'existant.
+   Chercher aussi la ligne de l'article dans Notion (voir « Suivi Notion ») : si elle existe, reprendre son titre (`Page`), son slug (`Chemin`), son mot-clé et ses `Notes` comme brief.
 2. **Rédaction** selon la commande du type.
 3. **Vérification des chiffres** : tout chiffre susceptible d'évoluer (taux, seuils, frais, prix, salaires, barèmes) est vérifié par une recherche web sur une source officielle ou la source primaire (service-public.fr, impots.gouv.fr, URSSAF, INSEE, site officiel de la marque). Citer la source dans le texte avec un lien. Un chiffre qui ne peut pas être vérifié est retiré, jamais estimé.
 4. **Maillage interne** : ajouter 2 à 4 liens vers des articles existants réellement liés au sujet, au fil du texte, avec une ancre descriptive : `[ancre descriptive](/slug-existant/)`. Ne lier qu'à des slugs qui existent dans `src/content/articles/`.
@@ -44,6 +45,33 @@ Rien d'autre n'est nécessaire : l'image hero est générée automatiquement. Si
    ```
    Corriger toutes les erreurs (✗). Les avertissements (!) sont à corriger sauf raison valable.
 7. **Git** : pipeline complet ci-dessous, jusqu'au push sur `main`.
+8. **Mise en ligne** : attendre que `https://business-trendz.com/[slug]/` réponde 200 (déploiement Cloudflare, environ 1 minute).
+9. **Suivi Notion** : mettre à jour la ligne de l'article (voir ci-dessous). Étape obligatoire à chaque publication ou mise à jour d'article.
+
+---
+
+## Suivi Notion
+
+Base « Pages du site » (page Notion business-trendz.com > Structure du site), data source `collection://43caacf2-f10e-812c-9bb1-000ba6f87322`. Une ligne par URL.
+
+**Trouver la ligne** : recherche Notion sur le titre ou le mot-clé, ou requête sur la data source avec `Chemin` = `/[slug]/`. Si aucune ligne n'existe, en créer une.
+
+**Après publication d'un nouvel article**, remplir toutes les colonnes vides de la ligne :
+
+| Colonne | Valeur |
+|---|---|
+| Statut | `Publié` |
+| Lien | `https://business-trendz.com/[slug]/` |
+| Auteur | `François Aublin` ou `Partenariat éditorial` |
+| Mots | nombre de mots du corps (hors HTML et JSON-LD) |
+| Date de publication | date du jour |
+| Dernière mise à jour | date du jour |
+| Page, Chemin, Mot-clé, Type, Format, Intention, Thématique, Topics, Topic principal | à compléter s'ils sont vides, cohérents avec l'article |
+| Notes | compléter si une consigne des notes a été traitée (ex : lien croisé ajouté) |
+
+Laisser `Brouillon` vide pour un article publié, et ne jamais modifier `Volume`, `Tendance YoY (%)`, `Priorité` ni `Source` (données d'entrée).
+
+**Après mise à jour d'un article existant** : `Dernière mise à jour` = date du jour, `Mots` recalculé, `Statut` = `Publié`.
 
 ---
 

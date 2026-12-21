@@ -49,6 +49,6 @@ npm run check -- [slug]
 npm run build
 ```
 
-Corrige tout, puis exécute le pipeline git de `CLAUDE.md` jusqu'au push sur `main`.
+Corrige tout, puis exécute le pipeline git de `CLAUDE.md` jusqu'au push sur `main`. Vérifie que la page répond en ligne, puis mets à jour la ligne de l'article dans Notion (section « Suivi Notion » de `CLAUDE.md`).
 
-Termine par un récapitulatif court : URL `https://business-trendz.com/[slug]/`, titre, nombre de mots, sources principales, liens internes ajoutés.
+Termine par un récapitulatif court : URL `https://business-trendz.com/[slug]/`, titre, nombre de mots, sources principales, liens internes ajoutés, colonnes Notion mises à jour.

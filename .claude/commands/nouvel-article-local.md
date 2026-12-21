@@ -74,6 +74,6 @@ npm run check -- [slug]
 npm run build
 ```
 
-Corrige tout, puis exécute le pipeline git de `CLAUDE.md` jusqu'au push sur `main`.
+Corrige tout, puis exécute le pipeline git de `CLAUDE.md` jusqu'au push sur `main`. Vérifie que la page répond en ligne, puis mets à jour la ligne de l'article dans Notion (section « Suivi Notion » de `CLAUDE.md`).
 
 Termine par un récapitulatif court : URL, nombre d'entreprises retenues, combien viennent du scraping et combien de la recherche web.
