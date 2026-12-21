@@ -7,6 +7,7 @@ pubDate: 2026-05-23T00:00:00.000Z
 updatedDate: 2026-05-24T00:00:00.000Z
 heroImage: /uploads/2026/05/entreprise-informatique-lyon.webp
 heroImageAlt: "Technicien informatique au travail dans les locaux d'une entreprise lyonnaise"
+author: "François Aublin"
 categories:
   - Business
   - Services
@@ -48,7 +49,7 @@ Lyon, deuxième pôle économique de France, concentre une offre dense en servic
         bounds.push([b.lat, b.lng]);
         L.marker([b.lat, b.lng])
           .addTo(map)
-          .bindPopup('<strong>' + b.n + '</strong><br>⭐ ' + b.r + '/5<br><em>' + b.a + '</em>');
+          .bindPopup('<strong>' + b.n + '</strong><br>' + b.r + '/5<br><em>' + b.a + '</em>');
       });
       map.fitBounds(bounds, {padding: [30, 30]});
     };
@@ -65,7 +66,7 @@ Lyon, deuxième pôle économique de France, concentre une offre dense en servic
 })();
 </script>
 
-## 1. Xyldia Informatique Lyon — ⭐ 5,0/5
+## 1. Xyldia Informatique Lyon : 5,0/5
 
 - **Adresse** : 20 Rue Georges Courteline, Lyon
 - **Téléphone** : +33 7 64 38 87 45
@@ -73,9 +74,9 @@ Lyon, deuxième pôle économique de France, concentre une offre dense en servic
 - **Horaires** :
   - Lundi – Dimanche : Ouvert 24h/24
 
-Xyldia Informatique Lyon affiche la note parfaite de 5/5 sur Google Maps, signe d'une satisfaction client exceptionnelle. Cette entreprise se distingue notamment par sa disponibilité en continu — 24h/24 —, ce qui en fait un partenaire idéal pour les structures dont les systèmes ne peuvent se permettre aucune interruption. Elle intervient sur tout type de problématique informatique, de la maintenance préventive au dépannage d'urgence, avec un service personnalisé adapté aux besoins des TPE et PME lyonnaises.
+Xyldia Informatique Lyon affiche la note parfaite de 5/5 sur Google Maps, signe d'une satisfaction client exceptionnelle. Cette entreprise se distingue notamment par sa disponibilité en continu (24h/24), ce qui en fait un partenaire idéal pour les structures dont les systèmes ne peuvent se permettre aucune interruption. Elle intervient sur tout type de problématique informatique, de la maintenance préventive au dépannage d'urgence, avec un service personnalisé adapté aux besoins des TPE et PME lyonnaises.
 
-## 2. N-DATASAVE — ⭐ 4,9/5
+## 2. N-DATASAVE : 4,9/5
 
 - **Adresse** : 55 Boulevard des États-Unis, Lyon
 - **Téléphone** : +33 7 53 53 99 53
@@ -87,7 +88,7 @@ Xyldia Informatique Lyon affiche la note parfaite de 5/5 sur Google Maps, signe 
 
 N-DATASAVE se spécialise dans le dépannage express et la réparation de PC et Mac, aussi bien sur les composants matériels que les problèmes logiciels. Avec une note de 4,9/5, l'entreprise est reconnue pour sa rapidité d'intervention et la qualité de ses diagnostics. Elle s'adresse aux particuliers comme aux professionnels, et couvre l'ensemble des pannes courantes : récupération de données, remplacement de pièces, réinstallation système.
 
-## 3. Exalt Lyon — ⭐ 4,9/5
+## 3. Exalt Lyon : 4,9/5
 
 - **Adresse** : 6 Quai Tilsitt, Lyon
 - **Téléphone** : Non communiqué
@@ -100,7 +101,7 @@ N-DATASAVE se spécialise dans le dépannage express et la réparation de PC et 
 
 Exalt Lyon se positionne sur le conseil et l'ingénierie informatique, avec une approche orientée transformation digitale et accompagnement stratégique. Bien installée dans le quartier de la Presqu'île, cette structure attire des clients souhaitant aller au-delà de la simple maintenance pour repenser leur architecture IT. Sa note de 4,9/5 reflète une relation client soignée et une expertise reconnue dans les projets d'envergure.
 
-## 4. ACTIV Informatique — ⭐ 4,9/5
+## 4. ACTIV Informatique : 4,9/5
 
 - **Adresse** : 5 Rue Roux Soignat, Lyon
 - **Téléphone** : +33 4 28 29 11 79
@@ -111,7 +112,7 @@ Exalt Lyon se positionne sur le conseil et l'ingénierie informatique, avec une 
 
 ACTIV Informatique est une référence lyonnaise pour l'assistance aux entreprises, avec une note de 4,9/5 saluée par de nombreux clients professionnels. La société propose des contrats de maintenance, de la gestion de parc informatique et des interventions ponctuelles sur site ou à distance. Son ouverture dès 8h00 en semaine témoigne d'une organisation orientée vers les besoins des professionnels qui démarrent tôt leur activité.
 
-## 5. iilyo — ⭐ 4,9/5
+## 5. iilyo : 4,9/5
 
 - **Adresse** : 33 Place Bellecour, Lyon
 - **Téléphone** : +33 4 81 13 00 20
@@ -121,7 +122,7 @@ ACTIV Informatique est une référence lyonnaise pour l'assistance aux entrepris
 
 iilyo est une entreprise lyonnaise spécialisée dans l'hébergement web et les infrastructures digitales, implantée au cœur de Lyon sur la Place Bellecour. Sa note de 4,9/5 et sa disponibilité 24h/24 en font un partenaire de choix pour les entreprises ayant des besoins critiques en ligne. Elle s'adresse aux agences, e-commerçants et TPE qui souhaitent un hébergement local, réactif et techniquement maîtrisé.
 
-## 6. XEFI Lyon Presqu'île — ⭐ 4,7/5
+## 6. XEFI Lyon Presqu'île : 4,7/5
 
 - **Adresse** : 41 Rue Paul Chenavard, Lyon
 - **Téléphone** : +33 4 37 27 06 06
@@ -135,7 +136,7 @@ iilyo est une entreprise lyonnaise spécialisée dans l'hébergement web et les 
 
 XEFI est l'un des acteurs majeurs de l'infogérance pour PME en France, avec plusieurs agences présentes à Lyon. L'agence de la Presqu'île, notée 4,7/5, propose des contrats d'infogérance globale : gestion du parc, sécurité, cloud, télétravail et support utilisateurs. Son appartenance à un réseau national lui permet d'offrir des outils industrialisés et des niveaux de service élevés, particulièrement adaptés aux entreprises de 10 à 250 salariés.
 
-## 7. Lyon Informatique — ⭐ 4,7/5
+## 7. Lyon Informatique : 4,7/5
 
 - **Adresse** : 69 Grande Rue de la Guillotière, Lyon
 - **Téléphone** : +33 4 78 61 70 04
@@ -145,7 +146,7 @@ XEFI est l'un des acteurs majeurs de l'infogérance pour PME en France, avec plu
 
 Lyon Informatique est une boutique spécialisée dans la réparation d'ordinateurs, implantée dans le quartier de la Guillotière. Avec une note de 4,7/5, elle est appréciée pour son accessibilité et ses tarifs transparents. L'entreprise s'adresse principalement aux particuliers et aux indépendants cherchant une réparation rapide et fiable, sans engagement contractuel. Un atout de proximité dans un secteur souvent dominé par les grandes enseignes.
 
-## 8. AXOPEN — ⭐ 4,4/5
+## 8. AXOPEN : 4,4/5
 
 - **Adresse** : 235 Cours Lafayette, Lyon
 - **Téléphone** : +33 4 82 53 26 44
@@ -157,7 +158,7 @@ Lyon Informatique est une boutique spécialisée dans la réparation d'ordinateu
 
 AXOPEN est une ESN (Entreprise de Services du Numérique) lyonnaise qui se distingue par son expertise dans le développement applicatif et la transformation numérique, en plus des services d'infogérance traditionnels. Noté 4,4/5, cet acteur s'adresse surtout aux entreprises souhaitant allier maintenance IT et projets de digitalisation : ERP, applications métiers, intégration de solutions cloud. Un choix pertinent pour les structures en pleine évolution technologique.
 
-## 9. Novatim — ⭐ 4,0/5
+## 9. Novatim : 4,0/5
 
 - **Adresse** : 62 Rue de Bonnel (Immeuble l'Europe), Lyon
 - **Téléphone** : +33 4 84 31 43 00
@@ -169,7 +170,7 @@ AXOPEN est une ESN (Entreprise de Services du Numérique) lyonnaise qui se disti
 
 Novatim est un prestataire informatique spécialisé dans la maintenance, l'infogérance, la cybersécurité et les solutions cloud pour les PME. Basé dans le quartier Part-Dieu, il bénéficie d'une bonne localisation pour intervenir rapidement sur l'ensemble de la métropole lyonnaise. Sa note de 4,0/5 reflète un service solide, particulièrement adapté aux entreprises cherchant à sécuriser leur infrastructure et à accompagner le télétravail de leurs équipes.
 
-## 10. DCS EASYWARE Lyon — ⭐ 3,7/5
+## 10. DCS EASYWARE Lyon : 3,7/5
 
 - **Adresse** : 20 Boulevard Eugène Deruelle Britannia B, Lyon
 - **Téléphone** : +33 4 78 95 81 70
@@ -215,7 +216,7 @@ Prévoyez une période de transition d'au minimum 1 mois, pendant laquelle l'anc
 
 Oui, la quasi-totalité des prestataires listés proposent du support à distance via des outils de prise en main à distance (TeamViewer, AnyDesk, outils propriétaires). Depuis la généralisation du télétravail, beaucoup ont structuré des offres spécifiques incluant la sécurisation des connexions VPN et la gestion des postes nomades.
 
-*Données collectées sur Google Maps en mai 2026. Horaires et informations susceptibles d'avoir évolué — vérifiez sur le site ou la fiche Google de chaque établissement.*
+*Données collectées sur Google Maps en mai 2026. Horaires et informations susceptibles d'avoir évolué : vérifiez sur le site ou la fiche Google de chaque établissement.*
 
 <script type="application/ld+json">
 {

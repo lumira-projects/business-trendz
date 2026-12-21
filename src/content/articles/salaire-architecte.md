@@ -5,7 +5,7 @@ description: "Découvrez le salaire d'un architecte en France en 2026 : grilles 
 slug: salaire-architecte
 pubDate: 2026-05-24T00:00:00.000Z
 updatedDate: 2026-05-24T00:00:00.000Z
-heroImage: /uploads/2026/05/architecte-1.jpg
+heroImage: /uploads/2026/05/salaire-architecte.webp
 heroImageAlt: "Architecte en train de travailler sur des plans dans son bureau, avec une calculatrice et des documents de rémunération"
 categories:
   - Business
@@ -97,7 +97,7 @@ Entre **2 et 5 ans**, un architecte salarié en agence peut viser **35 000 € �
 
 Entre **5 et 10 ans**, la fourchette s'élève à **42 000 € – 55 000 €** hors IDF, avec un cap plus élevé pour les profils ayant développé une expertise rare. C'est précisément à ce stade que les spécialisations commencent à jouer un rôle décisif sur le niveau de rémunération.
 
-> *"Après 7 ans en agence et une certification BIM Manager obtenue en 2023, j'ai pu négocier une augmentation de 15 % lors de mon entretien annuel. Mon employeur cherchait quelqu'un pour piloter la transition numérique du cabinet. La spécialisation m'a clairement donné un levier que je n'avais pas les années précédentes."* — Architecte confirmé, Lyon (témoignage anonymisé, 2025).
+> *"Après 7 ans en agence et une certification BIM Manager obtenue en 2023, j'ai pu négocier une augmentation de 15 % lors de mon entretien annuel. Mon employeur cherchait quelqu'un pour piloter la transition numérique du cabinet. La spécialisation m'a clairement donné un levier que je n'avais pas les années précédentes."* (Architecte confirmé, Lyon, témoignage anonymisé, 2025.)
 
 La montée en compétences numériques (BIM, maquette numérique, coordination interopérabilité) est l'une des rares spécialisations qui se valorise en salaire dès la phase intermédiaire. À l'inverse, des compétences comme la rénovation énergétique ou l'architecture bioclimatique ont tendance à valoriser davantage l'indépendance libérale que le salariat.
 
@@ -109,7 +109,7 @@ Au-delà de 10 ans d'expérience, les écarts de rémunération se creusent cons
 - **Architecte associé** : participe à la gouvernance et aux résultats financiers de l'agence. La part variable (intéressement, dividendes) peut représenter 20 à 40 % de la rémunération totale. Fourchette globale : **65 000 € – 90 000 €+**.
 - **Expert technique référent** (acoustique, structure, façades spéciales) : profil rare, très demandé par les grandes agences et les maîtres d'ouvrage publics. Jusqu'à **80 000 €** en salariat, davantage en indépendant.
 
-La part variable — bonus, intéressement aux résultats de l'agence — devient un composant important de la rémunération globale à ce niveau. Elle peut compenser ou dépasser un différentiel de salaire fixe entre agences concurrentes.
+La part variable (bonus, intéressement aux résultats de l'agence) devient un composant important de la rémunération globale à ce niveau. Elle peut compenser ou dépasser un différentiel de salaire fixe entre agences concurrentes.
 
 ## Impact du statut : quel salaire pour un architecte salarié, libéral ou fonctionnaire ?
 
@@ -262,7 +262,7 @@ La CCN définit une **grille de classification des emplois** organisée en posit
 
 > Un salarié classé en **Position 2.1, coefficient 220** (profil : technicien ou collaborateur d'architecture avec 2-3 ans d'expérience, autonomie sur des tâches définies) doit percevoir un **salaire minimum de 2 050 € brut par mois**, soit environ **24 600 € brut annuels**.
 
-Pour un architecte diplômé récent sans HMONP, le classement se situe généralement en **Position 3.1 (coefficient 285)**, avec un minimum conventionnel autour de **2 550 € brut mensuels**. Ces minima sont régulièrement renégociés — les syndicats ont obtenu plusieurs revalorisations significatives entre 2022 et 2025.
+Pour un architecte diplômé récent sans HMONP, le classement se situe généralement en **Position 3.1 (coefficient 285)**, avec un minimum conventionnel autour de **2 550 € brut mensuels**. Ces minima sont régulièrement renégociés : les syndicats ont obtenu plusieurs revalorisations significatives entre 2022 et 2025.
 
 **Points clés de la CCN à connaître :**
 - Elle impose un 13e mois dans certaines conditions d'ancienneté
@@ -339,13 +339,13 @@ Un architecte associé combine généralement un salaire fixe et une part variab
 
 ---
 
-En résumé, le salaire d'un architecte en France est le résultat d'une équation à plusieurs variables : l'expérience reste le principal moteur de progression, le statut (salarié, libéral, fonctionnaire) structure le modèle économique global, et la spécialisation — notamment BIM et développement durable — est devenue un différenciateur majeur sur le marché du travail 2026. Les perspectives restent solides pour les profils qui combinent compétences techniques, inscription à l'Ordre et capacité à gérer des projets de complexité croissante. Ce métier passionnant offre des trajectoires salariales très diverses, dont la richesse tient précisément à cette multiplicité de voies possibles.
+En résumé, le salaire d'un architecte en France est le résultat d'une équation à plusieurs variables : l'expérience reste le principal moteur de progression, le statut (salarié, libéral, fonctionnaire) structure le modèle économique global, et la spécialisation (notamment BIM et développement durable) est devenue un différenciateur majeur sur le marché du travail 2026. Les perspectives restent solides pour les profils qui combinent compétences techniques, inscription à l'Ordre et capacité à gérer des projets de complexité croissante. Ce métier passionnant offre des trajectoires salariales très diverses, dont la richesse tient précisément à cette multiplicité de voies possibles.
 
 *Ce guide a été rédigé par [François Aublin](/auteurs/francois-aublin/), rédacteur spécialisé Business & Finance chez Business Trendz.*
 
 ---
 
-*Données issues de l'Enquête emploi du CNOA 2024–2025, des statistiques INSEE et de l'analyse de la Convention Collective Nationale des entreprises d'architecture (IDCC 2332). Données salariales susceptibles d'évoluer — vérifiez auprès des sources officielles pour les informations les plus récentes.*
+*Données issues de l'Enquête emploi du CNOA 2024–2025, des statistiques INSEE et de l'analyse de la Convention Collective Nationale des entreprises d'architecture (IDCC 2332). Données salariales susceptibles d'évoluer : vérifiez auprès des sources officielles pour les informations les plus récentes.*
 
 <script type="application/ld+json">
 {

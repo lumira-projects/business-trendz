@@ -13,7 +13,7 @@ readingTime: 12
 
 **L'ENT Rouen** est la plateforme numérique centrale de l'Université de Rouen Normandie. Elle regroupe en un seul endroit tous les services numériques de l'université : cours en ligne, notes, emploi du temps, messagerie et ressources académiques. Plus de 30 000 étudiants, enseignants et personnels administratifs l'utilisent chaque année.
 
-> **Définition — ENT (Espace Numérique de Travail) :** Portail numérique sécurisé que les établissements d'enseignement supérieur mettent à disposition de leur communauté. Il centralise les outils pédagogiques, administratifs et de communication dans une interface unique, accessible 24h/24 depuis tout appareil connecté.
+> **Définition de l'ENT (Espace Numérique de Travail) :** Portail numérique sécurisé que les établissements d'enseignement supérieur mettent à disposition de leur communauté. Il centralise les outils pédagogiques, administratifs et de communication dans une interface unique, accessible 24h/24 depuis tout appareil connecté.
 
 <figure style="margin:2em 0;font-family:Inter,-apple-system,sans-serif;border:1px solid rgba(10,10,10,0.08);border-radius:16px;overflow:hidden;background:#FAFAFA">
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
@@ -35,7 +35,7 @@ L'ENT Rouen est organisé autour de cinq grands modules. Tous sont accessibles d
 - **Bibliothèque numérique** : accès à des milliers d'ouvrages électroniques et revues scientifiques.
 - **Téléchargement de documents** : fiches de TD, TP et bibliographies disponibles en un clic.
 
-> **Définition — Moodle :** Logiciel open-source de gestion de l'apprentissage (LMS). L'Université de Rouen l'utilise pour héberger les contenus de cours, organiser les activités pédagogiques et faciliter la communication entre étudiants et enseignants.
+> **Définition de Moodle :** Logiciel open-source de gestion de l'apprentissage (LMS). L'Université de Rouen l'utilise pour héberger les contenus de cours, organiser les activités pédagogiques et faciliter la communication entre étudiants et enseignants.
 
 ### Notes et gestion des examens
 
@@ -46,7 +46,7 @@ L'ENT Rouen est organisé autour de cinq grands modules. Tous sont accessibles d
 
 ### Emploi du temps via Hyperplanning
 
-> **Définition — Hyperplanning :** Logiciel de gestion des emplois du temps utilisé dans de nombreuses universités françaises. Intégré à l'ENT Rouen, il affiche les créneaux de cours en temps réel et signale les modifications dès qu'elles surviennent.
+> **Définition d'Hyperplanning :** Logiciel de gestion des emplois du temps utilisé dans de nombreuses universités françaises. Intégré à l'ENT Rouen, il affiche les créneaux de cours en temps réel et signale les modifications dès qu'elles surviennent.
 
 L'ENT Rouen intègre directement le flux Hyperplanning. Les changements de salle ou d'horaire sont visibles en quelques minutes.
 
@@ -95,8 +95,8 @@ L'Université de Rouen propose une application mobile officielle : **My U.Rouen*
 
 | Plateforme | Disponibilité |
 |---|---|
-| iOS (iPhone / iPad) | App Store — recherchez "My U.Rouen" |
-| Android | Google Play — recherchez "My U.Rouen" |
+| iOS (iPhone / iPad) | App Store : recherchez "My U.Rouen" |
+| Android | Google Play : recherchez "My U.Rouen" |
 
 L'application est gratuite. Elle utilise les mêmes identifiants que la version web de l'ENT Rouen.
 
@@ -104,13 +104,13 @@ L'application est gratuite. Elle utilise les mêmes identifiants que la version 
 
 | Fonctionnalité | Version web | My U.Rouen (mobile) |
 |---|---|---|
-| Emploi du temps | ✅ Complet | ✅ Complet |
-| Notes et résultats | ✅ Complet | ✅ Complet |
-| Messagerie | ✅ Complète | ✅ Complète |
-| Moodle (cours, TD) | ✅ Complet | ⚠️ Partiel |
-| Ressources bibliothèque | ✅ Complet | ⚠️ Limité |
-| Notifications push | ❌ Non | ✅ Oui |
-| Consultation hors ligne | ❌ Non | ✅ Partiel |
+| Emploi du temps | Complet | Complet |
+| Notes et résultats | Complet | Complet |
+| Messagerie | Complète | Complète |
+| Moodle (cours, TD) | Complet | Partiel |
+| Ressources bibliothèque | Complet | Limité |
+| Notifications push | Non | Oui |
+| Consultation hors ligne | Non | Partiel |
 
 **Recommandation** : My U.Rouen est idéale pour les usages du quotidien (emploi du temps, notes). Préférez la version web pour Moodle et la bibliothèque numérique.
 
@@ -130,7 +130,7 @@ La synchronisation est automatique. Les modifications Hyperplanning s'affichent 
 
 ### Connecter Zotero à la bibliothèque numérique
 
-> **Définition — Zotero :** Logiciel gratuit de gestion bibliographique. Il permet de collecter, organiser et citer des sources académiques automatiquement dans un document de recherche.
+> **Définition de Zotero :** Logiciel gratuit de gestion bibliographique. Il permet de collecter, organiser et citer des sources académiques automatiquement dans un document de recherche.
 
 1. Installez Zotero et son extension de navigateur (disponibles sur zotero.org).
 2. Connectez-vous à la **bibliothèque numérique de l'Université de Rouen** via l'ENT.
@@ -177,7 +177,7 @@ Les fausses pages de connexion ENT circulent en période d'examens. Vérifiez to
 
 ### Vos données personnelles et le RGPD
 
-> **Définition — RGPD :** Règlement Général sur la Protection des Données. Il encadre la collecte et l'utilisation des données personnelles en Europe depuis mai 2018.
+> **Définition du RGPD :** Règlement Général sur la Protection des Données. Il encadre la collecte et l'utilisation des données personnelles en Europe depuis mai 2018.
 
 L'Université de Rouen est soumise au RGPD. Vos données ne sont utilisées que pour la gestion pédagogique et administrative. Vous disposez d'un droit d'accès, de rectification et de suppression. Pour exercer ces droits, contactez le Délégué à la Protection des Données de l'université via le formulaire disponible sur le site institutionnel.
 
@@ -218,7 +218,7 @@ Voici des retours concrets d'utilisateurs réguliers de l'ENT Rouen.
 
 **Sophie, chargée d'enseignement :** "Le dépôt de cours sur Moodle est simple une fois qu'on a compris l'interface. Ce qui est pratique, c'est de voir combien d'étudiants ont consulté les ressources avant le cours."
 
-## FAQ — Questions fréquentes sur l'ENT Rouen
+## FAQ : questions fréquentes sur l'ENT Rouen
 
 ### 1. Je n'arrive pas à me connecter à l'ENT Rouen, que faire ?
 

@@ -21,7 +21,7 @@ readingTime: 20
 
 ## Les critères essentiels pour choisir son site de bourse
 
-Le choix du meilleur site pour investir en bourse repose sur **cinq critères techniques non négociables** : l'agrément AMF ou ACPR (ou un passeport européen valide), la grille tarifaire réelle (courtage, garde, change), la gamme de produits accessibles (PEA, ETF, actions internationales), la qualité du reporting fiscal et la solidité de la garantie des dépôts. Tout le reste — l'ergonomie, le service client, les bonus de bienvenue — est secondaire.
+Le choix du meilleur site pour investir en bourse repose sur **cinq critères techniques non négociables** : l'agrément AMF ou ACPR (ou un passeport européen valide), la grille tarifaire réelle (courtage, garde, change), la gamme de produits accessibles (PEA, ETF, actions internationales), la qualité du reporting fiscal et la solidité de la garantie des dépôts. Tout le reste (l'ergonomie, le service client, les bonus de bienvenue) est secondaire.
 
 La **régulation** est le premier filtre. Pour commercialiser ses services en France, un courtier doit détenir un agrément [AMF](https://www.amf-france.org/) ou [ACPR](https://acpr.banque-france.fr/), ou un passeport européen issu d'un régulateur de l'Union, vérifiable sur le registre **[Regafi](https://www.regafi.fr/)**. Selon les données de l'Autorité des marchés financiers, **445 sites ont été ajoutés à la liste noire de l'AMF entre janvier 2023 et février 2026**, dont 174 dans le Forex et 171 dans les crypto-actifs.
 
@@ -58,7 +58,7 @@ Trade Republic a obtenu sa **licence bancaire allemande en décembre 2023** et a
 
 **Pour un débutant qui investit moins de 500 € par mois et privilégie la simplicité, Trade Republic, Fortuneo et Revolut sont les trois options les plus pertinentes en 2026.** Trade Republic pour son interface mobile minimaliste et ses plans d'investissement programmés gratuits. Fortuneo pour la sécurité d'une banque française régulée par l'ACPR. Revolut pour ceux qui souhaitent commencer à investir sans ouvrir un compte chez un courtier dédié, directement depuis leur application bancaire du quotidien.
 
-Le débutant doit d'abord ouvrir un **PEA avant un compte-titres ordinaire**. Le plafond de versement est de 150 000 € pour le PEA classique et de 75 000 € supplémentaires pour le PEA-PME. Après 5 ans de détention, les retraits sont exonérés d'impôt sur le revenu ; seuls les prélèvements sociaux de 18,6 % (taux 2026) restent dus. Revolut ne propose pas de PEA — c'est son principal défaut pour un investisseur français à long terme.
+Le débutant doit d'abord ouvrir un **PEA avant un compte-titres ordinaire**. Le plafond de versement est de 150 000 € pour le PEA classique et de 75 000 € supplémentaires pour le PEA-PME. Après 5 ans de détention, les retraits sont exonérés d'impôt sur le revenu ; seuls les prélèvements sociaux de 18,6 % (taux 2026) restent dus. Revolut ne propose pas de PEA : c'est son principal défaut pour un investisseur français à long terme.
 
 La meilleure stratégie pour débuter consiste à investir une somme régulière sur un **ETF MSCI World ou S&P 500** via un plan programmé. Cette méthode, appelée **DCA (Dollar Cost Averaging)**, lisse le prix moyen d'entrée et neutralise le risque de timing. Sur Trade Republic, ces plans sont gratuits. Sur Fortuneo, le premier ordre du mois sous 500 € l'est également. Sur Revolut, les 3 premiers ordres du mois sont gratuits sur le plan Standard.
 
@@ -68,7 +68,7 @@ Un frein classique pour les débutants est le prix unitaire des grandes actions.
 
 Parmi les plateformes du comparatif, **Revolut et eToro** proposent les fractions d'actions les plus accessibles dès 1 €, sur un catalogue large (18 000+ titres pour Revolut). Trade Republic permet également les fractions sur ses plans programmés. XTB propose des fractions sur les actions US depuis son application.
 
-Pour un débutant avec 50 € par mois, les fractions d'actions permettent de constituer immédiatement un portefeuille diversifié sans attendre d'avoir accumulé plusieurs centaines d'euros — un avantage pédagogique et pratique significatif.
+Pour un débutant avec 50 € par mois, les fractions d'actions permettent de constituer immédiatement un portefeuille diversifié sans attendre d'avoir accumulé plusieurs centaines d'euros, un avantage pédagogique et pratique significatif.
 
 Les pièges à éviter pour un débutant : ouvrir un compte chez un broker proposant majoritairement des CFD (contracts for difference), céder à la tentation du trading court terme, et ignorer le formulaire 2074 lors de la déclaration fiscale. **Selon les avertissements obligatoires des courtiers européens, entre 61 % et 75 % des comptes d'investisseurs particuliers perdent de l'argent en tradant des CFD**.
 
