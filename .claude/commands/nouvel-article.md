@@ -6,9 +6,9 @@ Suis le **pipeline de publication** de `CLAUDE.md` (anti-doublon, rédaction, v�
 
 Cherche un article existant sur le même sujet (commandes dans `CLAUDE.md`). S'il en existe un sur la même intention, arrête-toi et propose de le mettre à jour.
 
-## 2. Intention de recherche
+## 2. Analyse de la SERP et intention de recherche
 
-Identifie l'intention et adapte la structure :
+Fais l'analyse de la SERP (étape 2 du pipeline de `CLAUDE.md`) : top 10, fan-out, longueur cible, angle différenciant. Identifie l'intention et adapte la structure :
 
 | Intention | Exemple | Ce que l'article doit contenir |
 |---|---|---|
@@ -21,7 +21,7 @@ Décide si l'année a sa place dans le titre (règle evergreen de `CLAUDE.md`).
 
 ## 3. Rédaction
 
-Longueur : 1 500 à 3 000 mots selon la profondeur nécessaire. Viser l'exhaustivité sur l'intention, pas le volume.
+Longueur : la longueur cible issue de l'analyse SERP (1 200 à 3 000 mots). Viser l'exhaustivité sur l'intention, pas le volume. Appliquer « Structure answer-first » de `CLAUDE.md`.
 
 Structure :
 
@@ -36,7 +36,7 @@ Infographies : 1 ou 2 si les chiffres s'y prêtent, en copiant un modèle de `.c
 ## 4. Vérification des chiffres et maillage
 
 - Vérifie par recherche web chaque chiffre susceptible d'évoluer, cite la source avec un lien.
-- Ajoute 2 à 4 liens internes vers des articles existants liés au sujet.
+- Ajoute 2 à 4 liens internes sortants, et 1 à 2 liens entrants depuis des articles existants (étape 5 du pipeline de `CLAUDE.md`).
 
 ## 5. Image hero
 

@@ -21,6 +21,30 @@ const layout = readFileSync(path.join(ROOT, 'src/layouts/ArticleLayout.astro'), 
 const mapBlock = layout.match(/categorySlugMap[^{]*\{([\s\S]*?)\};/)?.[1] ?? '';
 const VALID_CATEGORIES = [...mapBlock.matchAll(/'([^']+)'\s*:/g)].map((m) => m[1]);
 
+const CATEGORY_SLUGS = [...mapBlock.matchAll(/:\s*'([^']+)'/g)].map((m) => m[1]);
+const PAGES_DIR = path.join(ROOT, 'src/content/pages');
+const KNOWN_PATHS = new Set([
+  ...readdirSync(ARTICLES_DIR).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')),
+  ...(existsSync(PAGES_DIR) ? readdirSync(PAGES_DIR).filter((f) => f.endsWith('.md')).map((f) => f.replace(/\.md$/, '')) : []),
+  'nous-contacter',
+]);
+
+// Formulations creuses ou typiques d'un texte généré : à reformuler (avertissement).
+const BANNED_PHRASES = [
+  'dans cet article',
+  'au fil des prochaines sections',
+  'vous allez découvrir',
+  'pour conclure',
+  'en conclusion',
+  'il est important de noter',
+  'il convient de',
+  'sans aucun doute',
+  "n'hésitez pas",
+  'incontournable',
+  'véritable',
+  'cliquez ici',
+];
+
 const REQUIRED = ['title', 'description', 'pubDate', 'updatedDate', 'author', 'categories', 'heroImage', 'heroImageAlt', 'readingTime'];
 const ALLOWED = new Set([...REQUIRED, 'draft']);
 const BLOCK_TAGS = ['figure', 'div', 'script', 'table', 'section', 'ul', 'ol', 'aside', 'details'];
@@ -110,8 +134,30 @@ function checkArticle(slug) {
   const hasFaq = /^## FAQ/m.test(body) || /^## Questions fréquentes/m.test(body);
   if (hasFaq && !body.includes('"FAQPage"')) warnings.push('section FAQ sans JSON-LD FAQPage');
 
+  const internalLinks = [
+    ...[...body.matchAll(/\]\((\/[^)\s#]*)/g)].map((m) => m[1]),
+    ...[...body.matchAll(/href="(\/[^"#]*)"/g)].map((m) => m[1]),
+  ];
+  for (const link of new Set(internalLinks)) {
+    if (link.startsWith('/uploads/')) continue;
+    const parts = link.split('/').filter(Boolean);
+    let ok = parts.length === 0;
+    if (parts.length === 1) ok = KNOWN_PATHS.has(parts[0]);
+    else if (parts[0] === 'c' && parts.length === 2) ok = CATEGORY_SLUGS.includes(parts[1]);
+    else if (parts[0] === 'auteurs' && parts.length === 2) ok = existsSync(path.join(ROOT, 'src/pages/auteurs', `${parts[1]}.astro`));
+    if (!ok) errors.push(`lien interne cassé : ${link} (aucune page correspondante)`);
+    else if (!link.endsWith('/')) warnings.push(`lien interne sans slash final : ${link}`);
+  }
+
   const text = body.replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, ' ');
   const words = text.split(/\s+/).filter(Boolean).length;
+  if (words < 1000) warnings.push(`${words} mots : article court (moins de 1 000 mots)`);
+
+  const lower = text.toLowerCase();
+  for (const phrase of BANNED_PHRASES) {
+    if (lower.includes(phrase)) warnings.push(`formulation à éviter : « ${phrase} »`);
+  }
+  if (/^## (Conclusion|En conclusion)\b/m.test(body)) warnings.push('H2 « Conclusion » : préférer « Ce qu\'il faut retenir »');
   const expected = Math.max(1, Math.round(words / 250));
   if (typeof data.readingTime === 'number' && Math.abs(data.readingTime - expected) > Math.max(2, expected * 0.3)) {
     warnings.push(`readingTime ${data.readingTime} min, ${words} mots → ~${expected} min attendu`);

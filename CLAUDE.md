@@ -20,6 +20,9 @@ Ce fichier est la **source unique** des règles. Les commandes `/nouvel-article`
 | Local | la requête avec la ville | `/nouvel-article-local [requête ville]` |
 | Sponsorisé | le brief ou le texte du client, les liens et ancres à placer | `/nouvel-article-sponsorise [sujet]` |
 | Batch | plusieurs requêtes | voir « Création en batch » |
+| Publication automatique | rien : les mots-clés viennent de Notion | `/publication-auto` (lancée chaque jour par une tâche planifiée) |
+
+Ce repo est le **seul circuit de création de contenu** du site. L'ancien dossier `~/Side Projects/seo-content-pipeline` est archivé : ses bonnes pratiques (analyse de la SERP, fan-out, liens entrants, relecture) sont intégrées ici.
 
 Rien d'autre n'est nécessaire : l'image hero est générée automatiquement. Si l'utilisateur fournit sa propre image, elle remplace l'image générée (voir « Image fournie par l'utilisateur »).
 
@@ -34,19 +37,28 @@ Rien d'autre n'est nécessaire : l'image hero est générée automatiquement. Si
    ```
    Si un article couvre déjà la même intention, **ne pas en créer un second** : s'arrêter et proposer de mettre à jour l'existant.
    Chercher aussi la ligne de l'article dans Notion (voir « Suivi Notion ») : si elle existe, reprendre son titre (`Page`), son slug (`Chemin`), son mot-clé et ses `Notes` comme brief.
-2. **Rédaction** selon la commande du type.
-3. **Vérification des chiffres** : tout chiffre susceptible d'évoluer (taux, seuils, frais, prix, salaires, barèmes) est vérifié par une recherche web sur une source officielle ou la source primaire (service-public.fr, impots.gouv.fr, URSSAF, INSEE, site officiel de la marque). Citer la source dans le texte avec un lien. Un chiffre qui ne peut pas être vérifié est retiré, jamais estimé.
-4. **Maillage interne** : ajouter 2 à 4 liens vers des articles existants réellement liés au sujet, au fil du texte, avec une ancre descriptive : `[ancre descriptive](/slug-existant/)`. Ne lier qu'à des slugs qui existent dans `src/content/articles/`.
-5. **Image hero** : générer l'image (voir « Image hero »), puis la regarder avant de continuer.
-6. **Vérification automatique** :
+2. **Analyse de la SERP** (articles informationnels ; pas pour les articles locaux ni sponsorisés) :
+   - Top 10 Google France : outil Ahrefs `serp-overview` (pays `fr`), sinon recherche web sur la requête.
+   - Lire les 3 à 5 premiers résultats accessibles : format dominant (guide, définition, comparatif, calcul), longueur approximative, H2 récurrents, tableaux, chiffres cités et leurs sources.
+   - Fan-out : 8 à 12 sous-questions que se pose l'internaute (« Autres questions posées », suggestions de recherche, Ahrefs `keywords-explorer-search-suggestions` si disponible).
+   - En déduire en quelques lignes : l'intention, le format attendu, la longueur cible (proche de la médiane du top, entre 1 200 et 3 000 mots), ce que tous les concurrents couvrent (à couvrir aussi) et le **manque** qu'aucun ne traite bien (notre angle).
+   Cette analyse reste dans la session : rien n'est écrit dans le repo.
+3. **Rédaction** selon la commande du type, en appliquant « Structure answer-first » (plus bas). Les H2 reprennent les sous-questions réelles du fan-out, la FAQ celles qui restent.
+4. **Vérification des chiffres** : tout chiffre susceptible d'évoluer (taux, seuils, frais, prix, salaires, barèmes) est vérifié par une recherche web sur une source officielle ou la source primaire (service-public.fr, impots.gouv.fr, URSSAF, INSEE, site officiel de la marque). Citer la source dans le texte avec un lien. Un chiffre qui ne peut pas être vérifié est retiré, jamais estimé.
+5. **Maillage interne**, dans les deux sens :
+   - **Sortants** : 2 à 4 liens vers des articles existants réellement liés au sujet, au fil du texte, 1 par section H2 au maximum, avec une ancre descriptive qui nomme le sujet de la page cible : `[ancre descriptive](/slug-existant/)`. Jamais « cliquez ici », « en savoir plus », « ici ». Ne lier qu'à des slugs qui existent dans `src/content/articles/`.
+   - **Entrants** : dans 1 à 2 articles existants qui évoquent le sujet sans le développer, transformer une phrase existante en lien vers le nouvel article (modification minimale : une phrase, pas de réécriture, ne pas toucher au titre ni à `updatedDate`). Si aucun article ne s'y prête, ne rien forcer.
+6. **Image hero** : générer l'image (voir « Image hero »), puis la regarder avant de continuer.
+7. **Vérification automatique**, sur le nouvel article et sur chaque article modifié pour les liens entrants :
    ```bash
-   npm run check -- [slug]
+   npm run check -- [slug] [slugs-modifiés...]
    npm run build
    ```
-   Corriger toutes les erreurs (✗). Les avertissements (!) sont à corriger sauf raison valable.
-7. **Git** : pipeline complet ci-dessous, jusqu'au push sur `main`.
-8. **Mise en ligne** : attendre que `https://business-trendz.com/[slug]/` réponde 200 (déploiement Cloudflare, environ 1 minute).
-9. **Suivi Notion** : mettre à jour la ligne de l'article (voir ci-dessous). Étape obligatoire à chaque publication ou mise à jour d'article.
+   Corriger toutes les erreurs (✗). Les avertissements (!) sont à corriger dans le nouvel article sauf raison valable.
+8. **Relecture** (obligatoire en publication automatique et en batch, conseillée sinon) : un sous-agent qui n'a pas écrit l'article le relit avec la checklist de « Relecture avant publication » et renvoie la liste des défauts. Les corriger, puis relancer l'étape 7.
+9. **Git** : pipeline complet ci-dessous, jusqu'au push sur `main`.
+10. **Mise en ligne** : attendre que `https://business-trendz.com/[slug]/` réponde 200 (déploiement Cloudflare, environ 1 minute).
+11. **Suivi Notion** : mettre à jour la ligne de l'article (voir ci-dessous). Étape obligatoire à chaque publication ou mise à jour d'article.
 
 ---
 
@@ -82,7 +94,7 @@ Toujours exécuter le pipeline complet en une seule opération, sans demander de
 ```bash
 git checkout main && git pull --ff-only origin main
 git checkout -b articles/[slug]
-git add src/content/articles/[slug].md public/uploads/[YYYY]/[MM]/[slug].webp
+git add src/content/articles/[slug].md public/uploads/[YYYY]/[MM]/[slug].webp [articles modifiés pour les liens entrants]
 git commit -m "feat: publish article [slug]"
 git checkout staging && git merge articles/[slug] --no-ff -m "Merge articles/[slug] into staging"
 git checkout main && git merge staging --no-ff -m "Merge staging into main ([slug])"
@@ -141,6 +153,33 @@ Business, Entreprise, Entrepreneuriat, Finance, Fiscalité, Formation, High Tech
 - **Aucune donnée inventée** : entreprises, adresses, notes, avis, chiffres, citations. Ce qui n'est pas vérifiable est retiré.
 - **Ton** : vouvoiement, factuel, phrases courtes, pas de superlatifs creux (« incontournable », « véritable », « n'hésitez pas »).
 - **Liens externes** vers des sources fiables uniquement. Liens internes au format `/slug/`.
+
+### Structure answer-first
+
+Les moteurs de recherche et les IA (AI Overviews, ChatGPT, Perplexity) extraient surtout le début de la page et le début de chaque section.
+
+- **Intro** : les 2 premières phrases répondent directement à la requête (chiffre clé, définition ou verdict), réutilisables telles quelles. Le contexte vient après.
+- **Chaque H2** commence par sa réponse factuelle en 1 à 3 phrases, puis développe.
+- **H2 explicites**, jamais créatifs : une sous-question réelle (« Comment calculer X ? », « Quelle différence entre X et Y ? »).
+- **Paragraphes de 3 phrases maximum.** Un tableau dès qu'il y a 3 éléments ou plus à comparer.
+- **Entités précises** plutôt que des formulations vagues : noms d'organismes, de lois, de dispositifs, de marques (« l'URSSAF », « le régime micro-BIC » plutôt que « l'administration », « certains régimes »).
+- **Dernière section avant la FAQ** : « Ce qu'il faut retenir » si utile, jamais « Conclusion ».
+
+### Formulations interdites
+
+« Dans cet article », « au fil des prochaines sections », « vous allez découvrir », « pour conclure », « en conclusion », « il est important de noter », « il convient de », « sans aucun doute », « n'hésitez pas », « incontournable », « véritable », et les adverbes de remplissage (« vraiment », « absolument », « tout simplement »). `npm run check` signale les principales.
+
+### Relecture avant publication
+
+Checklist du relecteur (étape 8 du pipeline) :
+
+- La requête principale est dans le `title`, l'intro répond dès les 2 premières phrases.
+- Chaque chiffre a une source vérifiable citée avec un lien ; aucun chiffre, nom, citation ou avis inventé.
+- Les H2 couvrent ce que couvre le top Google, plus l'angle différenciant.
+- Aucune règle éditoriale enfreinte (tiret cadratin, emoji, H1, formulations interdites, année hors règle evergreen).
+- FAQ et JSON-LD FAQPage identiques (mêmes questions, mêmes réponses).
+- Liens internes pertinents, ancres descriptives ; liens entrants limités à une phrase chacun.
+- `description` de 140 à 160 caractères, avec la requête et une valeur différenciante.
 
 ### Année : règle evergreen
 
@@ -264,8 +303,8 @@ Ne jamais commiter un `.jpg` ou `.png` (`npm run check` le signale).
 
 Pour plusieurs articles d'un coup, utiliser l'outil **Workflow** (la demande d'un batch vaut accord pour lancer le workflow) :
 
-- Phase 1 (parallèle) : un agent par article, qui suit le pipeline étapes 1 à 6 de sa commande (anti-doublon, rédaction, chiffres, maillage, image, `npm run check`).
-- Phase 2 (parallèle) : relecture qualité de chaque article par un autre agent (règles éditoriales, chiffres, cohérence FAQ / JSON-LD).
+- Phase 1 (parallèle) : un agent par article, qui suit le pipeline étapes 1 à 7 de sa commande (anti-doublon, SERP, rédaction, chiffres, maillage, image, `npm run check`). Deux articles du batch ne modifient pas le même article existant pour les liens entrants.
+- Phase 2 (parallèle) : relecture de chaque article par un autre agent (checklist « Relecture avant publication »).
 - Phase 3 (séquentielle) : `npm run build`, puis un commit par article, merges et un seul push.
 
 Dans un même batch, attribuer à l'avance un profil différent à chaque image hero.
