@@ -1,6 +1,6 @@
 ---
 title: "Économie d'échelle : définition et exemples"
-description: "L'économie d'échelle est un concept clé en économie et en gestion des entreprises, qui permet de comprendre comment la production à grande échelle peut réduire les coûts unitaires de production. Dans "
+description: "Économie d'échelle : définition, types internes et externes, causes, exemples concrets d'entreprises, cercle vertueux et risques de déséconomies d'échelle."
 pubDate: "2024-07-28T09:53:02.000Z"
 updatedDate: "2024-07-30T20:28:58.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Entreprise"
 heroImage: "/uploads/2024/07/economie-dechelle-1.webp"
-heroImageAlt: "Économie d'échelle : définition et exemples"
+heroImageAlt: "Vaste complexe industriel avec tours de raffinage et réseaux de canalisations éclairés au lever du soleil"
 readingTime: 5
 ---
 

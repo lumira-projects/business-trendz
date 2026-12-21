@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "High Tech"
 heroImage: "/uploads/2026/06/image-libre-de-droit.webp"
-heroImageAlt: "Comment savoir si une image est libre de droit"
+heroImageAlt: "Femme souriante assise devant un grand écran affichant une galerie de photos, les mains sur le clavier"
 readingTime: 7
 ---
 

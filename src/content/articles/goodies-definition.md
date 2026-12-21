@@ -1,20 +1,14 @@
 ---
 title: "Goodies : définition, fiscalité et utilisation marketing en 2026"
-title_tag: "Goodies : Définition, Fiscalité et utilisation Marketing | Business Trendz"
-meta_description: "Découvrez la définition exacte des goodies, leur fiscalité 2026 (seuil TVA 73 €), la loi AGEC et les chiffres clés du marché français selon la 2FPCO."
-slug: "goodies-definition"
 description: "Découvrez la définition exacte des goodies, leur fiscalité 2026 (seuil TVA 73 €), la loi AGEC et les chiffres clés du marché français selon la 2FPCO."
 pubDate: "2026-05-16T10:00:00.000Z"
 updatedDate: "2026-05-16T10:00:00.000Z"
-date: "2026-05-16"
 author: "François Aublin"
 categories:
   - "Marketing"
   - "Business"
   - "Fiscalité"
-image: "/uploads/2026/05/goodies-definition.webp"
 heroImage: "/uploads/2026/05/goodies-definition.webp"
-image_alt: "Goodies d'entreprise personnalisés disposés sur un bureau marketing"
 heroImageAlt: "Goodies d'entreprise personnalisés disposés sur un bureau marketing"
 readingTime: 14
 ---

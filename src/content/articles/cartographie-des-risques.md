@@ -1,6 +1,6 @@
 ---
 title: "Cartographie des risques : propulser la performance ESG en 2025"
-description: "En 2025, la pression réglementaire et sociétale place la gestion des risques au cœur des priorités stratégiques des entreprises. La directive CSRD, la taxonomie européenne ou encore le devoir de vigil"
+description: "Cartographie des risques ESG en 2025 : CSRD, taxonomie, devoir de vigilance, méthode de construction, KPIs, gouvernance et cas d'usage pour créer de la valeur."
 pubDate: "2025-06-09T22:08:47.000Z"
 updatedDate: "2025-06-09T22:08:47.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Entreprise"
 heroImage: "/uploads/2025/06/responsable-production-brief-equipe-techniciens-usine-industrielle-modernisation-processus.webp"
-heroImageAlt: "Cartographie des risques : propulser la performance ESG en 2025"
+heroImageAlt: "Responsable en costume consultant une tablette avec deux techniciens dans un atelier de production industrielle"
 readingTime: 4
 ---
 

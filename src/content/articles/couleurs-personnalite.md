@@ -1,6 +1,6 @@
 ---
 title: "Couleurs et personnalités : la méthode DISC"
-description: "Avez-vous déjà remarqué comment vous vous entendez plus facilement avec certaines personnes et moins avec d'autres ? Ou pourquoi certains environnements vous dynamisent tandis que d'autres vous épuise"
+description: "Méthode DISC : ce que révèlent les quatre couleurs de personnalité (rouge, jaune, vert, bleu) et comment les utiliser pour mieux communiquer au travail."
 pubDate: "2024-07-09T18:29:31.000Z"
 updatedDate: "2024-07-16T17:33:43.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Formation"
   - "Lifestyle"
 heroImage: "/uploads/2024/07/hugo.primelis_Create_a_realistic_image_of_a_single_person_split_0d58ad78-80cc-4370-888e-1b54f82ad5c0.webp"
-heroImageAlt: "Couleurs et personnalités : la méthode DISC"
+heroImageAlt: "Quatre portraits de professionnels illustrés sur fonds vert, rouge, jaune et bleu, évoquant les couleurs du modèle DISC"
 readingTime: 4
 ---
 Avez-vous déjà remarqué comment vous vous entendez plus facilement avec certaines personnes et moins avec d'autres  ? Ou pourquoi certains environnements vous dynamisent tandis que d'autres vous épuisent  ? La réponse pourrait bien résider dans la couleur et la personnalité. L'une des méthodes pour comprendre cette connexion est le modèle DISC, qui attribue à chaque personnalité une couleur spécifique  : rouge, jaune, bleu et vert. Explorons ensemble comment ces couleurs peuvent influencer nos interactions personnelles et professionnelles.

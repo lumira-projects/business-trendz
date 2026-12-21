@@ -1,13 +1,13 @@
 ---
 title: "Guide d'affichage des prix en vitrine pour les professionnels"
-description: "L'affichage de prix pour vitrine est une exigence réglementaire posée par le Code de la consommation. Elle s'impose à toute personne proposant à la vente des produits ou des prestations de services à "
+description: "Affichage des prix en vitrine : règles du Code de la consommation, prix TTC en euros, emplacement des étiquettes et amendes jusqu'à 75 000 euros en cas d'oubli."
 pubDate: "2025-07-05T18:47:44.000Z"
 updatedDate: "2025-07-10T14:08:07.000Z"
 author: "François Aublin"
 categories:
   - "Business"
 heroImage: "/uploads/2025/07/assets_task_01jzdz9vmcf9esbh1nc6vczxxw_1751742035_img_0-1.webp"
-heroImageAlt: "Guide d'affichage des prix en vitrine pour les professionnels"
+heroImageAlt: "Vitrine de bijouterie avec colliers et bagues en or, chaque pièce accompagnée d'une étiquette de prix en euros"
 readingTime: 5
 ---
 

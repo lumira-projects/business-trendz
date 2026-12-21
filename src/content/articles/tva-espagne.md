@@ -7,7 +7,7 @@ author: "François Aublin"
 categories:
   - "Fiscalité"
 heroImage: "/uploads/2024/08/tva-espagne.webp"
-heroImageAlt: "TVA en Espagne : taux, régulations et implications pour les entreprises"
+heroImageAlt: "Femme soucieuse devant son ordinateur portable, entourée de factures et d'une calculatrice sur son bureau"
 readingTime: 5
 ---
 

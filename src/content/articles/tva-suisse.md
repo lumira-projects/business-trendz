@@ -1,13 +1,13 @@
 ---
 title: "TVA en Suisse : tout savoir sur les taux, catégories et obligations"
-description: "La taxe sur la valeur ajoutée (TVA) en Suisse est un impôt indirect prélevé sur la consommation de biens et services. Elle constitue une source importante de revenus pour le gouvernement suisse."
+description: "TVA en Suisse : taux normal, réduit et spécial, biens et services concernés, assujettissement, déclarations, règles transfrontalières et petites entreprises."
 pubDate: "2024-08-28T15:42:50.000Z"
 updatedDate: "2024-08-28T15:42:50.000Z"
 author: "François Aublin"
 categories:
   - "Fiscalité"
 heroImage: "/uploads/2024/08/tva-suisse.webp"
-heroImageAlt: "TVA en Suisse : tout savoir sur les taux, catégories et obligations"
+heroImageAlt: "Entrepreneur à lunettes faisant ses comptes sur ordinateur portable et calculatrice entouré de graphiques"
 readingTime: 3
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Comprendre le closing : l'art de finaliser une vente avec succès"
-description: "Dans le domaine commercial, le \"closing\" représente l'étape critique où un vendeur transforme un prospect en client. Cette phase finale du cycle de vente est déterminante pour générer des revenus et n"
+description: "Le closing, étape finale de la vente : techniques efficaces, rôle du closer en ligne, différences entre B2B et B2C, compétences clés et exemples concrets."
 pubDate: "2024-11-30T18:06:28.000Z"
 updatedDate: "2024-11-30T18:16:28.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Formation"
 heroImage: "/uploads/2024/11/a_realistic_photograph_of_a_professional_74ac69de-dd20-4a54-b214-a24170a7eb52.webp"
-heroImageAlt: "Comprendre le closing : l'art de finaliser une vente avec succès"
+heroImageAlt: "Commerciale en blazer bleu assise à son bureau, attentive pendant un échange dans un open space"
 readingTime: 5
 ---
 

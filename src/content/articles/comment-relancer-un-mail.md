@@ -1,6 +1,6 @@
 ---
 title: "Comment relancer un mail efficacement : Conseils pratiques et exemples concrets"
-description: "Relancer un mail est une tâche délicate mais nécessaire dans de nombreux contextes professionnels. Que ce soit après une démonstration, une réunion ou un salon professionnel, savoir comment bien formu"
+description: "Comment relancer un mail efficacement : bon moment, structure, ton, call-to-action et exemples concrets de relance après une réunion, une démo ou un salon."
 pubDate: "2024-07-30T20:21:19.000Z"
 updatedDate: "2024-07-30T20:26:51.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Lifestyle"
 heroImage: "/uploads/2024/07/comment-relancer-un-email-1.webp"
-heroImageAlt: "Comment relancer un mail efficacement : Conseils pratiques et exemples concrets"
+heroImageAlt: "Mains d'un professionnel tapant un message sur un ordinateur portable, devant des gratte-ciel illuminés au crépuscule"
 readingTime: 4
 ---
 

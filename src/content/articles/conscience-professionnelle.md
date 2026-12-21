@@ -1,6 +1,6 @@
 ---
 title: "Conscience pro : Le facteur secret pour réussir votre carrière !"
-description: "La conscience professionnelle est une notion fondamentale dans le monde du travail. Elle désigne cette attention qu'un individu porte à ses devoirs professionnels, en mettant un point d'honneur à acco"
+description: "Conscience professionnelle : définition, influence sur l'équipe, avantages et limites, et évolution de cette valeur dans le monde du travail actuel."
 pubDate: "2024-10-01T14:56:54.000Z"
 updatedDate: "2024-10-02T13:32:06.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Entreprise"
 heroImage: "/uploads/2024/10/conscience-professionnelle.webp"
-heroImageAlt: "Conscience pro : Le facteur secret pour réussir votre carrière !"
+heroImageAlt: "Femme prenant des notes avec soin à son bureau, entre ordinateur portable, post-it et café"
 readingTime: 6
 ---
 

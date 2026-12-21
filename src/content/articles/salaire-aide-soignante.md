@@ -1,13 +1,13 @@
 ---
 title: "Le salaire des aides-soignantes en France : Ce qu'il faut savoir"
-description: "L'évolution du salaire d'une aide-soignante en France est déterminée par plusieurs facteurs clés, notamment l'expérience, le secteur d'emploi et la localisation géographique. En 2023, les grilles sala"
+description: "Salaire d'une aide-soignante en France : environ 1 700 euros bruts en début de carrière, écarts public et privé, primes, évolution et différences régionales."
 pubDate: "2024-11-30T18:56:07.000Z"
 updatedDate: "2024-11-30T18:56:07.000Z"
 author: "François Aublin"
 categories:
   - "Finance"
 heroImage: "/uploads/2024/11/a_realistic_photograph_of_a_compassionat.webp"
-heroImageAlt: "Le salaire des aides-soignantes en France : Ce qu'il faut savoir"
+heroImageAlt: "Aide-soignante en tenue bleue debout dans une chambre d'hôpital, un lit médicalisé en arrière-plan"
 readingTime: 4
 ---
 

@@ -1,8 +1,6 @@
 ---
 title: "Comment passer de TTC à HT? Simulateur Gratuit et Guide Complet"
-title_tag: "Simulateur Gratuit pour Passer de TTC à HT | Business Trendz"
 description: "Simulateur gratuit pour passer du TTC au HT en ligne + formule HT = TTC ÷ (1 + taux), tableau des taux TVA, 5 exemples concrets et cas auto-entrepreneur."
-slug: passer-de-ttc-a-hors-taxe
 pubDate: 2026-05-24T00:00:00.000Z
 updatedDate: 2026-05-24T00:00:00.000Z
 heroImage: /uploads/2026/05/passer-de-ttc-a-hors-taxe.webp

@@ -1,13 +1,13 @@
 ---
 title: "Royalties : Le truc caché que les pros ne veulent pas que vous sachiez !"
-description: "Les royalties, ou redevances, sont essentielles dans des secteurs variés comme la musique, l'édition, et la technologie, représentant des paiements réguliers pour l'utilisation d'une propriété intelle"
+description: "Royalties : définition des redevances, fonctionnement dans la musique, l'édition et la tech, méthodes de calcul, cadre légal et pistes pour les maximiser."
 pubDate: "2024-10-01T17:20:06.000Z"
 updatedDate: "2024-10-02T13:31:51.000Z"
 author: "François Aublin"
 categories:
   - "Business"
 heroImage: "/uploads/2024/10/royalties-def.webp"
-heroImageAlt: "Royalties : Le truc caché que les pros ne veulent pas que vous sachiez !"
+heroImageAlt: "Musiciens discutant autour d'une table de mixage dans un studio d'enregistrement, photo noir et blanc"
 readingTime: 5
 ---
 

@@ -1,13 +1,13 @@
 ---
 title: "Comment Calculer la Taxe sur les Véhicules de Société (TVS)"
-description: "La Taxe sur les Véhicules de Société (TVS) est une obligation fiscale pour les entreprises utilisant des véhicules à des fins professionnelles. Son calcul repose sur les émissions de CO2 et la puissan"
+description: "Comment calculer la taxe sur les véhicules de société (TVS) : barème CO2 WLTP, puissance fiscale, exonérations des hybrides et électriques, déclaration."
 pubDate: "2025-03-20T18:02:55.000Z"
 updatedDate: "2025-03-20T18:02:56.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2025/03/luxury-sports-car-modern-city-streets-generated-by-ai-1-scaled.webp"
-heroImageAlt: "Comment Calculer la Taxe sur les Véhicules de Société (TVS)"
+heroImageAlt: "Voiture électrique noire branchée à une borne de recharge, garée le long d’un trottoir en ville"
 readingTime: 5
 ---
 

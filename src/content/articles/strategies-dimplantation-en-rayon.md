@@ -7,7 +7,7 @@ author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2025/04/portrait-man-shopping-buying-consumer-goods-scaled.webp"
-heroImageAlt: "L'impact de l'inflation sur les stratégies d'implantation en rayon"
+heroImageAlt: "Client pensif bras croisés devant un rayon de supermarché garni de bouteilles et de bocaux"
 readingTime: 3
 ---
 

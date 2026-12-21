@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Finance"
 heroImage: "/uploads/2026/06/vendre-sur-stockx.webp"
-heroImageAlt: "Comment vendre sur StockX : guide complet pour débutants"
+heroImageAlt: "Jeune homme concentré utilisant un ordinateur portable assis à une table dans un appartement lumineux"
 readingTime: 7
 ---
 
