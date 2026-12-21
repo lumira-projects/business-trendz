@@ -12,7 +12,7 @@ heroImageAlt: "Jeune femme en blazer gris souriant devant son ordinateur portabl
 readingTime: 8
 ---
 
-Le salaire minimum d'un alternant en contrat d'apprentissage va de 27 % à 100 % du Smic, soit de 512,28 € à 1 897,35 € brut par mois, selon son âge et son année de contrat. En contrat de professionnalisation, il va de 55 % du Smic (1 043,55 €) à 100 % du Smic, selon l'âge et le niveau de diplôme.
+Le salaire minimum d'un alternant en contrat d'apprentissage va de 27 % à 100 % du Smic, soit de 512,28 € à 1 897,35 € brut par mois, selon son âge et son année de contrat. En contrat de professionnalisation, il va de 55 % du Smic (1 043,54 €) à 100 % du Smic, selon l'âge et le niveau de diplôme.
 
 Ces montants sont des minimums légaux publiés par [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F2918), calculés sur le [Smic mensuel brut](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300) de 1 897,35 € (12,51 € de l'heure) pour 35 heures par semaine. Une convention collective ou l'employeur peuvent prévoir davantage.
 
@@ -72,7 +72,7 @@ En contrat de professionnalisation, le salaire minimum va de 55 % du Smic pour u
 
 | Âge | Niveau inférieur au bac pro | Bac pro ou diplôme supérieur |
 |---|---|---|
-| Moins de 21 ans | 55 % (1 043,55 €) | 65 % (1 233,28 €) |
+| Moins de 21 ans | 55 % (1 043,54 €) | 65 % (1 233,28 €) |
 | 21 à 25 ans | 70 % (1 328,15 €) | 80 % (1 517,88 €) |
 | 26 ans et plus | Smic (1 897,35 €), ou 85 % du minimum conventionnel s'il est plus élevé | Même règle |
 
@@ -84,7 +84,7 @@ Source : [fiche Service-Public.fr sur le contrat de professionnalisation](https:
 
 | Profil (1re année) | Apprentissage | Professionnalisation |
 |---|---|---|
-| 19 ans, sans bac pro | 815,86 € | 1 043,55 € |
+| 19 ans, sans bac pro | 815,86 € | 1 043,54 € |
 | 19 ans, avec bac pro | 815,86 € | 1 233,28 € |
 | 23 ans, avec bac pro | 1 005,60 € | 1 517,88 € |
 | 27 ans | 1 897,35 € | 1 897,35 € |
@@ -136,7 +136,7 @@ En cas d'écart, signalez-le d'abord au service RH ou à votre maître d'apprent
 
 ### Quel est le salaire d'un alternant de 18 ans ?
 
-En contrat d'apprentissage, un alternant de 18 ans perçoit au minimum 43 % du Smic en 1re année, soit 815,86 € brut par mois, puis 51 % en 2e année (967,65 €) et 67 % en 3e année (1 271,22 €). Pour un contrat commencé depuis le 1er mars 2025, ces 815,86 € sont aussi le montant net, car ils restent sous le seuil d'exonération de 948,68 €. En contrat de professionnalisation, le minimum est de 55 % du Smic sans bac pro (1 043,55 €) et de 65 % avec un bac pro (1 233,28 €).
+En contrat d'apprentissage, un alternant de 18 ans perçoit au minimum 43 % du Smic en 1re année, soit 815,86 € brut par mois, puis 51 % en 2e année (967,65 €) et 67 % en 3e année (1 271,22 €). Pour un contrat commencé depuis le 1er mars 2025, ces 815,86 € sont aussi le montant net, car ils restent sous le seuil d'exonération de 948,68 €. En contrat de professionnalisation, le minimum est de 55 % du Smic sans bac pro (1 043,54 €) et de 65 % avec un bac pro (1 233,28 €).
 
 ### Un alternant est-il payé pendant les cours ?
 
@@ -156,7 +156,7 @@ C'est l'employeur qui verse le salaire de l'alternant chaque mois, avec une fich
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Quel est le salaire d'un alternant de 18 ans ?","acceptedAnswer":{"@type":"Answer","text":"En contrat d'apprentissage, un alternant de 18 ans perçoit au minimum 43 % du Smic en 1re année, soit 815,86 € brut par mois, puis 51 % en 2e année (967,65 €) et 67 % en 3e année (1 271,22 €). Pour un contrat commencé depuis le 1er mars 2025, ces 815,86 € sont aussi le montant net, car ils restent sous le seuil d'exonération de 948,68 €. En contrat de professionnalisation, le minimum est de 55 % du Smic sans bac pro (1 043,55 €) et de 65 % avec un bac pro (1 233,28 €)."}},
+{"@type":"Question","name":"Quel est le salaire d'un alternant de 18 ans ?","acceptedAnswer":{"@type":"Answer","text":"En contrat d'apprentissage, un alternant de 18 ans perçoit au minimum 43 % du Smic en 1re année, soit 815,86 € brut par mois, puis 51 % en 2e année (967,65 €) et 67 % en 3e année (1 271,22 €). Pour un contrat commencé depuis le 1er mars 2025, ces 815,86 € sont aussi le montant net, car ils restent sous le seuil d'exonération de 948,68 €. En contrat de professionnalisation, le minimum est de 55 % du Smic sans bac pro (1 043,54 €) et de 65 % avec un bac pro (1 233,28 €)."}},
 {"@type":"Question","name":"Un alternant est-il payé pendant les cours ?","acceptedAnswer":{"@type":"Answer","text":"Oui : le temps passé en centre de formation (CFA ou organisme de formation) est du temps de travail effectif, rémunéré au même titre que les périodes en entreprise, selon Service-Public.fr. Le salaire mensuel est donc versé normalement, quel que soit le rythme d'alternance, par exemple deux jours de cours et trois jours en entreprise. L'alternant ne peut pas être payé uniquement pour ses jours de présence dans l'entreprise."}},
 {"@type":"Question","name":"Un alternant a-t-il droit à des congés payés ?","acceptedAnswer":{"@type":"Answer","text":"Oui : comme tout salarié, l'alternant acquiert 2,5 jours ouvrables de congés payés par mois de travail effectif, soit 5 semaines par an, à prendre pendant les périodes en entreprise en accord avec l'employeur. L'apprenti bénéficie aussi d'un congé supplémentaire de 5 jours ouvrables, rémunéré, pour préparer ses examens, à prendre dans le mois qui précède les épreuves, selon Service-Public.fr."}},
 {"@type":"Question","name":"Le salaire d'un apprenti augmente-t-il en cours d'année ?","acceptedAnswer":{"@type":"Answer","text":"Oui, dans deux cas : quand l'apprenti change de tranche d'âge et à chaque date anniversaire du contrat. La hausse liée à l'âge prend effet le 1er jour du mois qui suit son anniversaire, par exemple au 1er avril pour un apprenti qui fête ses 21 ans en mars, qui passe alors de 43 % à 53 % du Smic en 1re année."}},

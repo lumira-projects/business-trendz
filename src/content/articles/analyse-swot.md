@@ -16,7 +16,7 @@ L'analyse SWOT est un outil de diagnostic stratégique qui classe en quatre case
 
 En français, on parle aussi de matrice **FFOM** (Forces, Faiblesses, Opportunités, Menaces) ou **AFOM** (Atouts au lieu de Forces). L'outil sert avant une décision : création d'entreprise, lancement d'un produit, entrée sur un nouveau marché, réponse à un concurrent.
 
-L'étape que la plupart des modèles oublient est la **matrice SWOT croisée**, qui transforme le constat en plan d'action.
+L'étape qui transforme le constat en plan d'action est la **matrice SWOT croisée**, détaillée plus bas.
 
 ## Que veut dire SWOT ?
 
