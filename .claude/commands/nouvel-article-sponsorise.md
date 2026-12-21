@@ -40,6 +40,6 @@ Comme dans `CLAUDE.md`, avec `author: "Partenariat éditorial"`.
 
 - Image hero générée selon la direction artistique de `CLAUDE.md`, sans logo ni marque du client.
 - `npm run check -- [slug]` puis `npm run build`, corrige tout.
-- Pipeline git de `CLAUDE.md` jusqu'au push sur `main`.
+- Pipeline git de `CLAUDE.md` jusqu'au push sur `main`, puis mise à jour de la ligne Notion (section « Suivi Notion » de `CLAUDE.md`, Auteur = Partenariat éditorial).
 
 Termine par l'URL publiée et la liste des liens sponsorisés placés (ancre et URL), prête à envoyer au client.
