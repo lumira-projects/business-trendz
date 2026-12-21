@@ -177,7 +177,7 @@ Modèles prêts à copier : `.claude/references/infographies.html` (grille de m�
 node scripts/generate-hero.mjs [slug] "[prompt en anglais]"
 ```
 
-FLUX.1-schnell via Hugging Face (gratuit, token `HF_TOKEN` dans `.env.local`). Le script écrit `public/uploads/YYYY/MM/[slug].webp` (webp qualité 85) et affiche la valeur de `heroImage`.
+FLUX.2 klein 4B via **Cloudflare Workers AI** (quota gratuit : 10 000 Neurons par jour, environ 60 images, remis à zéro à 00:00 UTC). Identifiants dans `.env.local` : `CLOUDFLARE_ACCOUNT_ID` et `CLOUDFLARE_API_TOKEN` (token avec la permission « Workers AI »). Le script écrit `public/uploads/YYYY/MM/[slug].webp` (1344x768, webp qualité 85) et affiche la valeur de `heroImage`. Une erreur 429 signifie que le quota du jour est atteint.
 
 ### Direction artistique
 
