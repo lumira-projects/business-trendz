@@ -7,7 +7,7 @@ author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2024/08/salaire-infirmiere.webp"
-heroImageAlt: "Salaire des infirmières en France en 2024 : tout savoir"
+heroImageAlt: "Infirmier en tenue de soins turquoise, stéthoscope autour du cou, posant devant un bâtiment hospitalier"
 readingTime: 4
 ---
 

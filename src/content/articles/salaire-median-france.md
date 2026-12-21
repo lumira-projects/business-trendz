@@ -1,17 +1,11 @@
 ---
 title: "Salaire médian France 2026 : chiffre INSEE, régions, secteurs et déciles"
-title_tag: "Salaire médian France 2026 : chiffre, régions, secteurs | Business Trendz"
 description: "Découvrez le salaire médian en France en 2026 (2 190 € net selon INSEE), avec déciles, régions, secteurs, écart femmes-hommes et comparaison Eurostat."
-meta_description: "Découvrez le salaire médian en France en 2026 (2 190 € net selon INSEE), avec déciles, régions, secteurs, écart femmes-hommes et comparaison Eurostat."
-slug: "salaire-median-france"
-date: "2026-05-19"
 pubDate: "2024-08-28T15:25:07.000Z"
 updatedDate: "2026-05-19T00:00:00.000Z"
 categories:
   - "Finance"
   - "Business"
-image: "/uploads/2024/08/salaire-median-france.webp"
-image_alt: "Salaire médian France 2026 : graphique INSEE des déciles et régions"
 heroImage: "/uploads/2024/08/salaire-median-france.webp"
 heroImageAlt: "Salaire médian France 2026 : graphique INSEE des déciles et régions"
 author: "François Aublin"

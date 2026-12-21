@@ -1,16 +1,11 @@
 ---
 title: "Meilleur site pour investir en bourse en 2026 : comparatif par profil"
-title_tag: "Meilleur site pour investir en bourse 2026 | Business Trendz"
 description: "Comparez les meilleurs sites pour investir en bourse en 2026 : Trade Republic, XTB, DEGIRO, Revolut, Fortuneo, Saxo, IBKR. Profils, frais, fiscalité, PEA vs CTO."
-meta_description: "Comparez les meilleurs sites pour investir en bourse en 2026 : Trade Republic, XTB, DEGIRO, Revolut, Fortuneo, Saxo, IBKR. Profils, frais, fiscalité, PEA vs CTO."
-slug: "meilleur-site-investir-bourse"
-date: "2026-05-19"
 pubDate: "2026-05-19T00:00:00.000Z"
 updatedDate: "2026-05-23T00:00:00.000Z"
 categories:
   - "Finance"
   - "Entrepreneuriat"
-image: "/uploads/2026/05/meilleur-site-investir-bourse.webp"
 heroImage: "/uploads/2026/05/meilleur-site-investir-bourse.webp"
 heroImageAlt: "Dirigeant comparant les meilleurs sites pour investir en bourse sur écran d'ordinateur"
 author: "François Aublin"

@@ -1,6 +1,6 @@
 ---
 title: "Comment calculer un ratio : formule, types et exemples pratiques"
-description: "Comment calculer un ratio financier, marketing ou RH ? Formule de base, types de ratios, exemples chiffrés et benchmarks 2026 par secteur pour analyser et piloter votre activité."
+description: "Comment calculer un ratio financier, marketing ou RH : formule universelle, principaux types de ratios, exemples chiffrés et benchmarks par secteur d'activité."
 pubDate: "2026-06-06T08:00:00.000Z"
 updatedDate: "2026-06-06T08:00:00.000Z"
 author: "François Aublin"

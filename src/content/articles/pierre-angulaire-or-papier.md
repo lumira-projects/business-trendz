@@ -1,13 +1,13 @@
 ---
 title: "Livret OZ : la pierre angulaire patrimoniale 100 % or papier signée Financière du Nogentais"
-description: "La Financière du Nogentais (FDNGT) – holding familiale créée en 1985, capital social 277 582 696 € et fonds propres 108 M€ – lance le Livret OZ, solution d’or papier cantonné pensée pour les patrimoin"
+description: "Livret OZ de la Financière du Nogentais : fonctionnement de cet or papier cantonné, profil de la holding, comparatif avec les ETF or et mentions légales."
 pubDate: "2025-07-09T23:38:13.000Z"
 updatedDate: "2025-07-09T23:42:19.000Z"
 author: "François Aublin"
 categories:
   - "Finance"
 heroImage: "/uploads/2025/07/assets_task_01jzrrxxjwetyrhkd31vkqy404_1752104461_img_1-2-1.webp"
-heroImageAlt: "Livret OZ : la pierre angulaire patrimoniale 100 % or papier signée Financière du Nogentais"
+heroImageAlt: "Homme en costume dans un bureau désignant un ordinateur affichant une courbe, à côté d'un lingot d'or"
 readingTime: 4
 ---
 

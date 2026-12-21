@@ -1,6 +1,6 @@
 ---
 title: "Comment calculer son chiffre d’affaires? Définition et exemple"
-description: "Calculer son chiffre d'affaires (CA) est une étape cruciale pour toute entreprise, qu'elle soit en démarrage ou déjà bien établie. Le chiffre d'affaires permet non seulement de mesurer la performance "
+description: "Comment calculer son chiffre d'affaires : définition du CA, formule avec exemple, chiffre d'affaires prévisionnel et leviers pour l'optimiser."
 pubDate: "2024-07-23T20:18:39.000Z"
 updatedDate: "2024-07-28T10:59:48.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Entreprise"
 heroImage: "/uploads/2024/07/BT-CA.webp"
-heroImageAlt: "Comment calculer son chiffre d’affaires? Définition et exemple"
+heroImageAlt: "Équipe en réunion autour d'une table analysant des graphiques de ventes sur écrans et tablettes"
 readingTime: 4
 ---
 

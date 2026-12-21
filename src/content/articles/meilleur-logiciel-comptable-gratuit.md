@@ -1,9 +1,6 @@
 ---
 title: "Meilleur logiciel comptable gratuit en 2026 : comparatif par profil et régime fiscal"
-title_tag: "Meilleur logiciel comptable gratuit 2026 : comparatif | Business Trendz"
 description: "Comparez les meilleurs logiciels comptables gratuits en 2026 par profil et régime fiscal, avec la conformité à la facturation électronique 2026-2027."
-meta_description: "Comparez les meilleurs logiciels comptables gratuits en 2026 par profil et régime fiscal, avec la conformité à la facturation électronique 2026-2027."
-slug: "meilleur-logiciel-comptable-gratuit"
 pubDate: "2026-05-19T00:00:00.000Z"
 updatedDate: "2026-05-19T00:00:00.000Z"
 categories:

@@ -1,13 +1,13 @@
 ---
 title: "Méthode CROC : Optimiser les Appels Téléphoniques en Prospection et en Vente"
-description: "Dans le domaine de la prospection commerciale et des ventes, une méthode structurée peut faire toute la différence entre un appel réussi et une opportunité manquée. La méthode CROC, qui signifie Conta"
+description: "Méthode CROC (Contact, Raison, Objectif, Conclusion) : les 4 étapes pour réussir vos appels de prospection, comparaison avec d'autres techniques et conseils."
 pubDate: "2024-08-27T18:58:18.000Z"
 updatedDate: "2024-08-27T18:58:19.000Z"
 author: "François Aublin"
 categories:
   - "Business"
 heroImage: "/uploads/2024/08/a_realistic_photograph_of_a_professional_33f4a4d9-3ee7-486f-b197-712826786504.webp"
-heroImageAlt: "Méthode CROC : Optimiser les Appels Téléphoniques en Prospection et en Vente"
+heroImageAlt: "Commercial aux cheveux gris en appel téléphonique, consultant ses notes de prospection à son bureau"
 readingTime: 5
 ---
 

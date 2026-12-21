@@ -1,6 +1,6 @@
 ---
 title: "Le guide du crédit-bailleur"
-description: "Le crédit-bail est une solution de financement prisée par les entreprises souhaitant préserver leur trésorerie tout en accédant à des équipements performants. Au cœur de ce dispositif, le crédit-baill"
+description: "Crédit-bailleur : rôle de cet acteur du crédit-bail, ses missions auprès des entreprises et les bénéfices de ce financement pour préserver votre trésorerie."
 pubDate: "2025-10-12T14:47:09.000Z"
 updatedDate: "2025-10-12T14:47:10.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Finance"
   - "Immobilier"
 heroImage: "/uploads/2025/10/des-partenaires-commerciaux-discutent-d-un-contrat-1-scaled.webp"
-heroImageAlt: "Le guide du crédit-bailleur"
+heroImageAlt: "Femme et homme souriants relisant ensemble un contrat papier assis à une table de bureau"
 readingTime: 3
 ---
 

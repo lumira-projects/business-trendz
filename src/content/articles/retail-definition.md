@@ -1,6 +1,6 @@
 ---
 title: "Retail : Définition & Tendances"
-description: "Le terme \"retail\" trouve son origine dans le commerce de détail, se référant à la vente de produits directement aux consommateurs finaux en petites quantités. En tant que dernier maillon de la chaîne "
+description: "Retail : définition du commerce de détail, rôle dans la chaîne de distribution, tendances, innovations technologiques et solutions pour l'expérience client."
 pubDate: "2024-08-05T16:51:15.000Z"
 updatedDate: "2024-08-13T09:58:57.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Marketing"
 heroImage: "/uploads/2024/08/retail-definition-1.webp"
-heroImageAlt: "Retail : Définition & Tendances"
+heroImageAlt: "Femme portant un casque de réalité virtuelle dans une galerie commerciale animée bordée de boutiques"
 readingTime: 5
 ---
 

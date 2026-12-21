@@ -1,8 +1,6 @@
 ---
 title: "Les 10 meilleures entreprises informatiques à Lyon en 2026 : notre sélection"
-title_tag: "Entreprise informatique Lyon 2026 : top 10 | Business Trendz"
 description: "Trouvez la meilleure entreprise informatique à Lyon : maintenance, infogérance, dépannage, cloud. Notre sélection des 10 prestataires les mieux notés en 2026."
-slug: entreprise-informatique-lyon
 pubDate: 2026-05-23T00:00:00.000Z
 updatedDate: 2026-05-24T00:00:00.000Z
 heroImage: /uploads/2026/05/entreprise-informatique-lyon.webp

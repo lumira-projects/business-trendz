@@ -1,6 +1,6 @@
 ---
 title: "Comment tenir un livre de compte pour son entreprise"
-description: "Gérer les finances d'une entreprise, qu'elle soit petite ou grande, nécessite une rigueur et une organisation sans faille. Tenir un livre de compte est une méthode incontournable pour suivre les recet"
+description: "Comment tenir un livre de compte pour son entreprise : outils, mentions obligatoires, étapes pour noter recettes et dépenses, modèles et obligations fiscales."
 pubDate: "2024-07-27T12:34:57.000Z"
 updatedDate: "2024-07-28T11:21:00.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Entreprise"
   - "Finance"
 heroImage: "/uploads/2024/07/hugo.primelis_Create_a_hyper-realistic_high-resolution_image_-_2647db12-787f-4dd5-b74e-c8368b13d4a5.webp"
-heroImageAlt: "Comment tenir un livre de compte pour son entreprise"
+heroImageAlt: "Bureau lumineux avec étagères en bois remplies de classeurs et de dossiers comptables bien rangés"
 readingTime: 4
 ---
 

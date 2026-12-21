@@ -1,13 +1,13 @@
 ---
 title: "CSP+: définition et à quoi ça sert ?"
-description: "Les catégories socio-professionnelles (CSP) et plus spécifiquement les CSP+ jouent un rôle essentiel dans le monde du marketing et de la segmentation en France. Ces segments permettent aux spécialiste"
+description: "CSP+ : définition selon l'INSEE, différence entre CSP, CSP+ et PCS, usage pour le ciblage marketing des annonceurs et ajustement des campagnes publicitaires."
 pubDate: "2024-07-31T13:33:31.000Z"
 updatedDate: "2024-08-12T10:05:36.000Z"
 author: "François Aublin"
 categories:
   - "Marketing"
 heroImage: "/uploads/2024/07/csp-def-2.webp"
-heroImageAlt: "CSP+: définition et à quoi ça sert ?"
+heroImageAlt: "Analyste marketing consultant des graphiques et tableaux de bord sur un grand écran dans un open space"
 readingTime: 4
 ---
 

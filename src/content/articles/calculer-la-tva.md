@@ -1,6 +1,6 @@
 ---
 title: "Comment calculer une TVA : tout ce que vous devez savoir"
-description: "La taxe sur la valeur ajoutée (TVA) est un élément essentiel des transactions commerciales, tant pour les produits que pour les services. Elle représente une source de revenu significative pour l'État"
+description: "Comment calculer la TVA à partir d'un prix HT ou TTC : formules simples, taux en vigueur en France, exemples chiffrés, TVA collectée et TVA déductible."
 pubDate: "2024-08-15T15:55:32.000Z"
 updatedDate: "2024-08-15T15:55:52.000Z"
 author: "François Aublin"
@@ -10,7 +10,7 @@ categories:
   - "Finance"
   - "Fiscalité"
 heroImage: "/uploads/2024/08/Capture-decran-2024-08-15-a-17.50.53.webp"
-heroImageAlt: "Comment calculer une TVA : tout ce que vous devez savoir"
+heroImageAlt: "Homme à lunettes relisant une facture, stylo en main, avec deux calculatrices posées sur son bureau"
 readingTime: 5
 ---
 

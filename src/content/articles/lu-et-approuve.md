@@ -1,6 +1,6 @@
 ---
 title: "\"Lu et approuvé\" : quelle valeur juridique ?"
-description: "Dans le droit des contrats en France, la mention manuscrite \"lu et approuvé\" a longtemps été une formule couramment utilisée. Bien ancrée dans les pratiques, elle continue de soulever des questions qu"
+description: "Lu et approuvé : origine de la mention dans le Code civil, réforme qui l'a supprimée, valeur juridique et rares cas où une mention manuscrite reste exigée."
 pubDate: "2024-08-12T13:24:30.000Z"
 updatedDate: "2024-08-12T13:25:05.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Entreprise"
   - "Lifestyle"
 heroImage: "/uploads/2024/08/lu-et-approuve.webp"
-heroImageAlt: "\"Lu et approuvé\" : quelle valeur juridique ?"
+heroImageAlt: "Femme relisant attentivement un document à un bureau en bois devant une bibliothèque d'ouvrages juridiques"
 readingTime: 5
 ---
 

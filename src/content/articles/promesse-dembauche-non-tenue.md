@@ -1,13 +1,13 @@
 ---
 title: "Promesse d'embauche non tenue : que faire ?"
-description: "L'embauche est une phase cruciale tant pour l'employeur que pour le candidat. Elle est souvent matérialisée par une promesse d'embauche, un engagement moral et parfois contractuel de la part de l'entr"
+description: "Promesse d'embauche non tenue : différence entre offre et promesse de contrat, conséquences pour l'employeur, recours et indemnités possibles pour le candidat."
 pubDate: "2024-08-05T17:04:36.000Z"
 updatedDate: "2024-08-12T10:04:56.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2024/08/promesse-dembauche-non-tenue-1.webp"
-heroImageAlt: "Promesse d'embauche non tenue : que faire ?"
+heroImageAlt: "Femme et homme en tenue professionnelle face à face dans un bureau vitré, échange tendu"
 readingTime: 4
 ---
 

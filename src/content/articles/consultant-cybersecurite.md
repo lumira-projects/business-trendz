@@ -1,6 +1,6 @@
 ---
 title: "Consultant en cybersécurité : rôle, salaire et comment en devenir un en 2026"
-description: "Tout sur le métier de consultant en cybersécurité : spécialisations, missions, salaires 2026, certifications, cadre légal et conseils pour trouver sa première mission en France."
+description: "Consultant en cybersécurité : missions, spécialisations, compétences, formations, salaires 2026, salarié ou freelance et conseils pour une première mission."
 pubDate: "2026-06-06T00:00:00.000Z"
 updatedDate: "2026-06-06T00:00:00.000Z"
 author: "François Aublin"

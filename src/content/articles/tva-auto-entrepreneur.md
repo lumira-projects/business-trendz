@@ -1,13 +1,13 @@
 ---
 title: "TVA auto-entrepreneurs : comprendre les seuils et obligations"
-description: "Les auto-entrepreneurs bénéficient souvent d'une exonération de TVA, mais cela dépend de plusieurs facteurs. Le régime de la franchise en base de TVA leur permet d'être exemptés de cette taxe tant qu'"
+description: "TVA auto-entrepreneurs : seuils de la franchise en base, obligations en cas de dépassement, taux applicables, avantages et inconvénients de facturer la TVA."
 pubDate: "2024-08-13T09:05:48.000Z"
 updatedDate: "2024-08-13T09:08:04.000Z"
 author: "François Aublin"
 categories:
   - "Fiscalité"
 heroImage: "/uploads/2024/08/tva-auto-entrepreneur.webp"
-heroImageAlt: "TVA auto-entrepreneurs : comprendre les seuils et obligations"
+heroImageAlt: "Auto-entrepreneur à lunettes vérifiant une facture devant son ordinateur portable, calculatrices sur le bureau"
 readingTime: 5
 ---
 

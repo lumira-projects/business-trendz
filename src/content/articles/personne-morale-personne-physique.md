@@ -1,6 +1,6 @@
 ---
 title: "Personne morale et personne physique, quelle différence ?"
-description: "Les concepts de personnalité juridique des personnes physiques et personnalité morale des personnes morales sont essentiels pour comprendre divers aspects du droit public et du droit privé ainsi que d"
+description: "Personne morale et personne physique : définitions, différences de personnalité juridique, responsabilités et exemples concrets pour bien choisir votre statut."
 pubDate: "2024-07-09T19:18:21.000Z"
 updatedDate: "2024-07-23T19:57:22.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Entreprise"
   - "Formation"
 heroImage: "/uploads/2024/07/view-professional-business-people-working-together-scaled.jpg-2-1.webp"
-heroImageAlt: "Personne morale et personne physique, quelle différence ?"
+heroImageAlt: "Homme en costume signant un document juridique au stylo lors d'une réunion autour d'une table"
 readingTime: 6
 ---
 

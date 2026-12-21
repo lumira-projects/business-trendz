@@ -1,9 +1,6 @@
 ---
 title: "Matrice McKinsey : Le guide complet pour l'analyse stratégique de portefeuille"
-title_tag: "Matrice McKinsey : guide complet et utilisation pratique | Business Trendz"
 description: "Découvrez la matrice McKinsey (GE-McKinsey) : définition, fonctionnement, guide en 5 étapes, comparaison BCG, étude de cas et template téléchargeable."
-meta_description: "Découvrez la matrice McKinsey (GE-McKinsey) : définition, fonctionnement, guide en 5 étapes, comparaison BCG, étude de cas et template téléchargeable."
-slug: "matrice-mckinsey"
 pubDate: "2026-05-23T00:00:00.000Z"
 updatedDate: "2026-05-23T00:00:00.000Z"
 categories:

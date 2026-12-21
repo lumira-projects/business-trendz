@@ -1,6 +1,6 @@
 ---
 title: "La Financière de Grenelle : architecture patrimoniale bâtie pour le temps long"
-description: "Présentation de la Financière de Grenelle, holding patrimoniale basée au Touquet-Paris-Plage : capital de 110 M€, 21 solutions d'investissement, approche 360° pour dirigeants et grandes fortunes."
+description: "La Financière de Grenelle, holding patrimoniale : capital de 110 M€, 21 solutions d'investissement et approche 360° pour dirigeants et grandes fortunes."
 pubDate: "2026-06-02T00:00:00.000Z"
 updatedDate: "2026-06-02T00:00:00.000Z"
 author: "Partenariat éditorial"

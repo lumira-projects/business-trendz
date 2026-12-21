@@ -1,13 +1,13 @@
 ---
 title: "Les avancées récentes en spectrométrie de masse et leurs applications industrielles |"
-description: "La spectrométrie de masse est une technique analytique essentielle en physique et en chimie, utilisée pour identifier et quantifier les molécules en fonction de leur masse. Ces dernières années, des p"
+description: "Spectrométrie de masse : avancées technologiques récentes, applications industrielles, impact sur l'environnement et la santé publique, et défis à venir."
 pubDate: "2024-11-21T17:21:10.000Z"
 updatedDate: "2024-11-21T17:21:11.000Z"
 author: "François Aublin"
 categories:
   - "High Tech"
 heroImage: "/uploads/2024/11/images-that-simulate-x-rays-with-neon-colors-1-scaled.webp"
-heroImageAlt: "Les avancées récentes en spectrométrie de masse et leurs applications industrielles |"
+heroImageAlt: "Scientifique en blouse et lunettes de protection examinant une image lumineuse dans un laboratoire"
 readingTime: 3
 ---
 

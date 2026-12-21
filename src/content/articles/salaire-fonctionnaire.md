@@ -1,13 +1,13 @@
 ---
 title: "Salaire fonctionnaire : structure, calcul et paiement en 2024"
-description: "Le salaire des fonctionnaires en France est un sujet essentiel car il détermine non seulement leurs conditions de vie, mais aussi la structure de leur travail au quotidien. Composé principalement du t"
+description: "Salaire fonctionnaire en 2024 : traitement indiciaire, primes, calcul de la rémunération, calendrier de paiement et solutions en cas de retard de versement."
 pubDate: "2024-08-11T18:01:32.000Z"
 updatedDate: "2024-08-12T10:04:47.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2024/08/salaire-fonctionnaire.webp"
-heroImageAlt: "Salaire fonctionnaire : structure, calcul et paiement en 2024"
+heroImageAlt: "Fonctionnaire à lunettes examinant attentivement une fiche de paie et des documents à son bureau"
 readingTime: 4
 ---
 

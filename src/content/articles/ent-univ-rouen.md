@@ -1,6 +1,6 @@
 ---
 title: "ENT Rouen : Guide Complet pour Accéder et Utiliser l'Espace Numérique de l'Université"
-description: "Tout sur l'ENT Rouen : connexion, fonctionnalités, application mobile My U.Rouen, dépannage et astuces. Guide complet pour étudiants et enseignants de l'Université de Rouen."
+description: "ENT Rouen : connexion pas à pas, fonctionnalités, application My U.Rouen, solutions aux problèmes d'accès et astuces pour les étudiants et enseignants."
 pubDate: "2024-09-15T15:52:05.000Z"
 updatedDate: "2026-05-24T00:00:00.000Z"
 author: "François Aublin"
