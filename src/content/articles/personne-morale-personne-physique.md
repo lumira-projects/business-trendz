@@ -87,7 +87,7 @@ Jacques est un artisan boulanger qui souhaite ouvrir sa propre boutique. Il a de
 
 ### **Gestion Immobilière : Implique-t-elle des Personnes Physiques ou Morales ?**
 
-Marie et Alexandre possèdent un immeuble locatif via leur [SCI (société civile immobilière)](/sci-definition/). La SCI est une personne morale, ce qui permet une meilleure organisation et protection patrimoniale. Si un litige survient avec un locataire ou s'ils doivent mener des travaux importants, c'est la SCI qui endosse les obligations et non Marie ni Alexandre individuellement.
+Marie et Alexandre possèdent un immeuble locatif via leur [SCI (société civile immobilière)](/sci-definition/). La SCI est une personne morale : c'est elle qui signe les baux, perçoit les loyers et contracte les dettes. Marie et Alexandre ne sont pas pour autant à l'abri : si la SCI ne peut pas payer, ses créanciers peuvent se retourner contre eux, chacun à proportion de ses parts et sans plafond.
 
 ## **Pratiques Courantes et Recommandations**
 
