@@ -313,26 +313,6 @@ Par téléphone au 01 59 39 04 50, ou via le site <a href="https://financiere-de
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "La Financière de Grenelle : architecture patrimoniale bâtie pour le temps long",
-  "description": "Présentation de la Financière de Grenelle, holding patrimoniale basée au Touquet-Paris-Plage : capital de 110 M€, 21 solutions d'investissement, approche 360° pour dirigeants et grandes fortunes.",
-  "datePublished": "2026-06-02",
-  "dateModified": "2026-06-02",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Business Trendz",
-    "url": "https://business-trendz.com"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://business-trendz.com/articles/financiere-de-grenelle"
-  }
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {

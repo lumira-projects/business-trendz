@@ -10,9 +10,6 @@ heroImage: "/uploads/2024/07/hugo.primelis_Create_a_realistic_image_of_a_human_i
 heroImageAlt: "GED : définition et avantages"
 readingTime: 5
 ---
-
-# **Gérer efficacement les documents avec la GED : Définition et avantages**
-
 La *Gestion Électronique de Documents* (GED) est une solution informatique visant à organiser, gérer et stocker les documents d'une entreprise, que ce soit sous forme numérique ou papier. En ayant observé de près son utilisation dans plusieurs organisations, il apparaît que sa mise en place peut transformer radicalement la manière dont les entreprises manipulent leurs informations.
 
 ## **Les fonctions clés de la GED : acquisition, indexation, stockage et diffusion**

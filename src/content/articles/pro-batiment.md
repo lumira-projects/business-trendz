@@ -6,7 +6,7 @@ updatedDate: "2025-05-31T21:35:15.000Z"
 author: "François Aublin"
 categories:
   - "Business"
-heroImage: "/uploads/2025/05/f826cc93cee16211092515547fa8ff35-scaled.jpg"
+heroImage: "/uploads/2025/05/pro-batiment.webp"
 heroImageAlt: "Professionnels du bâtiment : pourquoi acheter vos outils coupants sur un site spécialisé ?"
 readingTime: 4
 ---

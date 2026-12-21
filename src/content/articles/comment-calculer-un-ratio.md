@@ -339,31 +339,6 @@ Saisissez `=A1/B1` où A1 est le numérateur et B1 le dénominateur. Pour un pou
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Comment calculer un ratio : formule, types et exemples pratiques",
-  "description": "Comment calculer un ratio financier, marketing ou RH ? Formule de base, types de ratios, exemples chiffrés et benchmarks 2026 par secteur.",
-  "author": {
-    "@type": "Person",
-    "name": "François Aublin",
-    "url": "https://business-trendz.com/auteurs/francois-aublin/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Business Trendz",
-    "url": "https://business-trendz.com"
-  },
-  "datePublished": "2026-06-06",
-  "dateModified": "2026-06-06",
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://business-trendz.com/comment-calculer-un-ratio/"
-  }
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "FAQPage",
   "mainEntity": [
     {

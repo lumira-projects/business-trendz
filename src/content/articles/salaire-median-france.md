@@ -37,7 +37,7 @@ Comprendre la différence est essentiel pour interpréter correctement toute sta
 <figure style="margin:2.5em 0;font-family:Inter,-apple-system,sans-serif;border:1px solid rgba(10,10,10,0.06);border-radius:16px;overflow:hidden">
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
 <div style="padding:1.5rem 1.75rem">
-<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Repères de la distribution salariale — secteur privé France 2024 · Source : INSEE</p>
+<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Repères de la distribution salariale · secteur privé France 2024 · Source : INSEE</p>
 <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:1rem">
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">1er décile (D1)</div>
@@ -116,7 +116,7 @@ L'**Île-de-France dépasse de 27,3 % la moyenne nationale** en 2024 selon l'INS
 <figure style="margin:2.5em 0;font-family:Inter,-apple-system,sans-serif;border:1px solid rgba(10,10,10,0.06);border-radius:16px;overflow:hidden">
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
 <div style="padding:1.5rem 1.75rem">
-<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Salaire moyen net EQTP par région — France 2024 · Source : INSEE</p>
+<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Salaire moyen net EQTP par région · France 2024 · Source : INSEE</p>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:175px;max-width:175px;font-size:12px;font-weight:700;color:#1E3A8A;text-align:right">Île-de-France</div><div style="flex:1;height:26px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:100%;height:100%;background:linear-gradient(135deg,#1E3A8A,#FF6B6B)"></div></div><div style="min-width:52px;font-family:'Archivo Black',sans-serif;font-size:13px;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent">3 478 €</div></div>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:175px;max-width:175px;font-size:12px;color:#6B6B6B;text-align:right">Auvergne-Rhône-Alpes</div><div style="flex:1;height:20px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:78.2%;height:100%;background:#0A0A0A;opacity:0.15"></div></div><div style="min-width:52px;font-size:12px;color:#6B6B6B">2 720 €</div></div>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:175px;max-width:175px;font-size:12px;color:#6B6B6B;text-align:right">Provence-Alpes-Côte d'Azur</div><div style="flex:1;height:20px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:74.8%;height:100%;background:#0A0A0A;opacity:0.13"></div></div><div style="min-width:52px;font-size:12px;color:#6B6B6B">2 600 €</div></div>
@@ -173,7 +173,7 @@ La **catégorie socioprofessionnelle (CSP)** structure le salaire bien davantage
 <figure style="margin:2.5em 0;font-family:Inter,-apple-system,sans-serif;border:1px solid rgba(10,10,10,0.06);border-radius:16px;overflow:hidden">
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
 <div style="padding:1.5rem 1.75rem">
-<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Salaire moyen net EQTP par catégorie socioprofessionnelle — France 2024 · Source : INSEE</p>
+<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Salaire moyen net EQTP par catégorie socioprofessionnelle · France 2024 · Source : INSEE</p>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:160px;max-width:160px;font-size:12px;font-weight:700;color:#1E3A8A;text-align:right">Cadres</div><div style="flex:1;height:26px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:100%;height:100%;background:linear-gradient(135deg,#1E3A8A,#FF6B6B)"></div></div><div style="min-width:52px;font-family:'Archivo Black',sans-serif;font-size:13px;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent">4 630 €</div></div>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:160px;max-width:160px;font-size:12px;color:#6B6B6B;text-align:right">Prof. intermédiaires</div><div style="flex:1;height:20px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:57.5%;height:100%;background:#0A0A0A;opacity:0.15"></div></div><div style="min-width:52px;font-size:12px;color:#6B6B6B">2 660 €</div></div>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:160px;max-width:160px;font-size:12px;color:#6B6B6B;text-align:right">Ouvriers</div><div style="flex:1;height:20px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:44.3%;height:100%;background:#0A0A0A;opacity:0.12"></div></div><div style="min-width:52px;font-size:12px;color:#6B6B6B">2 050 €</div></div>
@@ -199,7 +199,7 @@ L'**écart salarial entre femmes et hommes atteint 14,0 % en EQTP dans le secteu
 <figure style="margin:2.5em 0;font-family:Inter,-apple-system,sans-serif;border:1px solid rgba(10,10,10,0.06);border-radius:16px;overflow:hidden">
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
 <div style="padding:1.5rem 1.75rem">
-<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Écart salarial femmes-hommes — France 2024 · Source : INSEE Focus n°377</p>
+<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Écart salarial femmes-hommes · France 2024 · Source : INSEE Focus n°377</p>
 <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:1rem">
 <div style="padding:1.125rem 1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.13em;text-transform:uppercase;color:#9A9A9A;margin-bottom:8px;line-height:1.4">Revenu salarial total</div>
@@ -258,7 +258,7 @@ La **France se classe au 7e rang européen** sur le salaire moyen équivalent te
 <figure style="margin:2.5em 0;font-family:Inter,-apple-system,sans-serif;border:1px solid rgba(10,10,10,0.06);border-radius:16px;overflow:hidden">
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
 <div style="padding:1.5rem 1.75rem">
-<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Salaire moyen ajusté temps plein — Europe 2023 · Source : Eurostat</p>
+<p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Salaire moyen ajusté temps plein · Europe 2023 · Source : Eurostat</p>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:130px;max-width:130px;font-size:12px;color:#6B6B6B;text-align:right">Luxembourg</div><div style="flex:1;height:20px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:100%;height:100%;background:#0A0A0A;opacity:0.15"></div></div><div style="min-width:52px;font-size:12px;color:#6B6B6B">6 755 €</div></div>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:130px;max-width:130px;font-size:12px;color:#6B6B6B;text-align:right">Danemark</div><div style="flex:1;height:20px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:85.9%;height:100%;background:#0A0A0A;opacity:0.12"></div></div><div style="min-width:52px;font-size:12px;color:#6B6B6B">5 800 €</div></div>
 <div style="display:flex;align-items:center;gap:12px;margin-bottom:7px"><div style="min-width:130px;max-width:130px;font-size:12px;color:#6B6B6B;text-align:right">Irlande</div><div style="flex:1;height:20px;background:#F0F0F0;border-radius:4px;overflow:hidden"><div style="width:79.2%;height:100%;background:#0A0A0A;opacity:0.12"></div></div><div style="min-width:52px;font-size:12px;color:#6B6B6B">5 350 €</div></div>

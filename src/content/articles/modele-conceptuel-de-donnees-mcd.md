@@ -69,9 +69,9 @@ Pour chaque entité définie, assignez les attributs correspondants permettant d
 
 Dessinez les liens entre les différentes entités. Identifiez comment ces entités se connectent et quelles relations logiques existent entre elles. Utilisez des diagrammes pour visualiser ces relations, rendant le schéma plus facile à interpréter et analyser.
 
--   *Membre* — Emprunte — *Livre*
--   *Client* — Achète — *Produit*
--   *Professeur* — Enseigne — *Cours*
+-   *Membre* - Emprunte - *Livre*
+-   *Client* - Achète - *Produit*
+-   *Professeur* - Enseigne - *Cours*
 
 ### **Exemple pratique : Modélisation d'un système de bibliothèque**
 
