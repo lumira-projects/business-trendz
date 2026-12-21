@@ -1,6 +1,6 @@
 ---
 title: "Forme juridique : L’erreur qui peut détruire votre entreprise !"
-description: "Choisir la forme juridique appropriée est une décision stratégique essentielle pour tout entrepreneur lors de la création de son entreprise. Ce choix influence non seulement la responsabilité et les o"
+description: "Forme juridique : comment ce choix engage votre responsabilité, vos obligations fiscales et sociales, le capital requis et l'avenir de votre entreprise."
 pubDate: "2024-10-01T17:27:44.000Z"
 updatedDate: "2024-10-02T13:31:35.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Entreprise"
 heroImage: "/uploads/2024/10/Civilite-et-forme-juridique.webp"
-heroImageAlt: "Forme juridique : L’erreur qui peut détruire votre entreprise !"
+heroImageAlt: "Entrepreneur à lunettes signant des documents à son bureau, entouré de piles de dossiers, en noir et blanc"
 readingTime: 4
 ---
 

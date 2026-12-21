@@ -1,6 +1,6 @@
 ---
 title: "Acheter certification Instagram : tout ce qu'il faut savoir"
-description: "Alors que les réseaux sociaux continuent de dominer notre quotidien, obtenir une certification Instagram sur des plateformes comme Instagram est devenu un objectif pour beaucoup. La certification n'es"
+description: "Acheter une certification Instagram : ce que recouvre le badge bleu, les risques des offres payantes et les alternatives pour gagner en crédibilité."
 pubDate: "2024-07-10T08:21:00.000Z"
 updatedDate: "2024-07-16T17:31:22.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Lifestyle"
   - "Marketing"
 heroImage: "/uploads/2024/07/person-creating-online-content-with-their-pets-scaled.jpg-1.webp"
-heroImageAlt: "Acheter certification Instagram : tout ce qu'il faut savoir"
+heroImageAlt: "Jeune créatrice de contenu souriante filmant une vidéo avec son chien sur un canapé, caméra sur trépied"
 readingTime: 4
 ---
 

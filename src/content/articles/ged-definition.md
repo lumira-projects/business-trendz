@@ -1,13 +1,13 @@
 ---
 title: "GED : définition et avantages"
-description: "La Gestion Électronique de Documents (GED) est une solution informatique visant à organiser, gérer et stocker les documents d'une entreprise, que ce soit sous forme numérique ou papier. En ayant obser"
+description: "GED : définition de la gestion électronique de documents, fonctions clés, avantages pour l'entreprise, différences avec les outils voisins et mise en place."
 pubDate: "2024-07-09T18:40:49.000Z"
 updatedDate: "2024-07-16T17:16:29.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2024/07/hugo.primelis_Create_a_realistic_image_of_a_human_in_a_corporat_38b5b01e-6215-4802-b689-b3082d6b78c8.webp"
-heroImageAlt: "GED : définition et avantages"
+heroImageAlt: "Homme en costume travaillant sur son ordinateur portable dans un bureau vitré face aux gratte-ciel"
 readingTime: 5
 ---
 La *Gestion Électronique de Documents* (GED) est une solution informatique visant à organiser, gérer et stocker les documents d'une entreprise, que ce soit sous forme numérique ou papier. En ayant observé de près son utilisation dans plusieurs organisations, il apparaît que sa mise en place peut transformer radicalement la manière dont les entreprises manipulent leurs informations.

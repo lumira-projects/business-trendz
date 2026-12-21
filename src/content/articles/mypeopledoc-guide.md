@@ -1,13 +1,13 @@
 ---
 title: "MyPeopleDoc : Un guide complet pour la gestion des ressources humaines"
-description: "Avec l'essor des technologies numériques, la gestion des ressources humaines (RH) n'a jamais été aussi efficace. Parmi les solutions innovantes, MyPeopleDoc se distingue par ses fonctionnalités avancé"
+description: "MyPeopleDoc : guide de la plateforme RH pour la gestion des documents, l'automatisation des tâches, l'intégration au SIRH, la sécurité et la conformité légale."
 pubDate: "2024-08-16T20:33:29.000Z"
 updatedDate: "2024-08-16T20:33:30.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2024/08/Capture-decran-2024-08-16-a-22.29.21.webp"
-heroImageAlt: "MyPeopleDoc : Un guide complet pour la gestion des ressources humaines"
+heroImageAlt: "Homme en costume consultant des documents sur une tablette, assis à une table dans un espace de travail lumineux"
 readingTime: 4
 ---
 

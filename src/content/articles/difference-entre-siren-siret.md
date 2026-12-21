@@ -1,6 +1,6 @@
 ---
 title: "Quelle est la différence entre SIREN et SIRET"
-description: "Lorsqu'on parle d'immatriculation d'entreprise, deux termes reviennent souvent : le SIREN et le SIRET. Bien que ces deux numéros soient essentiels pour identifier les entreprises en France, ils ont de"
+description: "Différence entre SIREN et SIRET : le SIREN à 9 chiffres identifie l'entreprise, le SIRET à 14 chiffres chaque établissement. Structure et usages expliqués."
 pubDate: "2024-07-26T06:01:33.000Z"
 updatedDate: "2024-07-28T11:46:30.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Entreprise"
   - "Finance"
 heroImage: "/uploads/2024/07/a_detailed_image_of_a_modern_corporate_bui_1c3af914-b0f3-4100-aca1-16cfb02146e1.webp"
-heroImageAlt: "Quelle est la différence entre SIREN et SIRET"
+heroImageAlt: "Immeuble de bureaux moderne à façade vitrée à l'angle d'une rue parisienne bordée d'immeubles haussmanniens"
 readingTime: 4
 ---
 

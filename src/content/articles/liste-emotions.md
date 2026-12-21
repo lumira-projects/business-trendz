@@ -1,13 +1,13 @@
 ---
 title: "Liste des émotions : apprenez à les comprendre et les reconnaitre"
-description: "Les émotions humaines jouent un rôle central dans notre expérience de la vie quotidienne. Les reconnaître et les nommer constitue une part essentielle du développement de l'intelligence émotionnelle. "
+description: "Liste des émotions : classification des émotions primaires et secondaires, signification de chacune et méthode pour mieux les identifier et les nommer."
 pubDate: "2024-08-02T09:00:18.000Z"
 updatedDate: "2024-08-02T09:10:30.000Z"
 author: "François Aublin"
 categories:
   - "Lifestyle"
 heroImage: "/uploads/2024/08/liste-emotions-1.webp"
-heroImageAlt: "Liste des émotions : apprenez à les comprendre et les reconnaitre"
+heroImageAlt: "Mosaïque de six visages d'hommes et de femmes exprimant la peur, la surprise et l'inquiétude"
 readingTime: 4
 ---
 

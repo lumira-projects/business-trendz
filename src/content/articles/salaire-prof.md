@@ -1,13 +1,13 @@
 ---
 title: "Salaire des professeurs : évolution et structure selon les niveaux éducatifs"
-description: "Les salaires des professeurs en France varient significativement en fonction de multiples facteurs comme le niveau d'enseignement, l'expérience professionnelle, les responsabilités supplémentaires et "
+description: "Salaire des professeurs : rémunération des enseignants du primaire, du secondaire et du supérieur, facteurs d'évolution, primes et revalorisations récentes."
 pubDate: "2024-08-13T08:50:41.000Z"
 updatedDate: "2024-08-13T08:50:42.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
 heroImage: "/uploads/2024/08/salaire-prof.webp"
-heroImageAlt: "Salaire des professeurs : évolution et structure selon les niveaux éducatifs"
+heroImageAlt: "Enseignante debout dans une salle de classe de primaire, élèves assis à leurs pupitres derrière elle"
 readingTime: 4
 ---
 

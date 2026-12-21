@@ -1,8 +1,6 @@
 ---
 title: "Les 10 meilleures entreprises informatiques à Paris en 2026 : notre sélection"
-title_tag: "Entreprise informatique Paris 2026 : top 10 | Business Trendz"
 description: "Trouvez la meilleure entreprise informatique à Paris : infogérance, dépannage, cybersécurité, cloud. Notre sélection des 10 prestataires les mieux notés en 2026."
-slug: entreprise-informatique-paris
 pubDate: 2024-08-12T00:00:00.000Z
 updatedDate: 2026-05-24T00:00:00.000Z
 heroImage: /uploads/2024/08/entreprise-informatique-paris.webp

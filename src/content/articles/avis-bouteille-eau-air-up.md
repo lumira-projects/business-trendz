@@ -1,6 +1,6 @@
 ---
 title: "Mon avis détaillé sur la bouteille d'eau Air Up : innovation, efficacité, et expérience utilisateur"
-description: "La bouteille d'eau Air Up a fait des vagues dans le marché des bouteilles d'eau avec son concept révolutionnaire utilisant des capsules de saveur. Son système unique de parfumage de l'eau attire autan"
+description: "Avis sur la bouteille d'eau Air Up après un mois d'utilisation : fonctionnement des capsules parfumées, efficacité, points forts, limites et choix des saveurs."
 pubDate: "2024-08-13T11:53:12.000Z"
 updatedDate: "2024-08-13T11:54:30.000Z"
 author: "François Aublin"
@@ -10,7 +10,7 @@ categories:
   - "Lifestyle"
   - "Marketing"
 heroImage: "/uploads/2024/08/airup-picture-of-bootles.webp"
-heroImageAlt: "Mon avis détaillé sur la bouteille d'eau Air Up : innovation, efficacité, et expérience utilisateur"
+heroImageAlt: "Trois gourdes Air Up bleue, rose et noire posées sur fond bleu, entourées de capsules de saveur colorées"
 readingTime: 4
 ---
 

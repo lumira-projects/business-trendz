@@ -1,6 +1,6 @@
 ---
 title: "Avis Dr. Smile: Découvrez l'efficacité et le confort des aligneurs dentaires"
-description: "Les aligneurs dentaires transparents ont révolutionné l'orthodontie moderne, offrant une alternative discrète et confortable aux appareils métalliques traditionnels. Parmi les leaders de cette innovat"
+description: "Avis Dr. Smile : efficacité et confort des aligneurs dentaires, service client, comparaison avec les autres solutions et témoignages de patients."
 pubDate: "2024-08-15T15:43:32.000Z"
 updatedDate: "2024-08-15T15:43:34.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Business"
   - "Entreprise"
 heroImage: "/uploads/2024/08/Capture-decran-2024-08-15-a-17.38.53.webp"
-heroImageAlt: "Avis Dr. Smile: Découvrez l'efficacité et le confort des aligneurs dentaires"
+heroImageAlt: "Jeune femme souriante plaçant un aligneur dentaire transparent sur ses dents devant un fond rose"
 readingTime: 4
 ---
 

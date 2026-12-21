@@ -1,13 +1,13 @@
 ---
 title: "Point mort : La méthode secrète pour exploser vos profits !"
-description: "Le calcul du point mort, ou seuil de rentabilité, est essentiel dans la gestion financière des entreprises, permettant de déterminer à partir de quel moment une entreprise commence à générer des profi"
+description: "Point mort : définition, étapes et formule pour calculer votre seuil de rentabilité, exemples chiffrés, point mort en jours et usage pour piloter vos décisions."
 pubDate: "2024-10-01T17:34:56.000Z"
 updatedDate: "2024-10-02T13:31:19.000Z"
 author: "François Aublin"
 categories:
   - "Business"
 heroImage: "/uploads/2024/10/calculer-le-point-mort.webp"
-heroImageAlt: "Point mort : La méthode secrète pour exploser vos profits !"
+heroImageAlt: "Gérant annotant des graphiques financiers avec un stylo à côté d'une calculatrice sur son bureau"
 readingTime: 4
 ---
 

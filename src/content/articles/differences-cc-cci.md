@@ -1,13 +1,13 @@
 ---
 title: "Quelle différence entre Cc et Cci dans les mails ?"
-description: "La communication par email est devenue un pilier de la correspondance professionnelle. Pour dynamiser notre échange d'informations, deux champs sont essentiels : le \"cc\" (copie carbone) et le \"cci\" (c"
+description: "Quelle différence entre Cc et Cci dans les mails ? Rôle de chaque champ, cas d'usage, affichage du Cci dans Gmail ou Outlook et règles de confidentialité."
 pubDate: "2024-07-09T18:13:07.000Z"
 updatedDate: "2024-07-16T17:25:43.000Z"
 author: "François Aublin"
 categories:
   - "Business"
 heroImage: "/uploads/2024/07/hugo.primelis_Create_a_realistic_image_of_a_female_entrepreneur_0b39e270-3a98-483f-b23c-ee690a5f1665.webp"
-heroImageAlt: "Quelle différence entre Cc et Cci dans les mails ?"
+heroImageAlt: "Femme d'affaires concentrée travaillant sur son ordinateur portable entourée de dossiers dans un bureau vitré"
 readingTime: 5
 ---
 La communication par email est devenue un pilier de la correspondance professionnelle. Pour dynamiser notre échange d'informations, deux champs sont essentiels : le "cc" (copie carbone) et le "cci" (copie carbone invisible). Bien que largement utilisés, leur fonctionnement précis reste flou pour beaucoup. Cet article plonge en profondeur dans leurs distinctions, utilisations typiques, aspects techniques ainsi que les bons usages associés.

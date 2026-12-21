@@ -1,6 +1,6 @@
 ---
 title: "À quel GAFAM appartient LinkedIn ? L'acquisition par Microsoft expliquée"
-description: "LinkedIn appartient à Microsoft depuis juin 2016, rachetée pour 26,2 milliards de dollars. Retour sur les raisons stratégiques, les chiffres clés et l'impact de cette acquisition majeure."
+description: "LinkedIn appartient à Microsoft, qui l'a rachetée 26,2 milliards de dollars. Raisons stratégiques, chiffres clés et impact de cette acquisition GAFAM."
 pubDate: "2024-07-10T08:40:04.000Z"
 updatedDate: "2026-06-06T00:00:00.000Z"
 author: "François Aublin"

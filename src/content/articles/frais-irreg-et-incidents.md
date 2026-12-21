@@ -1,8 +1,6 @@
 ---
 title: "Frais irrégularités et incidents : qu'est-ce que c'est et comment les éviter ?"
-title_tag: "Frais Irrégularités et Incidents Bancaires : Guide Complet 2026 | Business Trendz"
-description: "Frais pour irrégularités et incidents bancaires : types, plafonds légaux, Offre Clientèle Fragile, comparatif banques traditionnelles vs néobanques et procédure de contestation pas à pas."
-slug: frais-irreg-et-incidents
+description: "Frais d'irrégularités et incidents bancaires : types de frais, plafonds légaux, Offre Clientèle Fragile, comparatif des banques et procédure de contestation."
 pubDate: "2024-08-05T17:18:23.000Z"
 updatedDate: "2026-05-24T00:00:00.000Z"
 author: "François Aublin"

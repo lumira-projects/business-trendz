@@ -1,13 +1,13 @@
 ---
 title: "Comparateur d’assurance habitation en ligne : comment choisir ?"
-description: "D’un simple clic, une myriade d’offres d’assurance habitation s’affichent à l’écran. Derrière ces chiffres et garanties en apparence similaires se cachent des différences parfois subtiles, mais essent"
+description: "Comparateur d'assurance habitation en ligne : analyser vos besoins, éviter le piège des tarifs d'appel, lire les avis clients et personnaliser vos garanties."
 pubDate: "2025-02-14T11:18:57.000Z"
 updatedDate: "2025-02-14T11:18:58.000Z"
 author: "François Aublin"
 categories:
   - "Immobilier"
 heroImage: "/uploads/2025/02/realistic_photograph_of_a_thoughtful_asian_cons_0ae9052e-1adf-4681-8ed5-3eea492b6a77.webp"
-heroImageAlt: "Comparateur d’assurance habitation en ligne : comment choisir ?"
+heroImageAlt: "Homme pensif à lunettes, mains sous le menton, assis à un bureau couvert de documents devant un ordinateur portable"
 readingTime: 4
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Comment récupérer l'argent du DIF"
-description: "Le DIF a été remplacé par le CPF en 2015. Découvrez comment les heures DIF ont été converties en euros sur le CPF et comment utiliser vos droits formation aujourd'hui."
+description: "Récupérer l'argent du DIF : conversion des heures en euros sur le CPF, délai de transfert expiré, vérification du solde et usage de vos droits formation."
 pubDate: "2026-06-06T00:00:00.000Z"
 updatedDate: "2026-06-06T00:00:00.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Formation"
   - "Entreprise"
 heroImage: "/uploads/2026/06/recuperer-argent-dif.webp"
-heroImageAlt: "Comment récupérer l'argent du DIF"
+heroImageAlt: "Homme pensif assis devant un ordinateur portable dans un bureau lumineux aux grandes baies vitrées"
 readingTime: 6
 ---
 

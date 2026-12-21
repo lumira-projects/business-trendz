@@ -1,6 +1,6 @@
 ---
 title: "Salaire des Hôtesses de l'Air : tout ce que vous devez savoir"
-description: "Le métier d'hôtesse de l'air ou steward, également connu sous le nom de personnel navigant commercial (PNC), attire de nombreux candidats en raison de son aspect glamour et des opportunités de voyage "
+description: "Salaire d'une hôtesse de l'air : rémunération selon l'expérience, type de vols, primes et indemnités, évolution de carrière et composantes de la paie des PNC."
 pubDate: "2024-08-15T16:06:06.000Z"
 updatedDate: "2024-08-15T16:06:54.000Z"
 author: "François Aublin"
@@ -11,7 +11,7 @@ categories:
   - "Formation"
   - "Lifestyle"
 heroImage: "/uploads/2024/08/Capture-decran-2024-08-15-a-18.01.43.webp"
-heroImageAlt: "Salaire des Hôtesses de l'Air : tout ce que vous devez savoir"
+heroImageAlt: "Hôtesse de l'air en uniforme tirant une valise cabine dans le hall d'un aéroport"
 readingTime: 4
 ---
 

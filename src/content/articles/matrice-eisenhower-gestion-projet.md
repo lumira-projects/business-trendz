@@ -1,13 +1,13 @@
 ---
 title: "La matrice Eisenhower : Maîtrisez votre gestion de projet et atteignez vos objectifs"
-description: "La gestion de projet est essentielle pour atteindre les objectifs fixés dans les entreprises modernes. La complexité des tâches et des priorités nécessite une planification efficace et des méthodes ad"
+description: "Matrice Eisenhower en gestion de projet : classer vos tâches selon leur urgence et leur importance, organiser vos priorités et atteindre vos objectifs."
 pubDate: "2025-01-17T10:28:48.000Z"
 updatedDate: "2025-01-17T10:46:55.000Z"
 author: "François Aublin"
 categories:
   - "Business"
 heroImage: "/uploads/2025/01/Realistic_photograph_of_a_thoughtful_black_skin_06b49d1d-307d-4d92-87f4-a9f0344f5534.webp"
-heroImageAlt: "La matrice Eisenhower : Maîtrisez votre gestion de projet et atteignez vos objectifs"
+heroImageAlt: "Femme pensive assise à un bureau baigné de lumière, devant un ordinateur portable et des carnets de notes"
 readingTime: 3
 ---
 

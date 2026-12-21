@@ -1,9 +1,6 @@
 ---
 title: "Différence mandant mandataire : rôles, obligations et responsabilités"
-title_tag: "Différence mandant mandataire : guide complet | Business Trendz"
 description: "Comprenez la différence mandant mandataire : définitions, obligations, responsabilités, types de mandat et révocation, sourcés sur le Code civil."
-meta_description: "Comprenez la différence mandant mandataire : définitions, obligations, responsabilités, types de mandat et révocation, sourcés sur le Code civil."
-slug: "difference-mandant-mandataire"
 pubDate: "2024-07-28T00:00:00.000Z"
 updatedDate: "2026-05-19T00:00:00.000Z"
 categories:

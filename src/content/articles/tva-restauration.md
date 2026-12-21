@@ -1,6 +1,6 @@
 ---
 title: "TVA restauration en France : tout savoir"
-description: "La taxe sur la valeur ajoutée (TVA) représente un enjeu important pour les restaurateurs en France. Cette taxe affecte directement le prix des produits et services offerts, et une bonne compréhension "
+description: "TVA restauration en France : quand appliquer 5,5 %, 10 % ou 20 %, effets sur la carte et les prix, déclarations, erreurs courantes et exemples pratiques."
 pubDate: "2024-08-11T17:52:22.000Z"
 updatedDate: "2024-08-12T10:04:17.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "Entreprise"
   - "Fiscalité"
 heroImage: "/uploads/2024/08/tva-restauration.webp"
-heroImageAlt: "TVA restauration en France : tout savoir"
+heroImageAlt: "Restaurateur en tablier tenant une tablette dans la salle de son restaurant, un serveur au comptoir derrière lui"
 readingTime: 5
 ---
 

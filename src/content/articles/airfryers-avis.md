@@ -1,6 +1,6 @@
 ---
 title: "Airfryers avis : les 5 meilleures friteuses sans huile sur le marché"
-description: "Les airfryers ont révolutionné la cuisine moderne en offrant une alternative plus saine à la friture traditionnelle. Leur promesse de cuisiner avec peu ou pas d'huile tout en obtenant un résultat crou"
+description: "Airfryers avis : comparatif de 5 friteuses sans huile dont Philips et Silvercrest, bienfaits pour la santé, tests en cuisine et conseils pour bien choisir."
 pubDate: "2024-08-11T17:43:31.000Z"
 updatedDate: "2024-08-11T17:44:25.000Z"
 author: "François Aublin"
@@ -8,7 +8,7 @@ categories:
   - "High Tech"
   - "Lifestyle"
 heroImage: "/uploads/2024/08/airfryer-avis.webp"
-heroImageAlt: "Airfryers avis : les 5 meilleures friteuses sans huile sur le marché"
+heroImageAlt: "Friteuse sans huile noire posée sur un plan de travail en bois, entourée de plats dorés dans une cuisine"
 readingTime: 4
 ---
 

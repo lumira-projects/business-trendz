@@ -1,13 +1,13 @@
 ---
 title: "Documents utiles pour souscrire une assurance VTC"
-description: "La souscription à une assurance VTC requiert la constitution d’un dossier comprenant différents éléments. Voici une liste indicative permettant de préparer votre demande :"
+description: "Documents pour souscrire une assurance VTC : carte VTC, carte grise, permis, relevé d'information, conseils pour accélérer le dossier et questions fréquentes."
 pubDate: "2025-04-15T00:30:08.000Z"
 updatedDate: "2025-04-15T00:30:33.000Z"
 author: "François Aublin"
 categories:
   - "Fiscalité"
 heroImage: "/uploads/2025/04/blurred-motion-driving-night-city-life-generative-ai-scaled.webp"
-heroImageAlt: "Documents utiles pour souscrire une assurance VTC"
+heroImageAlt: "Conducteur au volant d'une voiture en circulation dans une rue de ville, vue depuis l'habitacle"
 readingTime: 3
 ---
 

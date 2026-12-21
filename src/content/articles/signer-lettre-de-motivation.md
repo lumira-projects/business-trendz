@@ -8,7 +8,7 @@ categories:
   - "Entreprise"
   - "Business"
 heroImage: "/uploads/2026/06/signer-lettre-de-motivation.webp"
-heroImageAlt: "Doit-on signer une lettre de motivation : règles et bonnes pratiques"
+heroImageAlt: "Jeune femme souriante tenant un stylo au-dessus d'une feuille posée sur son bureau, prête à signer"
 readingTime: 5
 ---
 

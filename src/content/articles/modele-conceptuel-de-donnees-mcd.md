@@ -1,6 +1,6 @@
 ---
 title: "Comprendre le Modèle Conceptuel de Données (MCD) pour une meilleure modélisation"
-description: "Le modèle conceptuel de données, ou MCD, est essentiel pour créer une base de données structurée et efficace. Il permet de définir clairement les informations à stocker sans se préoccuper des aspects "
+description: "Modèle conceptuel de données (MCD) : entités, attributs et relations, différences avec les modèles logique et physique, et étapes pour concevoir le vôtre."
 pubDate: "2024-08-15T15:20:04.000Z"
 updatedDate: "2024-08-15T15:21:35.000Z"
 author: "François Aublin"
@@ -9,7 +9,7 @@ categories:
   - "Finance"
   - "Formation"
 heroImage: "/uploads/2024/08/man-architect-construction-working-projects.webp"
-heroImageAlt: "Comprendre le Modèle Conceptuel de Données (MCD) pour une meilleure modélisation"
+heroImageAlt: "Ouvrier en casque et gilet orange annotant au feutre un grand plan affiché au mur"
 readingTime: 5
 ---
 

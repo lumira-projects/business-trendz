@@ -1,8 +1,6 @@
 ---
 title: "Salaire Architecte : Le Guide Complet 2026 (Grilles, Statuts, Négociation)"
-title_tag: "Salaire Architecte 2026 : grilles & statuts | Business Trendz"
 description: "Découvrez le salaire d'un architecte en France en 2026 : grilles par expérience, comparatif salarié/libéral, impact du diplôme HMONP et conseils pour négocier."
-slug: salaire-architecte
 pubDate: 2026-05-24T00:00:00.000Z
 updatedDate: 2026-05-24T00:00:00.000Z
 heroImage: /uploads/2026/05/salaire-architecte.webp
