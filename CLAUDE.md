@@ -1,256 +1,249 @@
-# business-trendz.com — Instructions Claude
+# business-trendz.com : instructions Claude
 
 ## Contexte du projet
 
 Site de contenu business/finance en français, construit avec **Astro**, hébergé sur **Cloudflare Pages**.
-Déploiement automatique à chaque push sur `main` — pas besoin de déclencher quoi que ce soit manuellement.
+Déploiement automatique à chaque push sur `main`.
 
 Repo GitHub : `lumira-projects/business-trendz`
+URL d'un article : `https://business-trendz.com/[slug]/` (slash final obligatoire)
+
+Ce fichier est la **source unique** des règles. Les commandes `/nouvel-article`, `/nouvel-article-local` et `/nouvel-article-sponsorise` décrivent seulement ce qui est propre à chaque type et renvoient ici pour le reste.
 
 ---
 
-## Git workflow
+## Ce que l'utilisateur fournit
 
-Toujours exécuter le pipeline complet en une seule opération, sans demander de validation intermédiaire :
+| Type | Entrée | Commande |
+|---|---|---|
+| Informationnel | la requête cible | `/nouvel-article [requête]` |
+| Local | la requête avec la ville | `/nouvel-article-local [requête ville]` |
+| Sponsorisé | le brief ou le texte du client, les liens et ancres à placer | `/nouvel-article-sponsorise [sujet]` |
+| Batch | plusieurs requêtes | voir « Création en batch » |
+
+Rien d'autre n'est nécessaire : l'image hero est générée automatiquement. Si l'utilisateur fournit sa propre image, elle remplace l'image générée (voir « Image fournie par l'utilisateur »).
+
+---
+
+## Pipeline de publication (commun à tous les types)
+
+1. **Anti-doublon** : avant d'écrire, chercher un article existant sur le même sujet :
+   ```bash
+   grep -ril "[mot-clé principal]" src/content/articles/ | head
+   grep -h "^title:" src/content/articles/*.md | grep -i "[mot-clé]"
+   ```
+   Si un article couvre déjà la même intention, **ne pas en créer un second** : s'arrêter et proposer de mettre à jour l'existant.
+2. **Rédaction** selon la commande du type.
+3. **Vérification des chiffres** : tout chiffre susceptible d'évoluer (taux, seuils, frais, prix, salaires, barèmes) est vérifié par une recherche web sur une source officielle ou la source primaire (service-public.fr, impots.gouv.fr, URSSAF, INSEE, site officiel de la marque). Citer la source dans le texte avec un lien. Un chiffre qui ne peut pas être vérifié est retiré, jamais estimé.
+4. **Maillage interne** : ajouter 2 à 4 liens vers des articles existants réellement liés au sujet, au fil du texte, avec une ancre descriptive : `[ancre descriptive](/slug-existant/)`. Ne lier qu'à des slugs qui existent dans `src/content/articles/`.
+5. **Image hero** : générer l'image (voir « Image hero »), puis la regarder avant de continuer.
+6. **Vérification automatique** :
+   ```bash
+   npm run check -- [slug]
+   npm run build
+   ```
+   Corriger toutes les erreurs (✗). Les avertissements (!) sont à corriger sauf raison valable.
+7. **Git** : pipeline complet ci-dessous, jusqu'au push sur `main`.
+
+---
+
+## Git
+
+Toujours exécuter le pipeline complet en une seule opération, sans demander de validation :
 
 ```bash
-git checkout main
+git checkout main && git pull --ff-only origin main
 git checkout -b articles/[slug]
-# créer ou modifier le fichier
-git add [fichier]
-git commit -m "feat: ..."
+git add src/content/articles/[slug].md public/uploads/[YYYY]/[MM]/[slug].webp
+git commit -m "feat: publish article [slug]"
 git checkout staging && git merge articles/[slug] --no-ff -m "Merge articles/[slug] into staging"
 git checkout main && git merge staging --no-ff -m "Merge staging into main ([slug])"
 git push origin main
+git branch -d articles/[slug]
 ```
 
-Exception : si l'utilisateur dit explicitement "je veux relire avant de merger".
+Pour une modification d'article existant : branche `fix/[slug]`, message `fix([slug]): ...`, même pipeline.
+
+Exception : si l'utilisateur dit explicitement « je veux relire avant de merger », s'arrêter après le merge dans `staging` et le lui signaler.
 
 ---
 
-## Images hero
+## Frontmatter
 
-Dès qu'une image est mentionnée (ex : "j'ai mis l'image X dans le dossier") :
-
-1. Localiser le fichier dans `public/uploads/`
-2. Convertir en `.webp` qualité 85 via sharp :
-   ```bash
-   node -e "require('sharp')('[input]').webp({quality:85}).toFile('[slug].webp').then(()=>console.log('OK'))"
-   ```
-3. Nommer le fichier d'après le slug de l'article (ex : `tva-hotel.webp`)
-4. Supprimer l'original avec `rm`
-5. Mettre à jour `heroImage` dans le frontmatter de l'article
-6. Commiter les 3 changements ensemble et pusher
-
-Ne jamais commiter un `.jpg` ou `.png` sans l'avoir converti.
-
----
-
-## Règles éditoriales (non négociables)
-
-- **Jamais de tiret cadratin "—"** : remplacer par des parenthèses ou des deux-points
-- **Jamais de H1 dans le corps markdown** : le layout l'injecte depuis le frontmatter `title`
-- **Pas de "la maison" pour désigner un client** : utiliser le nom de l'entreprise
-- **Pas d'emojis** sauf demande explicite
-- **Pas de commentaires dans le code** sauf si le "pourquoi" est non évident
-- **JSON-LD jamais dans un bloc de code markdown** : écrire `<script type="application/ld+json">` en HTML brut, jamais entouré de backticks ` ```html ` — sinon Astro l'affiche comme du code visible sur la page
-
-### Année dans les titres et le corps : règle evergreen
-
-Ne pas mettre l'année (ex: "2026") dans le titre, H1 ou corps sauf si le contenu est intrinsèquement daté :
-
-| Mettre l'année | Ne pas mettre l'année |
-|---|---|
-| Salaires (évoluent chaque année) | Définitions et guides conceptuels |
-| Taux fiscaux, seuils réglementaires | Articles sur des faits historiques |
-| Comparatifs de produits/services | Guides pratiques stables |
-| Classements annuels | "Comment faire X" |
-
-Pour signaler la fraîcheur à Google sans dater le titre : mettre à jour `updatedDate` dans le frontmatter. Remplacer "en 2026" dans le corps par "aujourd'hui", "actuellement", "en France".
-
----
-
-## Structure d'un article
-
-Fichier : `src/content/articles/[slug].md`
-
-### Frontmatter obligatoire
+Fichier : `src/content/articles/[slug].md`. Seuls ces champs existent (tout autre champ est ignoré par Astro) :
 
 ```yaml
 ---
-title: "Titre SEO optimisé"
-description: "~155 caractères, inclure le mot-clé principal"
-pubDate: "2026-06-06T00:00:00.000Z"
-updatedDate: "2026-06-06T00:00:00.000Z"
-author: "François Aublin"         # ou "Partenariat éditorial" pour les articles sponsorisés
+title: "Titre de l'article"
+description: "140 à 160 caractères, avec la requête principale et une valeur différenciante"
+pubDate: "YYYY-MM-DDT00:00:00.000Z"
+updatedDate: "YYYY-MM-DDT00:00:00.000Z"
+author: "François Aublin"
 categories:
   - "Catégorie1"
   - "Catégorie2"
 heroImage: "/uploads/YYYY/MM/[slug].webp"
-heroImageAlt: "Description visuelle de l'image"
-readingTime: 6                    # estimer ~1 min / 250 mots
+heroImageAlt: "Description de ce que montre l'image"
+readingTime: 6
 ---
 ```
+
+- **slug** : kebab-case de la requête, sans accents ni mots vides inutiles (ex : `salaire-median-france`).
+- **title** : contient la requête principale, idéalement 60 caractères maximum (il sert aussi de balise `<title>`).
+- **pubDate / updatedDate** : date du jour. Pour une mise à jour, ne changer que `updatedDate`.
+- **author** : `"François Aublin"`, ou `"Partenariat éditorial"` pour un article sponsorisé.
+- **heroImage** : le chemin affiché par `generate-hero.mjs` (dossier du mois en cours).
+- **heroImageAlt** : décrit l'image (personne, action, lieu), jamais une copie du titre.
+- **readingTime** : nombre de mots / 250, arrondi.
 
 ### Catégories valides
 
 Business, Entreprise, Entrepreneuriat, Finance, Fiscalité, Formation, High Tech, Immobilier, Investissement, Lifestyle, Marketing, Stratégie, Services
 
-Toute catégorie hors de cette liste générera une page sans description — l'ajouter à `categoryMap` dans `src/pages/c/[category].astro` ET à `categorySlugMap` dans `src/layouts/ArticleLayout.astro`.
-
-### Types d'articles et process
-
-| Type | Caractéristiques | Process |
-|---|---|---|
-| Informationnel | Définition, guide, fiscalité, actualité | Rédaction directe, pas de scrape Maps |
-| Local | Liste d'entreprises d'une ville | Lancer `scripts/scrape-local-maps.mjs "[requête]"` |
-| Sponsorisé / Partenariat | Contenu fourni par un client | `author: "Partenariat éditorial"`, liens `rel="sponsored nofollow"`, ne pas parler comme si on était le client |
+1 à 3 catégories, la plus pertinente en premier (elle sert au fil d'Ariane). Une nouvelle catégorie doit être ajoutée à `categoryMap` dans `src/pages/c/[category].astro` ET à `categorySlugMap` dans `src/layouts/ArticleLayout.astro`.
 
 ---
 
-## Checklist pré-publication
+## Règles éditoriales (non négociables)
 
-Vérifier avant chaque commit :
+- **Jamais de tiret cadratin « — »** : utiliser des parenthèses, deux-points ou une virgule.
+- **Jamais de H1 dans le corps** : le layout l'injecte depuis `title`. Le corps commence par l'intro, puis des H2.
+- **Pas d'emoji**, y compris dans les titres de section (pas de ⭐ pour les notes : écrire « 4,6/5 »).
+- **Pas de « la maison »** pour désigner un client : utiliser le nom de l'entreprise.
+- **Aucune donnée inventée** : entreprises, adresses, notes, avis, chiffres, citations. Ce qui n'est pas vérifiable est retiré.
+- **Ton** : vouvoiement, factuel, phrases courtes, pas de superlatifs creux (« incontournable », « véritable », « n'hésitez pas »).
+- **Liens externes** vers des sources fiables uniquement. Liens internes au format `/slug/`.
 
-```bash
-# 1. Zéro tiret cadratin
-grep -c "—" src/content/articles/[slug].md   # doit retourner 0
+### Année : règle evergreen
 
-# 2. L'image hero est bien un .webp qui existe
-ls public/uploads/[chemin].webp
+Pas d'année dans le titre ni le corps, sauf contenu intrinsèquement daté :
 
-# 3. Pas de fichier image original non converti
-find public/uploads -name "*.jpg" -newer public/uploads/[slug].webp
+| Mettre l'année | Ne pas mettre l'année |
+|---|---|
+| Salaires | Définitions et guides conceptuels |
+| Taux fiscaux, seuils réglementaires | Faits historiques |
+| Comparatifs de produits/services | Guides pratiques stables, « comment faire X » |
+| Classements annuels | Listes d'entreprises locales |
 
-# 4. Zéro code fence dans le fichier (JSON-LD ne doit pas être dans ```...```)
-grep -c '^\`\`\`' src/content/articles/[slug].md  # doit retourner 0
-
-# 5. Build propre avant push
-npm run build
-```
+Pour signaler la fraîcheur : mettre à jour `updatedDate`. Dans le corps, préférer « aujourd'hui », « actuellement », « en France ».
 
 ---
 
-## HTML inline dans les articles markdown — règles critiques
+## HTML inline dans le markdown
 
 ### Règle 1 : zéro ligne vide à l'intérieur d'un bloc HTML
 
-En CommonMark (le parseur markdown d'Astro), **toute ligne vide à l'intérieur d'un bloc HTML de type bloc (`<div>`, `<figure>`, `<script>`…) termine le bloc**. Le contenu indenté qui suit est alors interprété comme un bloc de code et s'affiche tel quel sur la page.
+En CommonMark, une ligne vide dans un `<figure>`, `<div>`, `<script>`… termine le bloc : la suite s'affiche comme du code sur la page. Écrire les blocs HTML sur des lignes consécutives.
 
-**Toujours écrire les blocs HTML sur des lignes consécutives, sans aucune ligne vide interne.**
+### Règle 2 : jamais de code fence dans un article
 
-```html
-<!-- ✅ Correct : tout sur des lignes consécutives, zéro ligne vide -->
-<figure style="..."><div style="..."></div><div style="..."><p>Texte</p></div></figure>
+Aucune ligne commençant par ` ``` ` dans un fichier d'article. Le JSON-LD et les infographies s'écrivent en HTML brut, directement dans le markdown.
 
-<!-- ❌ Incorrect : la ligne vide termine le bloc, le reste s'affiche en code -->
-<figure style="...">
-  <div style="..."></div>
+### Règle 3 : JSON-LD
 
-  <div style="..."><p>Texte</p></div>
-</figure>
-```
+Le layout génère déjà **Article** et **BreadcrumbList** pour chaque article. Ne jamais les réécrire dans le corps. Seuls schémas à ajouter, en fin d'article :
 
-Pour les blocs longs, écrire chaque balise ouvrante/fermante sur sa propre ligne mais **sans jamais laisser de ligne vide entre elles**.
+- **FAQPage** : dès qu'il y a une section FAQ, avec les mêmes questions et réponses que dans le texte.
+- **ItemList** : pour les articles locaux (voir la commande dédiée).
 
-### Règle 2 : ne jamais entourer le JSON-LD d'une balise code markdown
+Modèle FAQPage (à copier tel quel, sans backticks) :
 
-Le JSON-LD doit être du HTML brut, pas un bloc de code affiché.
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"[Question 1] ?","acceptedAnswer":{"@type":"Answer","text":"[Réponse 1]"}},
+    {"@type":"Question","name":"[Question 2] ?","acceptedAnswer":{"@type":"Answer","text":"[Réponse 2]"}}
+    ]}
+    </script>
 
-```markdown
-<!-- ✅ Correct -->
-<script type="application/ld+json">
-{ ... }
-</script>
-
-<!-- ❌ Incorrect : s'affiche comme du code sur la page -->
-```html
-<script type="application/ld+json">
-{ ... }
-</script>
-```
-```
-
-### Checklist HTML avant commit
-
-```bash
-# Vérifier qu'aucun bloc HTML ne contient une ligne vide interne
-# (cherche une ligne vide entre deux balises HTML)
-grep -n "^$" src/content/articles/[slug].md
-
-# Vérifier que le JSON-LD n'est pas dans un code fence
-grep -n '^\`\`\`' src/content/articles/[slug].md  # doit retourner 0 résultat
-```
+(Modèle indenté ici pour l'affichage : dans l'article, aucune indentation.)
 
 ---
 
-## Infographies HTML inline
+## Infographies
 
-Style système à respecter dans tous les articles :
+Modèles prêts à copier : `.claude/references/infographies.html` (grille de métriques, barres de comparaison). Les lire avant d'en insérer une.
 
-| Élément | Valeur |
-|---|---|
-| Gradient barre top | `linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)` |
-| Radius figure | `16px`, blocs internes `12px` |
-| Fond neutre | `#FAFAFA` + `border:1px solid rgba(10,10,10,0.06)` |
-| Fond mis en avant | `linear-gradient(135deg,rgba(30,58,138,0.05),rgba(255,107,107,0.05))` + `border:1px solid rgba(30,58,138,0.15)` |
-| Chiffre principal | `font-family:'Archivo Black',sans-serif` · 22px+ · `color:#0A0A0A` |
-| Chiffre gradient | ajouter `background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent` |
-| Labels | Inter 10-11px · `letter-spacing:0.14-0.16em` · `text-transform:uppercase` · `color:#9A9A9A` |
+- 1 ou 2 par article, seulement quand des chiffres se prêtent à la visualisation. Pas d'infographie qui répète un tableau.
+- Ordre dans une section : H2, texte intro court, infographie, texte d'explication, tableau.
+- Toujours indiquer la source dans la légende.
+
+---
+
+## Image hero
+
+### Génération
+
+```bash
+node scripts/generate-hero.mjs [slug] "[prompt en anglais]"
+```
+
+FLUX.1-schnell via Hugging Face (gratuit, token `HF_TOKEN` dans `.env.local`). Le script écrit `public/uploads/YYYY/MM/[slug].webp` (webp qualité 85) et affiche la valeur de `heroImage`.
+
+### Direction artistique
+
+Une photo éditoriale réaliste : **une seule personne en action, visage visible**, en lien direct avec le sujet, lumière naturelle, faible profondeur de champ, tons chauds et neutres.
+
+**Modèle de prompt :**
+
+```
+Realistic editorial photograph of a [AGE]-year-old [GENDER] [ETHNICITY] [PROFESSION],
+face clearly visible, [ACTION précise liée au sujet], [LIEU],
+natural window light, shallow depth of field, warm neutral tones,
+candid moment, 35mm lens, no text, no logos, no watermark
+```
+
+**Diversité** : avant de choisir le profil, lire le `heroImageAlt` des 3 derniers articles publiés (`ls -t src/content/articles | head -3`) et choisir un profil différent (genre, tranche d'âge 25-30 / 35-45 / 50-60, origine).
+
+**Action et lieu selon le thème :**
+
+| Thème | Action | Lieu |
+|---|---|---|
+| Fiscalité, comptabilité | reviewing documents on a laptop, pen in hand | modern minimalist office |
+| Finance, investissement | analyzing charts on dual monitors | modern office with glass walls |
+| RH, carrière, salaire | conducting a video call, smiling | bright meeting room |
+| Marketing | sketching ideas on a whiteboard | creative studio |
+| Tech, IA, cybersécurité | typing on a keyboard, focused | tech office, screens in background |
+| Management, stratégie | leading a small team meeting | meeting room |
+| Immobilier | examining architectural plans | bright apartment or agency |
+| E-commerce, vente | packing a parcel at a desk | small business workspace |
+| Article local (métier) | le geste du métier (painting a wall, repairing a laptop…) | le lieu réel du métier (chantier, atelier, boutique), pas un bureau |
+
+**À éviter** (rendu raté ou cliché) : poignée de main, plusieurs personnes au premier plan, écrans ou documents avec du texte lisible, mains en gros plan, logos et marques, symboles abstraits (ampoules, flèches, pièces de monnaie qui volent).
+
+### Contrôle
+
+Après génération, ouvrir l'image (outil Read sur le .webp) et vérifier : visage net et naturel, mains correctes, aucun texte parasite, rapport avec le sujet. Si un défaut est visible, regénérer avec un prompt ajusté (2 essais maximum, puis garder le meilleur et le signaler).
+
+Renseigner ensuite `heroImageAlt` en français, à partir de l'image obtenue (ex : « Comptable d'une quarantaine d'années relisant des factures sur son ordinateur »).
+
+### Image fournie par l'utilisateur
+
+Si l'utilisateur dépose une image (« j'ai mis l'image X dans le dossier ») :
+
+1. La localiser dans `public/uploads/`.
+2. La convertir en webp qualité 85, nommée d'après le slug, dans le dossier du mois :
+   ```bash
+   node -e "require('sharp')('[input]').webp({quality:85}).toFile('public/uploads/YYYY/MM/[slug].webp').then(()=>console.log('OK'))"
+   ```
+3. Supprimer l'original (`rm`), mettre à jour `heroImage` et `heroImageAlt`, supprimer l'image générée devenue inutile.
+4. Commiter et pousser (pipeline `fix/[slug]`).
+
+Ne jamais commiter un `.jpg` ou `.png` (`npm run check` le signale).
+
+---
+
+## Création en batch
+
+Pour plusieurs articles d'un coup, utiliser l'outil **Workflow** (la demande d'un batch vaut accord pour lancer le workflow) :
+
+- Phase 1 (parallèle) : un agent par article, qui suit le pipeline étapes 1 à 6 de sa commande (anti-doublon, rédaction, chiffres, maillage, image, `npm run check`).
+- Phase 2 (parallèle) : relecture qualité de chaque article par un autre agent (règles éditoriales, chiffres, cohérence FAQ / JSON-LD).
+- Phase 3 (séquentielle) : `npm run build`, puis un commit par article, merges et un seul push.
+
+Dans un même batch, attribuer à l'avance un profil différent à chaque image hero.
 
 ---
 
 ## Pages légales
 
 Les pages `mentions-legales`, `politique-confidentialite`, `politique-de-cookies`, `nous-contacter` ont `noindex: true` automatiquement via `[slug].astro` et sont exclues du sitemap. Ne pas les modifier sans raison.
-
----
-
-## Création d'articles en batch (5 articles simultanés)
-
-Utiliser l'outil **Workflow** avec des agents parallèles :
-
-```
-Phase 1 (parallèle) : 5 agents rédigent chacun un article
-Phase 2 (parallèle) : vérification qualité par article
-Phase 3 (séquentielle) : commits, merges, push unique
-```
-
-Les images hero peuvent être ajoutées après coup article par article.
-
----
-
-## Génération automatique d'images hero
-
-### Script
-```bash
-node scripts/generate-hero.mjs [slug] "[prompt]"
-```
-Utilise **Hugging Face Inference API** (FLUX.1-schnell, gratuit).
-Token requis dans `.env.local` : `HF_TOKEN=hf_xxx`
-Créer un token gratuit sur https://huggingface.co/settings/tokens
-
-Le script : télécharge l'image, convertit en .webp qualité 85, supprime le tmp, affiche le chemin heroImage.
-
-### Direction artistique (DA)
-
-Toujours : **personne en action, visage visible**, cadre startup épuré, lumière naturelle, profondeur de champ.
-Diversifier à chaque article : genre, âge (25-30 / 35-45 / 50-60 ans), ethnicité.
-
-**Template de prompt :**
-```
-Realistic editorial photograph of a [AGE]-year-old [GENDER] [ETHNICITY] professional,
-face clearly visible, [ACTION liée au sujet],
-modern minimalist startup office, natural window light, glass walls,
-design furniture, subtle green plants, shallow depth of field,
-warm neutral tones, no text visible, 16:9
-```
-
-**Actions selon thème :**
-- Fiscalité/TVA → reviewing documents on a laptop, pen in hand
-- Finance → analyzing charts on dual monitors
-- RH/Recrutement → conducting a video call, smiling
-- Marketing → sketching ideas on a whiteboard
-- Tech/IA → typing on a keyboard, focused
-- Management → leading a small team meeting
-- Immobilier → examining architectural plans

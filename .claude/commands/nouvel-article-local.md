@@ -1,128 +1,79 @@
-Crée un article SEO local complet pour la requête : **$ARGUMENTS**
+Crée et publie un article SEO local (liste d'entreprises) pour la requête : **$ARGUMENTS**
 
-## Étape 1 — Scrape les résultats Google Maps
+Suis le **pipeline de publication** de `CLAUDE.md` (anti-doublon, rédaction, vérification, maillage interne, image hero, `npm run check`, git jusqu'à `main`). Les règles éditoriales, le frontmatter et la direction artistique sont dans `CLAUDE.md`. Ce qui suit est propre aux articles locaux.
 
-Lance le script Puppeteer :
+## 1. Anti-doublon
+
+Cherche un article existant sur le même métier et la même ville (commandes dans `CLAUDE.md`). S'il en existe un, arrête-toi et propose de le mettre à jour.
+
+## 2. Collecte des données
 
 ```bash
 node scripts/scrape-local-maps.mjs "$ARGUMENTS"
 ```
 
-Interprète le JSON retourné. Pour chaque entrée, extrais depuis `rawLines` :
-- **Note** : ligne contenant un chiffre décimal (ex: "4,5") ou un pattern "X étoiles"
-- **Nombre d'avis** : ligne contenant "avis"
-- **Adresse** : ligne contenant un numéro + nom de rue, ou un code postal
-- **Horaires** : ligne contenant "Ouvert", "Fermé", "h", ou des plages horaires
-- **Téléphone** : ligne avec 10 chiffres groupés
-- **Catégorie** : courte ligne décrivant l'activité (ex: "Entreprise de peinture")
+Le script renvoie en JSON jusqu'à 10 résultats : `name`, `rating`, `reviewCount`, `placeUrl`, `schedule`, `rawLines`. Dans `rawLines`, repère l'adresse (numéro + rue ou code postal), le téléphone (10 chiffres), la catégorie (courte ligne d'activité).
 
-Si le script retourne moins de 5 résultats ou échoue, utilise tes connaissances générales pour compléter la liste jusqu'à 10 entreprises réelles et note-le en bas d'article.
+Écarte les résultats sans rapport avec la requête, fermés définitivement, ou avec moins de 5 avis.
 
-## Étape 2 — Détermine les métadonnées de l'article
+**Si moins de 5 entreprises restent** : complète par une recherche web (sites officiels, Pages Jaunes, annuaires professionnels). Chaque entreprise ajoutée doit avoir une source vérifiable : son site ou une fiche annuaire avec adresse. Si la liste reste courte, publie une liste plus courte (minimum 5, sinon arrête-toi et signale-le à l'utilisateur).
 
-- **slug** : kebab-case de la requête (ex: `entreprise-de-peinture-paris`)
-- **title** : "Les X meilleures [requête] en 2026 : notre sélection"
-- **title_tag** : "[Requête capitalisé] 2026 : top X | Business Trendz" (max 60 chars)
-- **description / meta_description** : ~155 chars, inclure la requête + valeur ajoutée
-- **categories** : selon le secteur (Business, Services, Immobilier, Finance…)
-- **heroImage** : `/uploads/2026/05/[slug].webp` (placeholder)
-- **heroImageAlt** : description visuelle pertinente
-- **readingTime** : estimer (environ 1 min / 250 mots)
-- **pubDate / updatedDate** : date du jour en ISO 8601
+**Ne jamais inventer** une entreprise, une adresse, une note ou un nombre d'avis. Un champ inconnu s'écrit « Non communiqué ».
 
-## Étape 3 — Rédige l'article
+## 3. Métadonnées propres au local
 
-**Ne jamais inclure de H1 dans le corps markdown.** Le layout l'injecte depuis le frontmatter `title`.
+- **title** : « Les [N] meilleures [entreprises / métier] à [Ville] : notre sélection », sans année. [N] = nombre réel d'entreprises de la liste.
+- **categories** : souvent `Services` ou `Entreprise`, plus la catégorie du secteur.
 
-Structure obligatoire :
+## 4. Rédaction
 
-```
-[Intro ~150 mots]
-Accroche locale + pourquoi cette requête est utile + critères de sélection 
-utilisés (régularité, avis clients, spécialités). Annonce la liste.
+Structure :
 
-## 1. [Nom de l'entreprise] — ⭐ [note]/5 ([X] avis)
+- **Intro (~150 mots)** : contexte local, ce que la liste apporte, critères de sélection (note, volume d'avis, spécialités, présence locale).
+- **Infographie récapitulative** après l'intro : nombre d'entreprises, note moyenne, nombre total d'avis (modèle 1 de `.claude/references/infographies.html`). Uniquement avec les données réelles collectées.
+- **Une section H2 par entreprise**, format exact (sans emoji ni tiret cadratin) :
 
-- **Adresse** : [adresse complète]
-- **Téléphone** : [numéro] (si disponible)
-- **Horaires** : [horaires ou "Non communiqués"]
-- **Catégorie** : [type d'activité]
+      ## 1. [Nom de l'entreprise] : 4,6/5 ([X] avis)
 
-[Description 3-5 phrases : spécialités, points forts, type de clientèle, 
-ce qui les distingue. Ton professionnel et factuel.]
+      - **Adresse** : [adresse complète]
+      - **Téléphone** : [numéro ou « Non communiqué »]
+      - **Horaires** : [horaires ou « Non communiqués »]
+      - **Spécialité** : [type d'activité]
 
-## 2. [Nom] — ⭐ [note]/5 ...
-[répéter pour les 10 entreprises]
+      [3 à 5 phrases factuelles : spécialités, type de clientèle, ce qui ressort des informations publiques. Ne rien affirmer qui ne vienne pas des données collectées.]
 
-## Comment choisir [type de prestataire] à [ville] ?
+  Pour une entreprise sans note Google, titre : `## 3. [Nom de l'entreprise]`.
 
-[Guide pratique en 5 critères numérotés. ~200 mots.]
+- **`## Comment choisir [un prestataire] à [Ville] ?`** : 5 critères numérotés, environ 200 mots, avec des conseils propres au métier (devis, assurances, labels, délais).
+- **`## FAQ`** : 5 questions locales minimum en H3 (prix moyens à vérifier par recherche web, délais, démarches), réponses de 60 à 100 mots.
+- **Note de bas de page**, avant le JSON-LD, avec le mois et l'année réels du jour :
 
-## FAQ
+      *Données collectées sur Google Maps et sur les sites des entreprises en [mois année]. Horaires et informations susceptibles d'avoir évolué : vérifiez sur le site ou la fiche Google de chaque établissement.*
 
-### [Question 1 locale] ?
-[Réponse ~80 mots]
+## 5. JSON-LD
 
-### [Question 2] ?
-[...]
-[5 questions minimum]
-```
+En fin de fichier, sans backticks ni indentation : le bloc **FAQPage** (modèle dans `CLAUDE.md`) puis le bloc **ItemList** ci-dessous. Ne mettre `aggregateRating` que pour les entreprises dont la note vient du scraping.
 
-Ajoute en bas de page (avant le JSON-LD) :
-```
-*Données collectées sur Google Maps en mai 2026. 
-Horaires et informations susceptibles d'avoir évolué — 
-vérifiez sur le site ou la fiche Google de chaque établissement.*
-```
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"ItemList","name":"[title]","numberOfItems":[N],"itemListElement":[
+    {"@type":"ListItem","position":1,"item":{"@type":"LocalBusiness","name":"[Nom]","address":{"@type":"PostalAddress","streetAddress":"[rue]","postalCode":"[CP]","addressLocality":"[Ville]","addressCountry":"FR"},"telephone":"[tél si connu]","aggregateRating":{"@type":"AggregateRating","ratingValue":"[4.6]","reviewCount":"[X]"}}}
+    ]}
+    </script>
 
-## Étape 4 — Schema.org JSON-LD
+(`ratingValue` avec un point décimal dans le JSON.)
 
-Inclure dans le fichier markdown (après la note de bas de page) :
+## 6. Maillage et image hero
 
-```json
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "[Titre de l'article]",
-  "numberOfItems": [X],
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "item": {
-        "@type": "LocalBusiness",
-        "name": "[Nom]",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "[adresse]",
-          "addressLocality": "[ville]",
-          "addressCountry": "FR"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "[note]",
-          "reviewCount": "[nb avis]"
-        }
-      }
-    }
-    ...
-  ]
-}
-</script>
-```
+- 2 à 4 liens internes vers des articles existants liés (métier, création d'entreprise, devis…).
+- Image hero : personne exerçant le métier dans son vrai lieu de travail (ligne « Article local » du tableau de `CLAUDE.md`), contrôle visuel, puis `heroImage` et `heroImageAlt`.
 
-## Étape 5 — Workflow git (identique aux articles standards)
+## 7. Vérification et publication
 
 ```bash
-git checkout main
-git checkout -b articles/[slug]
-# Créer src/content/articles/[slug].md avec le contenu complet
-git add src/content/articles/[slug].md
-git commit -m "feat: publish article [slug]"
-git checkout staging
-git merge articles/[slug] --no-ff -m "Merge articles/[slug] into staging"
-git checkout main
+npm run check -- [slug]
+npm run build
 ```
 
-Annonce à l'utilisateur que l'article est sur staging et prêt à relire avant merge sur main.
+Corrige tout, puis exécute le pipeline git de `CLAUDE.md` jusqu'au push sur `main`.
+
+Termine par un récapitulatif court : URL, nombre d'entreprises retenues, combien viennent du scraping et combien de la recherche web.

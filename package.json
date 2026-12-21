@@ -9,7 +9,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "convert": "node scripts/convert-wxr.mjs",
-    "fetch-images": "node scripts/fetch-images.mjs"
+    "fetch-images": "node scripts/fetch-images.mjs",
+    "check": "node scripts/check-article.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.11",
