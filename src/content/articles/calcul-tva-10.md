@@ -110,7 +110,7 @@ Les entreprises ont également la possibilité de récupérer la **TVA payée** 
 De plus, lors de la facturation des biens et services, assurez-vous que :
 
 -   Les **taux de TVA** sont corrects selon la nature des biens et services fournis
--   La facture inclut toutes les informations légales requises telles que le numéro de **TVA intracommunautaire**
+-   La facture inclut toutes les informations légales requises telles que le [numéro de TVA intracommunautaire](/numero-tva-intracommunautaire/)
 
 Adopter une facturation précise et transparente améliore non seulement votre conformité fiscale mais aussi la confiance de vos clients envers votre entreprise.
 
