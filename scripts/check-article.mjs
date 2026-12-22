@@ -134,9 +134,11 @@ function checkArticle(slug) {
   const hasFaq = /^## FAQ/m.test(body) || /^## Questions fréquentes/m.test(body);
   if (hasFaq && !body.includes('"FAQPage"')) warnings.push('section FAQ sans JSON-LD FAQPage');
 
+  // Les liens en adresse complète vers le site sont contrôlés comme les liens relatifs.
+  const linkBody = body.replace(/(\]\(|href=")https?:\/\/(?:www\.)?business-trendz\.com(?=[/)"#\s])\/?/g, '$1/');
   const internalLinks = [
-    ...[...body.matchAll(/\]\((\/[^)\s#]*)/g)].map((m) => m[1]),
-    ...[...body.matchAll(/href="(\/[^"#]*)"/g)].map((m) => m[1]),
+    ...[...linkBody.matchAll(/\]\((\/[^)\s#?]*)/g)].map((m) => m[1]),
+    ...[...linkBody.matchAll(/href="(\/[^"#?]*)/g)].map((m) => m[1]),
   ];
   for (const link of new Set(internalLinks)) {
     if (link.startsWith('/uploads/')) continue;

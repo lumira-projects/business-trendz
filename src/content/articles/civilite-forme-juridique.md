@@ -46,11 +46,11 @@ Les obligations fiscales et sociales varient significativement entre les différ
 
 ### **Éléments fiscaux**
 
-Les entreprises individuelles sont soumises à l'impôt sur le revenu tandis que les sociétés comme les SAS et les SARL peuvent opter pour l'**impôt sur les sociétés**, souvent plus avantageux fiscalement. Cette logique IS s'applique également lorsque le dirigeant souhaite [investir la trésorerie excédentaire en bourse via un compte-titres société](https://business-trendz.com/articles/meilleur-site-investir-bourse/) : les plus-values sont alors imposées à 15% jusqu'à 42 500 € de bénéfice, contre 31,4% en nom propre.
+Les entreprises individuelles sont soumises à l'impôt sur le revenu tandis que les sociétés comme les SAS et les SARL peuvent opter pour l'**impôt sur les sociétés**, souvent plus avantageux fiscalement. Cette logique IS s'applique également lorsque le dirigeant souhaite [investir la trésorerie excédentaire en bourse via un compte-titres société](/meilleur-site-investir-bourse/) : les plus-values sont alors imposées à 15% jusqu'à 42 500 € de bénéfice, contre 31,4% en nom propre.
 
 ### **Régime social**
 
-Les dirigeants de SARL sont soumis au régime social des travailleurs indépendants (RSI), alors que ceux de SAS relèvent du **régime général de la sécurité sociale**. Chacun présente des avantages et des inconvénients en termes de coût et de couverture sociale. Cette distinction tient au [statut de mandataire social du dirigeant](https://business-trendz.com/articles/difference-mandant-mandataire/), dont le régime varie selon la forme juridique choisie.
+Les dirigeants de SARL sont soumis au régime social des travailleurs indépendants (RSI), alors que ceux de SAS relèvent du **régime général de la sécurité sociale**. Chacun présente des avantages et des inconvénients en termes de coût et de couverture sociale. Cette distinction tient au [statut de mandataire social du dirigeant](/difference-mandant-mandataire/), dont le régime varie selon la forme juridique choisie.
 
 ## **Exemples pratiques de l'impact du choix de la forme juridique**
 
