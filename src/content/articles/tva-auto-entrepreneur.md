@@ -2,7 +2,7 @@
 title: "TVA auto-entrepreneurs : comprendre les seuils et obligations"
 description: "TVA auto-entrepreneurs : seuils de la franchise en base, obligations en cas de dépassement, taux applicables, avantages et inconvénients de facturer la TVA."
 pubDate: "2024-08-13T09:05:48.000Z"
-updatedDate: "2024-08-13T09:08:04.000Z"
+updatedDate: "2026-12-22T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Fiscalité"
@@ -11,50 +11,62 @@ heroImageAlt: "Auto-entrepreneur à lunettes vérifiant une facture devant son o
 readingTime: 5
 ---
 
-Les auto-entrepreneurs bénéficient souvent d'une exonération de TVA, mais cela dépend de plusieurs facteurs. Le régime de la franchise en base de TVA leur permet d'être exemptés de cette taxe tant qu'ils respectent certains plafonds de chiffre d'affaires. Toutefois, si ces seuils sont dépassés, ils deviennent assujettis à la TVA, ce qui entraîne des obligations administratives spécifiques, telles que l'enregistrement, la déclaration régulière et le paiement de la TVA. Comprendre ces seuils et les implications d'une telle assujettissement est crucial pour gérer efficacement l'activité en tant qu'auto-entrepreneur.
+Un auto-entrepreneur ne facture pas la TVA tant que son chiffre d'affaires annuel ne dépasse pas 85 000 € pour la vente de marchandises et l'hébergement, ou 37 500 € pour les prestations de services et les activités libérales. C'est le régime de la **franchise en base de TVA**, dont les seuils sont publiés par [Service Public Entreprendre](https://entreprendre.service-public.gouv.fr/vosdroits/F21746).
+
+Au-delà, il doit facturer la TVA, la déclarer et la reverser. La date de bascule dépend du niveau de dépassement : le 1er janvier suivant, ou immédiatement si le seuil majoré est franchi.
 
 ## **Conditions d'exemption de TVA pour les auto-entrepreneurs**
 
-Le régime de la franchise en base de TVA permet aux auto-entrepreneurs d'être exemptés du paiement de cette taxe jusqu'à un certain point. Pour bénéficier de cette exonération, les auto-entrepreneurs doivent respecter des plafonds de chiffre d'affaires.
+La franchise en base dispense de facturer et de déclarer la TVA. En contrepartie, l'auto-entrepreneur ne peut pas récupérer la TVA payée sur ses achats professionnels.
 
 ### **Plafonds de chiffre d'affaires**
 
-Pour l'année 2023, les seuils sont répartis comme suit :
+Voici les seuils applicables en 2026, inchangés par rapport à 2025 :
 
--   Plafond de 91 900 € HT pour les activités commerciales (vente de marchandises, objets, fournitures alimentaires).
--   Plafond de 36 800 € HT pour les prestations de services et les professions libérales réglementées.
+| Activité | Seuil de base | Seuil majoré |
+|---|---|---|
+| Vente de marchandises, hébergement | 85 000 € | 93 500 € |
+| Prestations de services, activités libérales | 37 500 € | 41 250 € |
+| Avocats (activités réglementées), auteurs et artistes-interprètes (livraison d'œuvres, cession de droits) | 50 000 € | 55 000 € |
+
+Le seuil unique de 25 000 €, prévu par la loi de finances pour 2025, a été abandonné. Ces seuils de TVA sont distincts des plafonds de chiffre d'affaires du régime micro-entrepreneur : il est possible de devenir redevable de la TVA tout en restant auto-entrepreneur.
 
 ### **Dépassement des seuils**
 
-Si le chiffre d'affaires dépasse ces seuils au cours d'une année civile, l'auto-entrepreneur doit s'intéresser à l'application de la TVA dès l'année suivante.
+Deux cas se présentent :
 
-Voici les seuils secondaires qui déclenchent l’obligation de payer la TVA immédiatement :
+-   **Entre le seuil de base et le seuil majoré** : la franchise est conservée jusqu'au 31 décembre, puis la TVA s'applique dès le 1er janvier de l'année suivante.
+-   **Au-delà du seuil majoré** : la TVA s'applique dès le jour du dépassement, sans attendre la fin de l'année.
 
--   Plafond de 101 000 € pour les activités commerciales.
--   Plafond de 39 100 € pour les prestations de service.
+L'année de création, le chiffre d'affaires est ramené à une année complète. La formule est la suivante : chiffre d'affaires x 365, divisé par le nombre de jours entre le début d'activité et le 31 décembre.
 
 ### **Exemple pratique**
 
-Supposons qu'un boulanger auto-entrepreneur réalise un chiffre d'affaires annuel de 95 000 €. Ayant dépassé le premier seuil de 91 900 €, il est tenu de facturer la TVA sur ses ventes dès janvier de l’année suivante.
+Prenons un boulanger auto-entrepreneur, qui relève de la vente de marchandises :
+
+-   **Il réalise 90 000 € dans l'année.** Il dépasse 85 000 € mais reste sous 93 500 € : il facture la TVA à partir du 1er janvier suivant.
+-   **Il réalise 95 000 € dans l'année.** Il facture la TVA dès le jour où son chiffre d'affaires cumulé dépasse 93 500 €.
 
 ## **Obligations administratives pour auto-entrepreneurs assujettis à la TVA**
 
-L'assujettissement à la TVA implique une série d'obligations administratives que les auto-entrepreneurs doivent prendre en compte pour rester en règle.
+Un auto-entrepreneur redevable de la TVA doit obtenir un numéro de TVA, facturer la taxe, puis la déclarer et la payer en ligne.
 
 ### **Enregistrement à la TVA**
 
-Les auto-entrepreneurs assujettis à la TVA doivent se déclarer auprès du service des impôts des entreprises (SIE) par le biais du formulaire P0 ou en ligne via le site [demarche.gouv.fr](https://www.demarches.gouv.fr/).
+Dès la sortie de la franchise, contactez votre service des impôts des entreprises (SIE) par la messagerie de votre espace professionnel sur [impots.gouv.fr](https://www.impots.gouv.fr/). Il vous attribue un [numéro de TVA intracommunautaire](/numero-tva-intracommunautaire/), à faire figurer sur vos factures.
 
 ### **Déclaration de TVA**
 
-Il existe plusieurs fréquences de déclaration possibles, selon l'activité et le chiffre d'affaires généré :
+Le régime réel simplifié, avec sa déclaration annuelle, est supprimé au 1er janvier 2027. Il est remplacé par le régime réel normal, avec une déclaration n° 3310-CA3, selon [impots.gouv.fr](https://www.impots.gouv.fr/actualite/le-regime-simplifie-dimposition-la-tva-est-supprime-compter-du-1er-janvier-2027) :
 
--   Mensuelle : recommandée pour les entreprises ayant des volumes élevés de transactions.
--   Trimestrielle : option adaptée pour les petites structures avec des volumes de transaction moins importants.
+-   **Trimestrielle** : si le chiffre d'affaires ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours. C'est donc la règle pour un auto-entrepreneur.
+-   **Mensuelle** : au-delà de ces montants, ou sur option.
+
+Si vous étiez au régime simplifié, la bascule est automatique. Une dernière déclaration annuelle CA12 reste à déposer pour 2026, au plus tard le 4 mai 2027 si votre exercice suit l'année civile.
 
 ### **Mode de paiement de la TVA**
 
-La TVA collectée doit être reversée au Trésor public lors de chaque déclaration. Cela peut se faire par virement bancaire ou autre mode de paiement accepté par le SIE.
+La TVA se paie en ligne au moment de chaque déclaration, depuis l'espace professionnel d'impots.gouv.fr. Le montant à reverser correspond à la TVA facturée aux clients, moins la TVA déductible sur les achats professionnels.
 
 ## **Différents taux de TVA en France**
 
@@ -78,7 +90,7 @@ Enfin, le taux super-réduit de 2,1% s’applique à certains médicaments rembo
 
 ## **Implications de choisir ou non la TVA**
 
-Choisir ou non d’être assujetti volontairement à la TVA joue sur plusieurs contraintes, avantages et inconvénients pour les auto-entrepreneurs.
+Un auto-entrepreneur sous les seuils peut choisir de facturer la TVA. Ce choix est surtout intéressant quand ses clients sont des professionnels ou qu'il prévoit des investissements.
 
 ### **Avantages de l'assujettissement volontaire à la TVA**
 
@@ -98,31 +110,21 @@ Cependant, il y a également quelques inconvénients associés :
 
 L'adoption ou l'abstention de la TVA influence directement la stratégie de tarification d’un auto-entrepreneur. Les entrepreneurs dans des secteurs où la compétition est féroce pourraient trouver utile de maintenir des prix plus accessibles pour attirer une clientèle variée. À l'inverse, recourir à la TVA peut parfois permettre de viser une clientèle professionnelle souvent en mesure de récupérer cette taxe.
 
-## **Étapes administratives pour gérer la TVA**
+### **Comment opter pour la TVA ?**
 
-Au cas où l’auto-entrepreneur devient assujetti, voici un aperçu clair des étapes administratives nécessaires pour gérer efficacement la TVA :
+L'option se demande par écrit au SIE. Elle prend effet le 1er jour du mois où elle est déclarée, vaut pour deux années civiles et se renouvelle automatiquement si elle n'est pas dénoncée, selon [Service Public Entreprendre](https://entreprendre.service-public.gouv.fr/vosdroits/F21746).
 
-### **Inscription**
+## **Quelles mentions porter sur les factures ?**
 
-L’auto-entrepreneur doit :
+Les mentions dépendent de votre situation :
 
--   Remplir et envoyer le formulaire P0 auprès de son SIE.
--   S’inscrire en ligne si possible pour simplifier le processus.
+-   **En franchise en base** : la facture est établie hors taxes, avec la mention « TVA non applicable, article 293 B du CGI ». Son absence expose à un redressement en cas de contrôle.
+-   **Redevable de la TVA** : la facture indique le prix hors taxes, le taux et le montant de TVA, le total TTC et votre numéro de TVA intracommunautaire.
 
-### **Facturation**
+Pour automatiser ces mentions et préparer vos déclarations, consultez le [comparatif des logiciels comptables gratuits](/meilleur-logiciel-comptable-gratuit/).
 
-Chaque facture émise doit inclure :
+## **Ce qu'il faut retenir**
 
--   La mention "TVA applicable – montant" suivi du taux appliqué (20%, 10%, 5.5% ou 2.1%).
--   Le numéro de TVA intracommunautaire de l’auto-entrepreneur.
-
-Pour automatiser ces mentions légales et gérer la déclaration de TVA depuis un outil adapté à votre régime, le [comparatif des meilleurs logiciels comptables gratuits pour auto-entrepreneurs](https://business-trendz.com/articles/meilleur-logiciel-comptable-gratuit/) présente les solutions conformes aux obligations 2026.
-
-### **Déclaration et paiement**
-
-Chaque période imposable (mensuelle ou trimestrielle), l’auto-entrepreneur procède à :
-
--   Remplir une déclaration de TVA en ligne via le portail [www.impots.gouv.fr](https://www.impots.gouv.fr/).
--   Calculer et payer le montant dû avant la date limite impartie.
-
-Cet aperçu détaillé montre clairement comment les seuils de chiffre d'affaires affectent l’assujettissement à la TVA pour les auto-entrepreneurs. Connaître les différentes nuances et les obligations impacte fortement leurs choix stratégiques pour rester concurrentiels et conformes aux lois fiscales françaises.
+-   La franchise s'applique jusqu'à 85 000 € pour les ventes et 37 500 € pour les services.
+-   Au-delà de 93 500 € ou 41 250 €, la TVA est due dès le jour du dépassement.
+-   À partir de 2027, un auto-entrepreneur redevable déclare sa TVA chaque trimestre, sauf option mensuelle.
