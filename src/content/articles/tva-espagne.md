@@ -68,7 +68,7 @@ Les transactions transfrontalières entre les États membres de l'UE sont soumis
 
 Les points clés pour gérer ces transactions :
 
--   Numéro de TVA Intracommunautaire : Les entreprises doivent disposer d'un numéro de TVA intracommunautaire valide pour opérer au sein de l'UE.
+-   Numéro de TVA Intracommunautaire : Les entreprises doivent disposer d'un [numéro de TVA intracommunautaire valide](/numero-tva-intracommunautaire/) pour opérer au sein de l'UE.
 -   Auto-liquidation : Dans certains cas, les acheteurs professionnels peuvent s’auto-liquider le VAT (mécanisme d’auto-facturation).
 -   Déclarations ESL : Les déclarations des livraisons de biens/services à des entreprises enregistrées dans d’autres pays de l’UE doivent être incluses dans le rapport ESL (European Sales Listing).
 
