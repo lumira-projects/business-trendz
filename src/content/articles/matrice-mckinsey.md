@@ -188,7 +188,7 @@ La matrice McKinsey peut également alimenter d'autres outils stratégiques : un
 
 ## Matrice McKinsey vs Matrice BCG : Le tableau comparatif pour choisir
 
-Les deux matrices sont souvent présentées comme des alternatives. La réalité est plus nuancée : elles répondent à des contextes différents et peuvent être complémentaires. Le BCG sert souvent de première passe rapide ; la matrice McKinsey approfondit et nuance le diagnostic.
+Les deux matrices sont souvent présentées comme des alternatives. La réalité est plus nuancée : elles répondent à des contextes différents et peuvent être complémentaires. La [matrice BCG](/matrice-bcg/) sert souvent de première passe rapide ; la matrice McKinsey approfondit et nuance le diagnostic.
 
 | Critère | Matrice BCG | Matrice McKinsey |
 |---------|-------------|-----------------|
