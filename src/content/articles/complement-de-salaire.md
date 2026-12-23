@@ -75,7 +75,7 @@ La durée de chaque période augmente de 10 jours par tranche de cinq ans d'anci
 
 Attention, ces durées s'apprécient sur douze mois : les jours déjà indemnisés par l'employeur au titre de la maladie au cours des douze mois précédents sont déduits. Un salarié qui enchaîne plusieurs arrêts dans l'année peut donc épuiser ses droits.
 
-Ces règles sont un minimum. Une convention collective, un accord de branche ou d'entreprise peut prévoir mieux, comme un délai de carence plus court ou le maintien intégral du salaire. Vérifiez toujours le texte applicable à votre entreprise.
+Ces règles sont un minimum. Une convention collective, un accord de branche ou d'entreprise peut prévoir mieux, comme un délai de carence plus court ou le [maintien de 100 % du salaire en arrêt maladie](/arret-maladie-salaire/). Vérifiez toujours le texte applicable à votre entreprise.
 
 ## Exemple de calcul d'un complément de salaire
 
