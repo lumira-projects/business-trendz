@@ -1,8 +1,8 @@
 ---
 title: "Comment vendre sur StockX : guide complet pour débutants"
-description: "Créer un compte vendeur, lister un article, comprendre les frais et expédier correctement. Tout ce qu'il faut savoir pour débuter sur StockX."
+description: "Vendre sur StockX : créer un compte, lister un article, calculer ses frais et son net avec notre calculateur gratuit, puis expédier dans les délais."
 pubDate: "2026-06-06T00:00:00.000Z"
-updatedDate: "2026-06-06T00:00:00.000Z"
+updatedDate: "2026-12-23T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -103,17 +103,101 @@ Pour les sneakers, veillez à bien sélectionner la pointure exacte (US, EU, UK)
 
 ## Les frais vendeur sur StockX
 
-Comprendre la structure de frais est indispensable avant de fixer un prix. StockX prélève plusieurs commissions qui s'additionnent.
+StockX prélève une commission de 7 à 9 % selon votre niveau vendeur, 3 % de frais de paiement et l'expédition (7 € de base depuis la France). Pour une paire vendue 200 €, un vendeur débutant touche donc environ 169 €.
+
+### Calculez votre net sur StockX
+
+Saisissez votre prix, votre niveau et votre pays. L'outil fonctionne aussi à l'envers : indiquez le net que vous visez pour obtenir le prix à demander.
+
+<div id="calculateur-stockx" style="margin:2em 0;font-family:Inter,-apple-system,sans-serif;border:1px solid rgba(10,10,10,0.1);border-radius:16px;overflow:hidden">
+<div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
+<div style="padding:1.5rem 1.25rem">
+<div style="font-size:1.15rem;font-weight:700;color:#0A0A0A;margin-bottom:1.25rem">Calculateur de frais vendeur StockX</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-bottom:1.25rem">
+<div><label for="sx-mode" style="display:block;font-size:12px;color:#555;font-weight:600;margin-bottom:6px">Je veux calculer</label><select id="sx-mode" style="width:100%;box-sizing:border-box;height:46px;padding:0 0.9rem;border:1.5px solid rgba(10,10,10,0.18);border-radius:10px;font-size:1rem;font-family:inherit;color:#0A0A0A;background:#FFFFFF"><option value="net">Mon net perçu</option><option value="prix">Le prix à demander</option></select></div>
+<div><label for="sx-montant" id="sx-montant-label" style="display:block;font-size:12px;color:#555;font-weight:600;margin-bottom:6px">Prix de vente (€)</label><input id="sx-montant" type="number" inputmode="decimal" min="0" step="0.01" value="200" style="width:100%;box-sizing:border-box;height:46px;padding:0 0.9rem;border:1.5px solid rgba(10,10,10,0.18);border-radius:10px;font-size:1rem;font-family:inherit;color:#0A0A0A;background:#FFFFFF" /></div>
+<div><label for="sx-niveau" style="display:block;font-size:12px;color:#555;font-weight:600;margin-bottom:6px">Niveau vendeur</label><select id="sx-niveau" style="width:100%;box-sizing:border-box;height:46px;padding:0 0.9rem;border:1.5px solid rgba(10,10,10,0.18);border-radius:10px;font-size:1rem;font-family:inherit;color:#0A0A0A;background:#FFFFFF"><option value="9">Niveau 1 (9 %)</option><option value="8.5">Niveau 2 (8,5 %)</option><option value="8">Niveau 3 (8 %)</option><option value="7.5">Niveau 4 (7,5 %)</option><option value="7">Niveau 5 (7 %)</option></select></div>
+<div><label for="sx-pays" style="display:block;font-size:12px;color:#555;font-weight:600;margin-bottom:6px">Pays d'expédition</label><select id="sx-pays" style="width:100%;box-sizing:border-box;height:46px;padding:0 0.9rem;border:1.5px solid rgba(10,10,10,0.18);border-radius:10px;font-size:1rem;font-family:inherit;color:#0A0A0A;background:#FFFFFF"><option value="7">France</option><option value="5">Allemagne</option><option value="5">Belgique</option><option value="8">Espagne</option><option value="7">Italie</option><option value="5">Luxembourg</option><option value="5">Pays-Bas</option><option value="10">Portugal</option></select></div>
+<div><label for="sx-port" style="display:block;font-size:12px;color:#555;font-weight:600;margin-bottom:6px">Expédition (€, modifiable)</label><input id="sx-port" type="number" inputmode="decimal" min="0" step="0.01" value="7" style="width:100%;box-sizing:border-box;height:46px;padding:0 0.9rem;border:1.5px solid rgba(10,10,10,0.18);border-radius:10px;font-size:1rem;font-family:inherit;color:#0A0A0A;background:#FFFFFF" /></div>
+<div><label for="sx-achat" style="display:block;font-size:12px;color:#555;font-weight:600;margin-bottom:6px">Prix d'achat (€, facultatif)</label><input id="sx-achat" type="number" inputmode="decimal" min="0" step="0.01" placeholder="Ex : 120" style="width:100%;box-sizing:border-box;height:46px;padding:0 0.9rem;border:1.5px solid rgba(10,10,10,0.18);border-radius:10px;font-size:1rem;font-family:inherit;color:#0A0A0A;background:#FFFFFF" /></div>
+</div>
+<div id="sx-resultat" aria-live="polite" style="background:#FAFAFA;border:1px solid rgba(10,10,10,0.06);border-radius:12px;padding:1rem 1.25rem">
+<div style="display:flex;justify-content:space-between;gap:1rem;padding:0.5rem 0;border-bottom:1px solid rgba(10,10,10,0.06);font-size:14px;color:#3A3A3A"><span>Prix de vente</span><span id="sx-r-prix">200,00 €</span></div>
+<div style="display:flex;justify-content:space-between;gap:1rem;padding:0.5rem 0;border-bottom:1px solid rgba(10,10,10,0.06);font-size:14px;color:#3A3A3A"><span id="sx-r-com-label">Commission (9 %)</span><span id="sx-r-com">- 18,00 €</span></div>
+<div style="display:flex;justify-content:space-between;gap:1rem;padding:0.5rem 0;border-bottom:1px solid rgba(10,10,10,0.06);font-size:14px;color:#3A3A3A"><span>Frais de paiement (3 %)</span><span id="sx-r-paie">- 6,00 €</span></div>
+<div style="display:flex;justify-content:space-between;gap:1rem;padding:0.5rem 0;border-bottom:1px solid rgba(10,10,10,0.06);font-size:14px;color:#3A3A3A"><span>Expédition</span><span id="sx-r-port">- 7,00 €</span></div>
+<div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:0.9rem"><span id="sx-r-final-label" style="font-weight:700;color:#0A0A0A">Montant net perçu</span><span id="sx-r-final" style="font-family:'Archivo Black',sans-serif;font-size:26px;color:#1E3A8A;white-space:nowrap">169,00 €</span></div>
+<div id="sx-r-marge" style="display:none;margin-top:0.75rem;font-size:14px;line-height:1.5;color:#3A3A3A"></div>
+</div>
+<div id="sx-erreur" role="alert" style="display:none;font-size:14px;color:#B91C1C;margin-top:0.75rem"></div>
+<div style="margin-top:1rem;font-size:12px;line-height:1.5;color:#6B6B6B">Estimation pour une vente classique d'un article seul, en euros. L'expédition est un tarif de base : elle augmente pour les colis lourds. Barèmes : aide StockX, consultée le 23 décembre 2026.</div>
+</div>
+</div>
+<script>
+(function () {
+  var $ = function (id) { return document.getElementById('sx-' + id); };
+  var PAIEMENT = 0.03, MINIMUM = 5;
+  var cent = function (n) { return Math.round((n + 1e-9) * 100) / 100; };
+  var euro = function (n) { return (n < 0 ? '- ' : '') + Math.abs(n).toLocaleString('fr-FR', { minimumFractionDigits: 2, maximumFractionDigits: 2 }) + ' €'; };
+  function detail(prix, taux, port) {
+    var com = Math.max(cent(prix * taux), MINIMUM), paie = cent(prix * PAIEMENT);
+    return { prix: prix, com: com, paie: paie, port: port, net: cent(prix - com - paie - port) };
+  }
+  function prixPour(net, taux, port) {
+    var p = Math.max((net + port) / (1 - taux - PAIEMENT), (net + port + MINIMUM) / (1 - PAIEMENT));
+    p = Math.floor(p * 100 - 2) / 100;
+    while (detail(p, taux, port).net < net) p = cent(p + 0.01);
+    return p;
+  }
+  function calculer() {
+    var inverse = $('mode').value === 'prix', montant = parseFloat($('montant').value), port = parseFloat($('port').value);
+    var taux = parseFloat($('niveau').value) / 100, achat = parseFloat($('achat').value);
+    $('montant-label').textContent = inverse ? 'Net visé (€)' : 'Prix de vente (€)';
+    var ok = montant > 0 && port >= 0 && !(achat < 0);
+    $('resultat').style.display = ok ? 'block' : 'none';
+    $('erreur').style.display = ok ? 'none' : 'block';
+    if (!ok) { $('erreur').textContent = 'Saisissez un montant supérieur à 0 et des frais positifs.'; return; }
+    var d = detail(inverse ? prixPour(montant, taux, port) : montant, taux, port);
+    $('r-prix').textContent = euro(d.prix);
+    $('r-com-label').textContent = d.com > cent(d.prix * taux) ? 'Commission (minimum de 5 €)' : 'Commission (' + $('niveau').value.replace('.', ',') + ' %)';
+    $('r-com').textContent = euro(-d.com);
+    $('r-paie').textContent = euro(-d.paie);
+    $('r-port').textContent = port ? euro(-port) : euro(0);
+    $('r-final-label').textContent = inverse ? 'Prix à demander' : 'Montant net perçu';
+    $('r-final').textContent = euro(inverse ? d.prix : d.net);
+    var marge = $('r-marge');
+    marge.style.display = achat >= 0 ? 'block' : 'none';
+    if (achat >= 0) {
+      var gain = cent(d.net - achat);
+      marge.textContent = (gain < 0 ? 'Perte : ' : 'Bénéfice : ') + euro(Math.abs(gain)) + '. Prix de vente minimum pour ne pas perdre d\'argent : ' + euro(prixPour(achat, taux, port)) + '.';
+    }
+  }
+  $('pays').addEventListener('change', function () { $('port').value = this.value; calculer(); });
+  ['mode', 'niveau'].forEach(function (id) { $(id).addEventListener('change', calculer); });
+  ['montant', 'port', 'achat'].forEach(function (id) { $(id).addEventListener('input', calculer); });
+  calculer();
+})();
+</script>
 
 ### Détail des frais
 
 | Frais | Taux | Base de calcul |
 |---|---|---|
-| Commission vendeur (Transaction Fee) | 9 % | Prix de vente |
+| Commission vendeur (Transaction Fee) | 9 % au niveau 1, avec un minimum de 5 € | Prix de vente |
 | Frais de paiement (Payment Processing) | 3 % | Prix de vente |
-| Frais d'expédition | Variable | Selon pays et catégorie |
+| Frais d'expédition | 7 € de base depuis la France | Selon pays, poids et type d'article |
 
-La commission de 9 % peut descendre pour les vendeurs à fort volume (programme "Seller Level") : StockX applique cinq paliers (9 %, 8,5 %, 8 %, 7,5 % et 7 % au niveau 5), selon le nombre de ventes réalisées sur une période glissante. Les 3 % de frais de paiement, eux, restent inchangés quel que soit le niveau.
+La commission baisse avec votre niveau vendeur ("Seller Level"), qui dépend de vos ventes du trimestre. Les 3 % de frais de paiement, eux, ne changent pas.
+
+| Niveau | Commission | Ventes par trimestre | Montant vendu par trimestre |
+|---|---|---|---|
+| 1 | 9 % | Aucun minimum | Aucun minimum |
+| 2 | 8,5 % | 12 | 1 500 $ |
+| 3 | 8 % | 40 | 5 000 $ |
+| 4 | 7,5 % | 200 | 25 000 $ |
+| 5 | 7 % | 800 | 100 000 $ |
+
+Le minimum de 5 € pèse sur les petites ventes : au niveau 1, il s'applique à tout article vendu moins d'environ 55 €. Ces barèmes viennent de l'aide StockX, pages [frais vendeur](https://stockx.com/help/articles/What-are-StockXs-fees-for-Sellers) et [frais d'expédition vendeur](https://stockx.com/help/articles/how-much-does-shipping-cost-for-sellers).
 
 ### Exemple de calcul
 
@@ -205,7 +289,7 @@ Les 2 jours ouvrés courent dès la confirmation de vente, pas dès réception d
 
 ### Fixer un Ask sans calculer les frais
 
-Vendre une paire à 120 euros en pensant empocher 120 euros est l'erreur de débutant la plus coûteuse. Calculez systématiquement votre net avant de placer un Ask. Le prix de vente minimum pour être rentable = coût d'acquisition / (1 - 0,12) + frais d'expédition.
+Vendre une paire à 120 euros en pensant empocher 120 euros est l'erreur de débutant la plus coûteuse. Calculez systématiquement votre net avant de placer un Ask. Au niveau 1, le prix de vente minimum pour être rentable = (coût d'acquisition + frais d'expédition) / (1 - 0,12), tant que la commission dépasse le minimum de 5 €. Le [calculateur de frais StockX](#calculateur-stockx) le donne directement si vous renseignez votre prix d'achat.
 
 ### Négliger l'historique de prix
 
