@@ -97,7 +97,7 @@ Si un Bid actif correspond à ou dépasse votre prix minimal, vous pouvez vendre
 
 ### Taille et état de l'article
 
-Sur StockX, les articles doivent être **neufs, non portés, dans leur emballage d'origine**. Les sneakers, par exemple, doivent être dans leur boîte d'origine avec toutes les étiquettes. Toute déviation peut entraîner un refus d'authentification ou une pénalité financière.
+Pour une vente classique sur StockX, les articles doivent être **neufs, non portés, dans leur emballage d'origine**. Les sneakers, par exemple, doivent être dans leur boîte d'origine avec toutes les étiquettes. Toute déviation peut entraîner un refus d'authentification ou une pénalité financière.
 
 Pour les sneakers, veillez à bien sélectionner la pointure exacte (US, EU, UK) correspondant à votre paire. Une erreur de taille annule la vente.
 
@@ -243,7 +243,9 @@ Le tarif d'expédition vendeur grimpe pour les colis plus lourds ou volumineux (
 
 ### Le délai de 2 jours ouvrés
 
-Une fois la vente déclenchée, StockX envoie une étiquette d'expédition prépayée par email. Vous disposez de **2 jours ouvrés** pour expédier l'article vers le centre d'authentification StockX. Passé ce délai, la vente peut être annulée et une pénalité appliquée (généralement 15 % du prix de vente ou un montant minimum fixe).
+Une fois la vente déclenchée, StockX envoie une étiquette d'expédition prépayée par email. Vous disposez de **2 jours ouvrés** pour expédier l'article vers le centre d'authentification StockX. Ce délai passe à 5 jours ouvrés pour les nouveautés vendues le jour de leur sortie et pour tous les articles Supreme.
+
+En cas de retard, StockX cherche un autre vendeur, puis annule la vente s'il n'en trouve pas. Vous risquez alors [une pénalité de 15 $ ou son équivalent en monnaie locale](https://stockx.com/help/articles/what-happens-if-i-dont-ship-on-time), une hausse de votre commission et des restrictions sur votre compte. Si vous avez besoin de temps, demandez la prolongation de 24 heures depuis votre compte avant l'échéance.
 
 ### Emballage : ce qui est requis
 
@@ -270,7 +272,7 @@ Si l'article passe l'authentification, il est envoyé à l'acheteur et le paieme
 
 Si l'article est refusé, deux scénarios :
 
-1. **Article non conforme** (état, taille incorrecte) : StockX vous retourne l'article et applique des frais de retour.
+1. **Article non conforme** (état, taille incorrecte) : vous risquez une pénalité, et [StockX ne s'engage pas à vous retourner l'article](https://stockx.com/help/articles/What-happens-when-a-Seller-breaks-the-rules).
 2. **Article jugé non authentique** : StockX peut confisquer l'article et vous signaler. Les conséquences vont de la suspension du compte à des poursuites dans les cas graves.
 
 ## Erreurs courantes des vendeurs débutants
@@ -285,7 +287,7 @@ La boîte d'origine seule en tant que colis d'expédition est une erreur fréque
 
 ### Rater le délai d'expédition
 
-Les 2 jours ouvrés courent dès la confirmation de vente, pas dès réception de l'email. Si vous êtes en déplacement au moment d'une vente, assurez-vous d'avoir quelqu'un pour expédier à votre place ou utilisez la fonctionnalité de désactivation temporaire des Asks.
+Les 2 jours ouvrés courent dès la confirmation de vente, pas dès réception de l'email. Si vous êtes en déplacement au moment d'une vente, assurez-vous d'avoir quelqu'un pour expédier à votre place ou activez le mode vacances ("Vacation Mode") avant de partir.
 
 ### Fixer un Ask sans calculer les frais
 
@@ -321,10 +323,10 @@ Si vous avez plusieurs articles vendus simultanément vers le même centre d'aut
 Une fois l'article authentifié et expédié à l'acheteur, le paiement est généralement crédité sur votre compte StockX sous 1 à 3 jours ouvrés. Le délai de virement vers votre compte bancaire s'ajoute ensuite (2 à 5 jours ouvrés selon votre banque).
 
 **Peut-on vendre des articles d'occasion ou portés sur StockX ?**
-Non. StockX exige que tous les articles soient neufs, non portés (deadstock), dans leur emballage d'origine complet. Les articles portés sont systématiquement refusés lors de l'authentification.
+Non, pas depuis la France. La vente classique sur StockX exige des articles neufs, non portés, dans leur emballage d'origine complet. StockX a ouvert un espace pour l'occasion, Listings, mais il est réservé pour l'instant aux acheteurs et à certains vendeurs des États-Unis.
 
 **Que se passe-t-il si je n'expédie pas dans les 2 jours ouvrés ?**
-StockX annule la vente et applique une pénalité vendeur, généralement 15 % du prix de vente (avec un minimum fixe). Des annulations répétées peuvent entraîner la suspension du compte vendeur.
+StockX tente de trouver un autre vendeur, puis annule la vente s'il n'y en a pas. Vous risquez une pénalité de 15 $ ou son équivalent en monnaie locale, une hausse de votre commission et des restrictions sur votre compte, voire sa suspension. Vous pouvez demander une prolongation de 24 heures depuis votre compte.
 
 **Les frais d'expédition sont-ils à ma charge en tant que vendeur ?**
 StockX fournit une étiquette d'expédition prépayée, mais les frais correspondants sont déduits de votre paiement final. Le coût varie selon le pays d'expédition et la catégorie de produit.
@@ -358,7 +360,7 @@ Oui. StockX opère dans la majorité des pays européens, dont la France, la Bel
       "name": "Peut-on vendre des articles d'occasion ou portés sur StockX ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. StockX exige que tous les articles soient neufs, non portés (deadstock), dans leur emballage d'origine complet. Les articles portés sont systématiquement refusés lors de l'authentification."
+        "text": "Non, pas depuis la France. La vente classique sur StockX exige des articles neufs, non portés, dans leur emballage d'origine complet. StockX a ouvert un espace pour l'occasion, Listings, mais il est réservé pour l'instant aux acheteurs et à certains vendeurs des États-Unis."
       }
     },
     {
@@ -366,7 +368,7 @@ Oui. StockX opère dans la majorité des pays européens, dont la France, la Bel
       "name": "Que se passe-t-il si je n'expédie pas dans les 2 jours ouvrés ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "StockX annule la vente et applique une pénalité vendeur, généralement 15 % du prix de vente avec un minimum fixe. Des annulations répétées peuvent entraîner la suspension du compte vendeur."
+        "text": "StockX tente de trouver un autre vendeur, puis annule la vente s'il n'y en a pas. Vous risquez une pénalité de 15 $ ou son équivalent en monnaie locale, une hausse de votre commission et des restrictions sur votre compte, voire sa suspension. Vous pouvez demander une prolongation de 24 heures depuis votre compte."
       }
     },
     {
