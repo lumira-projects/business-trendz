@@ -29,7 +29,7 @@ Voici les seuils applicables en 2026, inchangés par rapport à 2025 :
 | Prestations de services, activités libérales | 37 500 € | 41 250 € |
 | Avocats (activités réglementées), auteurs et artistes-interprètes (livraison d'œuvres, cession de droits) | 50 000 € | 55 000 € |
 
-Le seuil unique de 25 000 €, prévu par la loi de finances pour 2025, a été abandonné. Ces seuils de TVA sont distincts des plafonds de chiffre d'affaires du régime micro-entrepreneur : il est possible de devenir redevable de la TVA tout en restant auto-entrepreneur.
+Le seuil unique de 25 000 €, prévu par la loi de finances pour 2025, a été abandonné. Ces seuils de TVA sont distincts des [plafonds de chiffre d'affaires du régime micro-entrepreneur](/plafond-auto-entrepreneur/) : il est possible de devenir redevable de la TVA tout en restant auto-entrepreneur.
 
 ### **Dépassement des seuils**
 
