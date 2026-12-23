@@ -12,64 +12,70 @@ heroImageAlt: "Jeune homme concentré utilisant un ordinateur portable assis à 
 readingTime: 7
 ---
 
-StockX s'est imposé comme la référence mondiale pour acheter et vendre des sneakers, du streetwear, des montres et des cartes de collection en toute transparence. Le modèle de la plateforme repose sur un système d'enchères (Ask/Bid) et une authentification systématique de chaque article avant livraison à l'acheteur. Résultat : des millions de transactions sécurisées et des prix de marché en temps réel.
+Pour vendre sur StockX, vous choisissez un produit neuf du catalogue, vous fixez votre prix (un "Ask") ou acceptez la meilleure offre, puis vous expédiez l'article sous 2 jours ouvrés. StockX le contrôle, l'envoie à l'acheteur et vous verse le montant de la vente, moins ses frais.
 
-Pour un vendeur débutant, la mécanique peut sembler opaque : comment fixer son prix, quels frais anticiper, comment expédier dans les délais ? Ce guide couvre l'intégralité du processus, de la création du compte à l'encaissement, en passant par les erreurs les plus fréquentes qui coûtent des ventes (ou des pénalités). Que vous souhaitiez revendre une paire de sneakers achetée en soldes ou liquider une collection entière, les étapes sont les mêmes.
+Pour un vendeur débutant, la mécanique peut sembler opaque : comment fixer son prix, quels frais anticiper, comment expédier dans les délais ? Ce guide couvre l'intégralité du processus, de la création du compte à l'encaissement, en passant par les erreurs les plus fréquentes qui coûtent des ventes (ou des pénalités). Les étapes sont les mêmes pour une seule paire ou une collection entière.
 
 ## Qu'est-ce que StockX et pourquoi y vendre ?
 
-StockX est une marketplace d'authentification fondée à Detroit. Son positionnement diffère des plateformes généralistes comme eBay ou Vinted : ici, chaque transaction passe par un centre d'authentification StockX avant que l'article ne soit remis à l'acheteur. Les vendeurs ne connaissent jamais l'adresse de l'acheteur, et les acheteurs ne reçoivent jamais un article non vérifié.
+StockX est une place de marché américaine, dont le siège est à Detroit, spécialisée dans les produits neufs recherchés. Dans la plupart des cas, l'article vendu passe par un centre de vérification StockX avant de partir chez l'acheteur.
+
+Il existe une exception : quelques vendeurs professionnels, sélectionnés sur invitation, [expédient directement à l'acheteur](https://stockx.com/help/articles/what-is-the-stockx-verified-seller-program). Un vendeur débutant n'est pas concerné. Ses annonces sont anonymes et son colis part vers StockX, pas vers l'acheteur.
 
 ### Les catégories disponibles
 
-La plateforme couvre quatre grandes verticales :
+Le catalogue couvre plusieurs familles de produits :
 
-- **Sneakers** : le coeur historique de StockX, avec une profondeur de catalogue exceptionnelle (Nike, Jordan, Adidas, New Balance, etc.)
-- **Streetwear** : vêtements et accessoires Supreme, Palace, Off-White, Fear of God, etc.
-- **Montres et accessoires** : montres de luxe et de collection
-- **Cartes de trading** : Pokémon, Magic: The Gathering, sports cards
+- **Sneakers et chaussures** : Nike, Air Jordan, Adidas, New Balance, ASICS, etc.
+- **Vêtements** : Supreme, Fear of God Essentials, BAPE, Denim Tears, etc.
+- **Accessoires** : montres, sacs et maroquinerie
+- **Objets de collection** : Labubu, Bearbrick, LEGO, etc.
+- **Cartes à collectionner** : Pokémon, cartes de sport
+- **Électronique**
 
-### Le modèle Ask/Bid
+### Le modèle Ask et Offer
 
-StockX fonctionne comme une bourse. En tant que vendeur, vous placez un "Ask" (prix auquel vous acceptez de vendre). En tant qu'acheteur, un "Bid" (prix auquel il accepte d'acheter). Quand un Ask et un Bid se croisent, la vente se déclenche automatiquement. Ce modèle garantit des prix de marché transparents, sans négociation.
+StockX fonctionne comme une bourse. Le vendeur place un "Ask" (le prix qu'il demande), l'acheteur une "Offer" (le prix qu'il propose, longtemps appelé "Bid"). Quand les deux se rencontrent, la vente se déclenche automatiquement, sans négociation.
 
 ## Créer son compte vendeur sur StockX
 
 ### Inscription et vérification
 
 1. Rendez-vous sur [stockx.com](https://stockx.com) et créez un compte avec votre adresse email.
-2. Renseignez votre nom d'utilisateur (il sera visible sur vos annonces).
-3. Acceptez les conditions d'utilisation vendeur.
-4. Ajoutez un mode de paiement pour recevoir vos règlements : virement bancaire (SEPA en Europe) ou PayPal selon les régions.
+2. Complétez votre profil avec vos nom et adresse exacts : ils serviront pour l'expédition et la vérification d'identité.
+3. Enregistrez un moyen de paiement valide : StockX peut y prélever une éventuelle pénalité.
+4. Choisissez comment être payé : [virement bancaire ou PayPal](https://stockx.com/help/articles/what-payout-methods-are-available-to-sellers) pour un vendeur français.
 
 ### Vérification d'identité (KYC)
 
-Au-delà d'un certain volume de ventes, StockX demande une vérification d'identité (pièce d'identité + selfie). Ce seuil varie selon les pays et évolue régulièrement. Il est conseillé de compléter cette étape en amont pour éviter un blocage des paiements en cours de route.
+Dans l'Union européenne, StockX doit [vérifier les vendeurs](https://stockx.com/help/articles/as-a-seller-why-am-i-being-asked-to-verify-my-information) qui réalisent au moins 30 ventes dans l'année pour 2 000 € de versements ou plus. C'est une obligation de la directive européenne DAC7.
+
+Vous recevez alors un e-mail et disposez de 60 jours pour fournir une pièce d'identité, un selfie et vos informations fiscales et bancaires. Sans réponse, le compte est suspendu et les versements sont bloqués.
 
 ### Paramétrer son profil vendeur
 
-Renseignez une adresse de retrait valide : c'est depuis cette adresse que vous expédierez vos articles vers le centre d'authentification StockX. Une adresse incorrecte peut retarder l'impression de l'étiquette d'expédition.
+Vérifiez l'adresse enregistrée sur votre compte : elle figure sur l'étiquette d'expédition, et c'est là que StockX renvoie en général un article refusé.
 
 ## Comment lister un article et déclencher une vente
 
 ### Trouver la fiche produit
 
-StockX dispose d'une base de données produits centralisée. Vous ne créez pas une annonce from scratch : vous cherchez le produit existant (par nom, SKU ou code-barres), puis vous placez votre Ask sur la fiche correspondante. Cette approche garantit la cohérence des données produit et évite les fiches dupliquées.
+StockX dispose d'une base de données produits centralisée. Vous ne créez pas d'annonce : vous cherchez le produit par son nom ou sa référence, vous choisissez la taille, puis vous placez votre Ask sur la fiche correspondante.
 
-### Fixer son prix : Ask ou Instant Sell
+### Fixer son prix : Ask ou Sell Now
 
 Deux options s'offrent à vous :
 
 **Placer un Ask (vente différée)**
-Vous définissez le prix auquel vous souhaitez vendre. Votre Ask reste actif jusqu'à ce qu'un acheteur accepte votre prix ou jusqu'à expiration (durée configurable). C'est la méthode recommandée pour maximiser le prix de vente.
+Vous définissez le prix auquel vous souhaitez vendre. Votre Ask reste actif [1, 3, 7, 14, 30 ou 60 jours](https://stockx.com/help/articles/What-is-the-difference-between-sell-now-and-an-ask), selon votre choix. Les acheteurs ne voient que l'Ask le plus bas : c'est lui qui part en premier.
 
-**Instant Sell (vente immédiate)**
-Si un Bid actif correspond à ou dépasse votre prix minimal, vous pouvez vendre instantanément au meilleur Bid disponible. Pratique pour liquider rapidement, mais le prix obtenu est souvent inférieur au potentiel de marché.
+**Sell Now (vente immédiate)**
+Vous vendez tout de suite à l'acheteur qui propose le plus, même si son offre est inférieure à l'Ask le plus bas. C'est rapide, mais le prix est en général plus faible.
 
 <figure style="border:1px solid rgba(10,10,10,0.06);border-radius:16px;overflow:hidden;margin:2rem 0">
   <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
   <div style="padding:1.5rem 1.75rem;background:#FAFAFA">
-    <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600;margin-bottom:1rem">Ask vs Instant Sell : comparaison rapide</div>
+    <div style="font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600;margin-bottom:1rem">Ask vs Sell Now : comparaison rapide</div>
     <div style="display:grid;grid-template-columns:1fr 1fr;gap:1rem">
       <div style="background:linear-gradient(135deg,rgba(30,58,138,0.05),rgba(255,107,107,0.05));border:1px solid rgba(30,58,138,0.15);border-radius:12px;padding:1rem">
         <div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:0.25rem">Ask</div>
@@ -82,10 +88,10 @@ Si un Bid actif correspond à ou dépasse votre prix minimal, vous pouvez vendre
         </ul>
       </div>
       <div style="background:#FAFAFA;border:1px solid rgba(10,10,10,0.06);border-radius:12px;padding:1rem">
-        <div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:0.25rem">Instant Sell</div>
+        <div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:0.25rem">Sell Now</div>
         <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:0.75rem">Vente immédiate</div>
         <ul style="font-size:13px;color:#3A3A3A;padding-left:1rem;margin:0">
-          <li>Prix dicté par le marché (Bid)</li>
+          <li>Prix de la meilleure Offer</li>
           <li>Transaction immédiate</li>
           <li>Prix souvent inférieur</li>
           <li>Idéal pour liquidité rapide</li>
@@ -97,9 +103,9 @@ Si un Bid actif correspond à ou dépasse votre prix minimal, vous pouvez vendre
 
 ### Taille et état de l'article
 
-Pour une vente classique sur StockX, les articles doivent être **neufs, non portés, dans leur emballage d'origine**. Les sneakers, par exemple, doivent être dans leur boîte d'origine avec toutes les étiquettes. Toute déviation peut entraîner un refus d'authentification ou une pénalité financière.
+Pour une vente classique sur StockX, les articles doivent être **neufs, non portés, dans leur emballage d'origine**. Pour les sneakers, il faut [la bonne boîte de la marque, avec son couvercle et l'étiquette indiquant la taille et la référence](https://stockx.com/help/articles/what-are-the-condition-guidelines-for-sneaker-boxes-accepted-by-stockx). De petits défauts sur la boîte peuvent être tolérés. Un article non conforme expose à un refus et à une pénalité.
 
-Pour les sneakers, veillez à bien sélectionner la pointure exacte (US, EU, UK) correspondant à votre paire. Une erreur de taille annule la vente.
+Pour les sneakers, veillez à bien sélectionner la pointure exacte (US, EU, UK) correspondant à votre paire. Une erreur de taille fait échouer la vérification et peut entraîner une pénalité.
 
 ## Les frais vendeur sur StockX
 
@@ -243,43 +249,42 @@ Le tarif d'expédition vendeur grimpe pour les colis plus lourds ou volumineux (
 
 ### Le délai de 2 jours ouvrés
 
-Une fois la vente déclenchée, StockX envoie une étiquette d'expédition prépayée par email. Vous disposez de **2 jours ouvrés** pour expédier l'article vers le centre d'authentification StockX. Ce délai passe à 5 jours ouvrés pour les nouveautés vendues le jour de leur sortie et pour tous les articles Supreme.
+Une fois la vente déclenchée, votre [étiquette d'expédition](https://stockx.com/help/articles/shipping-instructions-on-stockx) est disponible dans StockX Pro, rubrique "Pending". Vous disposez de **2 jours ouvrés** pour expédier l'article vers le centre de vérification StockX. Ce délai passe à 5 jours ouvrés pour les nouveautés vendues le jour de leur sortie et pour tous les articles Supreme.
 
 En cas de retard, StockX cherche un autre vendeur, puis annule la vente s'il n'en trouve pas. Vous risquez alors [une pénalité de 15 $ ou son équivalent en monnaie locale](https://stockx.com/help/articles/what-happens-if-i-dont-ship-on-time), une hausse de votre commission et des restrictions sur votre compte. Si vous avez besoin de temps, demandez la prolongation de 24 heures depuis votre compte avant l'échéance.
 
 ### Emballage : ce qui est requis
 
-- L'article doit être dans son **emballage d'origine complet** (boîte de sneakers avec couvercle, étiquettes attachées, accessoires fournis à l'origine).
-- Placez l'emballage d'origine dans une boîte d'expédition externe pour protéger la boîte produit. Une boîte de sneakers arrivant endommagée peut entraîner un refus.
-- N'écrivez rien sur la boîte d'origine du produit.
-- Collez l'étiquette StockX sur la boîte d'expédition externe, pas sur la boîte produit.
+- Laissez l'article dans son **emballage d'origine complet** et glissez la facture StockX dans le colis.
+- Placez le tout dans un carton d'expédition qui ne dépasse pas l'article de plus de 5 cm de chaque côté, calé avec du papier bulle ou du papier d'emballage.
+- Fermez avec un ruban d'emballage d'au moins 5 cm de large. Le ruban de masquage, le scotch classique et l'adhésif toilé sont à proscrire.
+- Collez l'étiquette StockX sur le carton extérieur, jamais sur la boîte du produit.
+- Ne retirez et ne masquez aucun QR code ni puce RFID sur la boîte d'origine.
 
-### Choisir le transporteur
+### Déposer le colis
 
-L'étiquette prépayée fournie par StockX est émise avec un transporteur partenaire (UPS, DHL ou autre selon votre région). Vous déposez le colis dans un point de dépôt du transporteur indiqué. Ne remettez pas le colis à un autre transporteur sous peine de perte du suivi.
+La plupart des vendeurs reçoivent une étiquette UPS, parfois FedEx. Déposez le colis chez le transporteur indiqué et gardez le reçu jusqu'à la fin de la commande.
+
+Attention aux points relais : la commande n'est marquée comme expédiée qu'au premier scan du transporteur. Un scan tardif peut entraîner une annulation, mieux vaut donc ne pas attendre le dernier jour.
 
 ## Le processus d'authentification StockX
 
-Une fois l'article reçu au centre StockX, des experts vérifient :
+Au centre de vérification, l'équipe StockX contrôle que l'article est authentique, neuf et conforme à la fiche : modèle, taille, coloris, boîte et accessoires.
 
-- **L'authenticité** : comparaison avec des références certifiées, vérification des matériaux, coutures, logos, semelles, étiquettes internes.
-- **La conformité à la fiche** : taille, coloris, état (neuf non porté).
-- **L'état de l'emballage** : boîte d'origine présente et en bon état.
-
-Si l'article passe l'authentification, il est envoyé à l'acheteur et le paiement est libéré vers votre compte vendeur sous quelques jours ouvrés.
+Si tout est conforme, la commande entre dans [le cycle de versement du jour](https://stockx.com/help/articles/as-a-seller-how-and-when-do-i-get-paid). StockX regroupe vos ventes validées et émet un seul versement chaque soir.
 
 ### En cas d'échec d'authentification
 
 Si l'article est refusé, deux scénarios :
 
-1. **Article non conforme** (état, taille incorrecte) : vous risquez une pénalité, et [StockX ne s'engage pas à vous retourner l'article](https://stockx.com/help/articles/What-happens-when-a-Seller-breaks-the-rules).
-2. **Article jugé non authentique** : StockX peut confisquer l'article et vous signaler. Les conséquences vont de la suspension du compte à des poursuites dans les cas graves.
+1. **Article non conforme** (état, taille, boîte) : vous risquez une pénalité. [StockX renvoie l'article dans la plupart des cas](https://stockx.com/help/articles/what-does-the-verification-process-entail-for-sellers), sans y être obligé.
+2. **Article jugé contrefait** : StockX peut le remettre aux autorités, [à vos frais](https://stockx.com/help/articles/What-happens-when-a-Seller-breaks-the-rules), et suspendre votre compte.
 
 ## Erreurs courantes des vendeurs débutants
 
 ### Ne pas vérifier la taille sélectionnée
 
-Sur StockX, la taille fait partie de l'identifiant produit. Lister une Air Jordan 1 en taille 42 EU alors que vous avez une 42,5 EU = refus d'authentification garanti. Vérifiez deux fois la correspondance entre la taille marquée sur votre boîte et la taille sélectionnée dans la fiche.
+Sur StockX, la taille fait partie de l'identifiant produit. Lister une Air Jordan 1 en taille 42 EU alors que vous avez une 42,5 EU mène au refus. Vérifiez deux fois la correspondance entre la taille marquée sur votre boîte et la taille sélectionnée dans la fiche.
 
 ### Envoyer sans double emballage
 
@@ -287,7 +292,7 @@ La boîte d'origine seule en tant que colis d'expédition est une erreur fréque
 
 ### Rater le délai d'expédition
 
-Les 2 jours ouvrés courent dès la confirmation de vente, pas dès réception de l'email. Si vous êtes en déplacement au moment d'une vente, assurez-vous d'avoir quelqu'un pour expédier à votre place ou activez le mode vacances ("Vacation Mode") avant de partir.
+Les 2 jours ouvrés courent à partir de la vente. Avant un déplacement, activez le [mode vacances ("Vacation Mode")](https://stockx.com/help/articles/what-is-vacation-mode-and-how-do-i-enable-it) : il met vos Asks en pause, mais n'annule pas les ventes déjà conclues.
 
 ### Fixer un Ask sans calculer les frais
 
@@ -295,7 +300,7 @@ Vendre une paire à 120 euros en pensant empocher 120 euros est l'erreur de déb
 
 ### Négliger l'historique de prix
 
-StockX affiche l'historique complet des transactions pour chaque article. Un Ask placé 30 % au-dessus du dernier prix vendu ne se déclenchera probablement jamais. Consultez le graphique de prix et les volumes récents avant de fixer votre Ask.
+StockX affiche les dernières ventes de chaque article. Un Ask très au-dessus des prix récents a peu de chances de trouver preneur : consultez ces ventes, taille par taille, avant de fixer le vôtre.
 
 ## Conseils pour maximiser ses marges
 
@@ -305,22 +310,24 @@ StockX récompense les vendeurs actifs avec des taux de commission réduits. Le 
 
 ### Vendre en période de forte demande
 
-Les lancements de sneakers créent des pics de demande dans les 24 à 72 heures suivant la sortie. Si vous avez accès à une paire en retail, vendre rapidement après le lancement maximise généralement le prix obtenu. Le premium s'érode souvent dans les semaines suivantes.
+Les prix bougent surtout autour des sorties. Un modèle produit en grande quantité ou réédité peut perdre sa plus-value une fois les stocks livrés. Suivez les ventes récentes de votre taille plutôt que le prix du jour de sortie.
 
 ### Comparer avec d'autres plateformes
 
-StockX n'est pas toujours la plateforme la plus rentable. Pour certains articles, Goat, Stadium Goods ou même eBay peuvent offrir de meilleures conditions. Comparez les frais totaux (commission + paiement + expédition) avant de choisir où lister.
+StockX n'est pas toujours la plateforme la plus rentable. Selon l'article, GOAT ou eBay peuvent laisser un meilleur net. Comparez les frais totaux (commission + paiement + expédition) avant de choisir où lister.
 
 ### Grouper les expéditions quand c'est possible
 
-Si vous avez plusieurs articles vendus simultanément vers le même centre d'authentification, certains vendeurs signalent pouvoir les envoyer dans un même colis (avec étiquettes distinctes). Vérifiez les instructions de StockX à ce sujet, les politiques pouvant évoluer.
+Depuis la France, un [envoi groupé](https://stockx.com/help/articles/what-is-bulk-shipping) coûte 7 € de base, comme un colis seul, pour 12 ventes de sneakers au maximum. Avec 4 paires dans le même carton, l'expédition revient donc à 1,75 € par paire au lieu de 7 €.
+
+Vous pouvez mélanger les catégories, sauf l'électronique. Imprimez bien la facture et son QR code, sinon l'envoi peut être refusé. La prolongation de 24 heures n'est pas possible pour un article déjà placé dans un envoi groupé.
 
 ---
 
 ## FAQ
 
 **Combien de temps faut-il pour être payé après une vente sur StockX ?**
-Une fois l'article authentifié et expédié à l'acheteur, le paiement est généralement crédité sur votre compte StockX sous 1 à 3 jours ouvrés. Le délai de virement vers votre compte bancaire s'ajoute ensuite (2 à 5 jours ouvrés selon votre banque).
+StockX émet le versement le soir où l'article passe la vérification. Comptez ensuite environ 30 minutes pour recevoir l'argent sur PayPal, ou jusqu'à 5 jours ouvrés par virement bancaire. Un virement peut coûter environ 2 $ selon la devise.
 
 **Peut-on vendre des articles d'occasion ou portés sur StockX ?**
 Non, pas depuis la France. La vente classique sur StockX exige des articles neufs, non portés, dans leur emballage d'origine complet. StockX a ouvert un espace pour l'occasion, Listings, mais il est réservé pour l'instant aux acheteurs et à certains vendeurs des États-Unis.
@@ -329,16 +336,16 @@ Non, pas depuis la France. La vente classique sur StockX exige des articles neuf
 StockX tente de trouver un autre vendeur, puis annule la vente s'il n'y en a pas. Vous risquez une pénalité de 15 $ ou son équivalent en monnaie locale, une hausse de votre commission et des restrictions sur votre compte, voire sa suspension. Vous pouvez demander une prolongation de 24 heures depuis votre compte.
 
 **Les frais d'expédition sont-ils à ma charge en tant que vendeur ?**
-StockX fournit une étiquette d'expédition prépayée, mais les frais correspondants sont déduits de votre paiement final. Le coût varie selon le pays d'expédition et la catégorie de produit.
+Oui. StockX fournit l'étiquette et déduit l'expédition de votre versement. Le tarif de base est de 7 € depuis la France pour un article seul, et il augmente pour les colis lourds.
 
 **Comment StockX détermine-t-il si un article est authentique ?**
-Les équipes d'authentification StockX comparent chaque article à des références certifiées : matériaux, finitions, typographies, coutures, numéros de série, étiquettes internes et externes. Le processus combine expertise humaine et bases de données de référence propriétaires. StockX ne communique pas publiquement l'intégralité de son protocole pour éviter que des contrefacteurs s'y adaptent.
+L'équipe de vérification inspecte l'article dans un centre StockX et contrôle son authenticité, son état et sa conformité à la fiche produit. Seuls quelques vendeurs professionnels sélectionnés par StockX expédient directement à l'acheteur.
 
 **Peut-on annuler un Ask après l'avoir placé ?**
-Oui, tant que la vente n'a pas été déclenchée (c'est-à-dire tant qu'aucun acheteur n'a accepté votre Ask). Une fois la vente confirmée, l'annulation entraîne une pénalité.
+Oui, tant qu'il n'a pas trouvé d'acheteur : vous pouvez aussi en modifier le prix. Une fois la vente conclue, vous êtes engagé, et ne pas expédier expose à une pénalité.
 
 **StockX est-il disponible pour les vendeurs en France et en Belgique ?**
-Oui. StockX opère dans la majorité des pays européens, dont la France, la Belgique et la Suisse. Les vendeurs français envoient leurs articles vers un centre d'authentification européen (généralement aux Pays-Bas). Les paiements s'effectuent par virement SEPA.
+Oui. Les frais d'expédition de base sont de 7 € depuis la France et de 5 € depuis la Belgique. Le centre de vérification de StockX dans l'Union européenne se trouve à Eindhoven, aux Pays-Bas. Les versements se font par virement bancaire ou PayPal.
 
 ---
 
@@ -352,7 +359,7 @@ Oui. StockX opère dans la majorité des pays européens, dont la France, la Bel
       "name": "Combien de temps faut-il pour être payé après une vente sur StockX ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Une fois l'article authentifié et expédié à l'acheteur, le paiement est généralement crédité sur votre compte StockX sous 1 à 3 jours ouvrés. Le délai de virement vers votre compte bancaire s'ajoute ensuite (2 à 5 jours ouvrés selon votre banque)."
+        "text": "StockX émet le versement le soir où l'article passe la vérification. Comptez ensuite environ 30 minutes pour recevoir l'argent sur PayPal, ou jusqu'à 5 jours ouvrés par virement bancaire. Un virement peut coûter environ 2 $ selon la devise."
       }
     },
     {
@@ -376,7 +383,7 @@ Oui. StockX opère dans la majorité des pays européens, dont la France, la Bel
       "name": "Les frais d'expédition sont-ils à ma charge en tant que vendeur ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "StockX fournit une étiquette d'expédition prépayée, mais les frais correspondants sont déduits de votre paiement final. Le coût varie selon le pays d'expédition et la catégorie de produit."
+        "text": "Oui. StockX fournit l'étiquette et déduit l'expédition de votre versement. Le tarif de base est de 7 € depuis la France pour un article seul, et il augmente pour les colis lourds."
       }
     },
     {
@@ -384,7 +391,7 @@ Oui. StockX opère dans la majorité des pays européens, dont la France, la Bel
       "name": "Comment StockX détermine-t-il si un article est authentique ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Les équipes d'authentification StockX comparent chaque article à des références certifiées : matériaux, finitions, typographies, coutures, numéros de série, étiquettes internes et externes. Le processus combine expertise humaine et bases de données de référence propriétaires."
+        "text": "L'équipe de vérification inspecte l'article dans un centre StockX et contrôle son authenticité, son état et sa conformité à la fiche produit. Seuls quelques vendeurs professionnels sélectionnés par StockX expédient directement à l'acheteur."
       }
     },
     {
@@ -392,7 +399,7 @@ Oui. StockX opère dans la majorité des pays européens, dont la France, la Bel
       "name": "Peut-on annuler un Ask après l'avoir placé ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, tant que la vente n'a pas été déclenchée. Une fois la vente confirmée par un acheteur, l'annulation entraîne une pénalité financière."
+        "text": "Oui, tant qu'il n'a pas trouvé d'acheteur : vous pouvez aussi en modifier le prix. Une fois la vente conclue, vous êtes engagé, et ne pas expédier expose à une pénalité."
       }
     },
     {
@@ -400,7 +407,7 @@ Oui. StockX opère dans la majorité des pays européens, dont la France, la Bel
       "name": "StockX est-il disponible pour les vendeurs en France et en Belgique ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. StockX opère dans la majorité des pays européens, dont la France, la Belgique et la Suisse. Les vendeurs français envoient leurs articles vers un centre d'authentification européen, généralement aux Pays-Bas. Les paiements s'effectuent par virement SEPA."
+        "text": "Oui. Les frais d'expédition de base sont de 7 € depuis la France et de 5 € depuis la Belgique. Le centre de vérification de StockX dans l'Union européenne se trouve à Eindhoven, aux Pays-Bas. Les versements se font par virement bancaire ou PayPal."
       }
     }
   ]
