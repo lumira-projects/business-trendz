@@ -61,7 +61,7 @@ Ce tableau présente les plafonds mensuels en fonction de la situation du foyer,
 
 ### **Cas spécifiques et exceptions**
 
-Certaines situations particulières peuvent influencer l’éligibilité ou le montant du RSA. Par exemple, les étudiants et les travailleurs indépendants ont des conditions spécifiques à respecter. De plus, certains revenus, comme les revenus exceptionnels, peuvent être partiellement ou totalement exclus du calcul selon les situations. Les bénéficiaires du RSA doivent également être conscients des conditions d’attribution et des droits et obligations associés.
+Certaines situations particulières peuvent influencer l’éligibilité ou le montant du RSA. Par exemple, les étudiants et les travailleurs indépendants ont des conditions spécifiques à respecter. De plus, certains revenus, comme l'[indemnité de service civique](/salaire-service-civique/) d'un enfant à charge ou les revenus exceptionnels, peuvent être partiellement ou totalement exclus du calcul selon les situations. Les bénéficiaires du RSA doivent également être conscients des conditions d’attribution et des droits et obligations associés.
 
 ### **Procédure de demande et évaluation**
 
