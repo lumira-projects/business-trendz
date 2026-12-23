@@ -22,7 +22,7 @@ Dans son sens premier, l'attestation de salaire sert à ouvrir le droit aux inde
 Elle répond à deux questions de la caisse :
 
 - **Avez-vous droit aux indemnités ?** Pour un arrêt maladie de moins de six mois, il faut avoir travaillé au moins 150 heures au cours des trois mois civils précédant l'arrêt, ou avoir cotisé sur une rémunération au moins égale à 1 015 fois le Smic horaire au cours des six mois précédents, d'après [service-public.gouv.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F3053). Au-delà de six mois d'arrêt, les seuils passent à 600 heures sur douze mois ou 2 030 fois le Smic horaire, avec douze mois d'affiliation.
-- **Combien vous verser ?** L'indemnité maladie est égale à 50 % du salaire journalier de base, calculé à partir des trois derniers salaires bruts divisés par 91,25 pour un salarié payé au mois.
+- **Combien vous verser ?** L'[indemnité versée pendant un arrêt maladie](/arret-maladie-salaire/) est égale à 50 % du salaire journalier de base, calculé à partir des trois derniers salaires bruts divisés par 91,25 pour un salarié payé au mois.
 
 Le même document sert pour le congé de maternité, le congé de paternité et d'accueil de l'enfant, et l'adoption. Seules les règles de calcul changent.
 
