@@ -2,7 +2,7 @@
 title: "Salaire des infirmières en France en 2024 : tout savoir"
 description: "Les salaires des infirmières en France sont influencés par plusieurs facteurs allant de l'expérience, la spécialisation, jusqu'au type d'établissement de santé."
 pubDate: "2024-08-26T15:30:28.000Z"
-updatedDate: "2024-08-28T15:34:07.000Z"
+updatedDate: "2026-12-24T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
@@ -20,7 +20,7 @@ Les salaires des infirmières en France sont influencés par plusieurs facteurs 
 Les infirmières peuvent travailler dans différents types d'établissements de santé, chacun offrant des grilles salariales différentes :
 
 -   **Hôpitaux publics** : Les hôpitaux publics suivent une grille salariale stricte définie par la fonction publique hospitalière.
--   **Cliniques privées** : Les cliniques privées proposent souvent des salaires légèrement plus élevés pour attirer du personnel qualifié.
+-   **Cliniques privées** : En moyenne, les infirmiers y gagnent moins qu'à l'hôpital public : 2 602 € net par mois contre 2 872 € en 2023, en équivalent temps plein, selon la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf).
 -   **Maisons de retraite** : Le salaire peut varier considérablement en fonction de la région et de la taille de l'établissement.
 
 ### **L'expérience professionnelle**
@@ -79,9 +79,17 @@ Dans le **secteur public**, les salaires sont régis par des grilles indiciaires
 
 ### **Secteur privé**
 
-Les salaires dans les cliniques et établissements privés peuvent être négociés à la hausse, bien que cela dépende fortement de l'employeur et de la localisation géographique. Ici, les avantages sociaux peuvent parfois compenser un salaire légèrement inférieur :
+Dans le privé, la rémunération dépend de la convention collective et de l'employeur, avec parfois une marge de négociation. En moyenne, elle reste pourtant inférieure à celle du public pour les infirmiers : l'écart atteint 270 € net par mois entre l'hôpital public et les cliniques privées à but lucratif.
 
-<table class="responsive-table"><tbody><tr><td><b>Poste</b></td><td><b>Salaire brut mensuel moyen (euros)</b></td></tr><tr><td><span style="font-weight: 400;">Infirmière</span></td><td><span style="font-weight: 400;">2100 - 3300</span></td></tr><tr><td><span style="font-weight: 400;">Cadre infirmier</span></td><td><span style="font-weight: 400;">3500 - 4700</span></td></tr><tr><td><span style="font-weight: 400;">Spécialisations</span></td><td><span style="font-weight: 400;">2800 - 5000</span></td></tr></tbody></table>
+| Salaire net mensuel en 2023 (équivalent temps plein) | Hôpital public | Privé à but non lucratif | Clinique privée à but lucratif |
+|---|---|---|---|
+| Infirmiers, moyenne | 2 872 € | 2 625 € | 2 602 € |
+| Infirmiers, médiane | 2 804 € | 2 572 € | 2 527 € |
+| Encadrement du personnel soignant, moyenne | 3 559 € | 3 665 € | 3 700 € |
+
+Source : [DREES, Les établissements de santé, édition 2026, fiche 08](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf).
+
+La tendance s'inverse pour l'encadrement du personnel soignant, un peu mieux payé en clinique. Ces moyennes ne tiennent pas compte des différences d'âge ou d'ancienneté entre les secteurs. L'écart s'est aussi réduit : entre 2022 et 2023, le salaire net des infirmiers a augmenté de 4,2 % en clinique, contre 2,2 % à l'hôpital public.
 
 ## **Carrière et qualifications complémentaires**
 
