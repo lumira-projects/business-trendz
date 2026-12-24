@@ -5,79 +5,152 @@ pubDate: "2024-07-23T05:50:06.000Z"
 updatedDate: "2026-12-24T00:00:00.000Z"
 author: "François Aublin"
 categories:
-  - "Lifestyle"
+  - "Finance"
 heroImage: "/uploads/2024/07/hugo.primelis_Create_a_highly_realistic_image_of_a_couple_sitti_4b8147c7-ab1b-44fa-a7fc-f7ad56ee2292.webp"
 heroImageAlt: "Jeune couple souriant assis côte à côte dans un café devant un mur peint de couleurs vives"
-readingTime: 5
+readingTime: 7
 ---
 
-Le Revenu de Solidarité Active (RSA) est une prestation sociale destinée à assurer un revenu minimum aux personnes sans emploi ou disposant de faibles ressources. Pour déterminer l’éligibilité et le montant du RSA, la Caisse d’Allocations Familiales (CAF) ou la Mutualité Sociale Agricole (MSA) effectue une évaluation rigoureuse des revenus du foyer. Mais quels sont exactement les revenus pris en compte pour le RSA ? Cet article détaille les différentes sources de revenus considérées dans le calcul du RSA.
+Presque toutes les ressources du foyer sont prises en compte pour le RSA : salaires, revenus d'indépendant, chômage, indemnités journalières, retraites, pensions alimentaires, allocations familiales, AAH, loyers et revenus de l'épargne. La liste complète est publiée par [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F24585).
 
-Le RSA étant une aide destinée à garantir un minimum de ressources, son calcul repose sur une analyse précise des revenus du foyer. Cette analyse prend en compte plusieurs types de revenus, allant des salaires aux allocations en passant par les revenus immobiliers. Comprendre ces critères est essentiel pour savoir si vous êtes éligible au RSA, surtout si votre conjoint dispose d’un revenu fixe. Par ailleurs, il est important de considérer les ressources prises en compte, notamment les aides financières, l’allocation aux adultes handicapés et les prestations familiales.
+La prime d'activité, l'allocation de rentrée scolaire, la prime à la naissance et les bourses sur critères sociaux ne sont pas comptées. L'aide au logement ne l'est que dans la limite d'un forfait.
 
-## **Les revenus d’activité**
+Le calcul porte sur l'ensemble du foyer, conjoint compris. Un époux ou une épouse qui gagne 1 500 € par mois suffit donc, dans la plupart des cas, à fermer le droit au RSA.
 
-Les revenus d’activité désignent les salaires et les traitements perçus par les membres du foyer. Pour le calcul du RSA, ces revenus sont examinés de manière précise :
+## Quels revenus sont pris en compte pour le calcul du RSA ?
 
--   **Salaires et traitements** : Tous les salaires perçus par les membres du foyer sont pris en compte. Cela inclut également les heures supplémentaires et les primes.
--   **Revenus des travailleurs indépendants** : Les revenus issus d’une activité indépendante sont également considérés. Ils sont évalués sur la base du chiffre d’affaires déclaré et des bénéfices réalisés.
+Les revenus du travail, les revenus de remplacement, certaines prestations sociales et les revenus du patrimoine entrent dans le calcul. Voici les principales ressources à déclarer, d'après [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F24585) :
 
-### **Les revenus de remplacement**
+| Catégorie | Ressources prises en compte |
+|---|---|
+| Travail | Salaires, primes, heures supplémentaires, revenus d'activité non salariée, indemnités de licenciement, de préavis et de congés payés |
+| Remplacement | Allocations chômage, chômage partiel, retraites, indemnités journalières (maladie, maternité, paternité, accident du travail) |
+| Famille | Pensions alimentaires, prestations compensatoires, allocations familiales, complément familial, allocation de soutien familial |
+| Handicap et invalidité | Allocation aux adultes handicapés (AAH), allocation supplémentaire d'invalidité (ASI) |
+| Patrimoine | Loyers, revenus des placements, valeur locative d'un bien non loué |
+| Exceptionnel | Héritage, vente d'un bien immobilier, gains aux jeux |
 
-Les revenus de remplacement sont les prestations reçues en lieu et place d’un revenu d’activité. Ils sont également inclus dans le calcul du RSA :
+Les salaires et les revenus de remplacement sont retenus pour leur montant net social. Ce montant figure sur le bulletin de paie et sur les relevés des organismes sociaux.
 
--   **Indemnités de chômage** : Les allocations chômage perçues par les membres du foyer sont prises en compte, y compris en cas de chômage partiel.
--   **Pensions de retraite et d’invalidité** : Les pensions de retraite et les pensions d’invalidité sont également considérées. Pour les personnes en situation de handicap, l’allocation aux adultes handicapés est prise en compte.
--   **Indemnités journalières** : Les indemnités journalières versées en cas de maladie ou d’accident du travail font partie des revenus pris en compte.
+## Quels revenus ne sont pas pris en compte ?
 
-### **Les revenus du patrimoine**
+Certaines aides sont exclues du calcul, même si elles sont versées chaque mois. La direction statistique des ministères sociaux, la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/MS2025%20-%20Fiche%2009%20-%20L%27assiette%20des%20ressources%20et%20la%20p%C3%A9riode%20de%20r%C3%A9f%C3%A9rence%20des%20prestations.pdf), cite notamment :
 
-Les revenus du patrimoine incluent les intérêts, les dividendes et les loyers perçus par le foyer. Ces revenus peuvent significativement influencer l’éligibilité au RSA :
+-   **Les aides liées à l'emploi et aux études** : la prime d'activité et les bourses de l'enseignement supérieur sur critères sociaux.
+-   **Des aides familiales** : la prime à la naissance ou à l'adoption, l'allocation de rentrée scolaire et le complément de libre choix du mode de garde.
+-   **Des aides liées au handicap ou à la dépendance** : la prestation de compensation du handicap (PCH), l'allocation d'éducation de l'enfant handicapé (AEEH), l'allocation journalière de présence parentale (AJPP) et l'allocation personnalisée d'autonomie (APA).
 
--   **Revenus immobiliers** : Les loyers perçus pour la location de biens immobiliers sont inclus. Si vous possédez plusieurs biens immobiliers, leurs revenus cumulés seront pris en compte.
--   **Revenus mobiliers** : Les intérêts des comptes d’épargne, les dividendes d’actions et autres placements financiers sont également considérés.
+Les sommes présentes sur un compte courant ne sont pas retenues non plus, selon [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F24585). L'[indemnité de service civique](/salaire-service-civique/) d'un enfant à charge n'entre pas dans le calcul des droits de ses parents.
 
-### **Les aides et prestations sociales**
+Depuis le 1er juillet 2025, l'aide financière d'un frère, d'un oncle ou d'un ami n'est plus comptée. Une [réponse ministérielle](https://questions.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15463.pdf) le confirme. Les aides entre parents et enfants, ou entre ex-conjoints, restent comptées au titre de l'obligation alimentaire, selon la [CAF](https://caf.fr/sites/default/files/medias/698/partenaires_locaux/webinaires_partenaires/2025/Webinaire_parcours_RSA_2025.pdf).
 
-Les aides et prestations sociales reçues par le foyer influencent aussi le montant du RSA :
+## Comment l'épargne et l'aide au logement sont-elles comptées ?
 
--   **Allocations familiales** : Les allocations familiales et autres prestations versées pour les enfants sont prises en compte.
--   **Aides au logement** : Les allocations pour le logement, comme l’APL (Aide Personnalisée au Logement), sont considérées dans l’évaluation des ressources.
+L'épargne et le logement suivent des règles particulières : un revenu fictif peut s'ajouter à vos ressources, même si vous n'avez rien encaissé.
 
-## **Si son mari ou épouse touche 1500 euros, a-t-on le droit au RSA ?**
+| Situation | Ce qui est ajouté aux ressources |
+|---|---|
+| Livret A | Les intérêts perçus dans l'année |
+| Placement qui ne produit pas de revenu réel (assurance-vie, par exemple) | 3 % du capital par an |
+| Logement non loué, hors résidence principale | 50 % de sa valeur locative par an |
+| Terrain non bâti et non loué | 80 % de sa valeur locative par an |
+| Aide au logement, hébergement gratuit ou propriétaire occupant | Un forfait logement, au maximum |
 
-Avec 1 500 € par mois, un couple sans enfant, ou avec un ou deux enfants, dépasse le plafond du RSA et n'y a donc pas droit. Voici les montants mensuels en vigueur, publiés par [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F19778) :
+Le taux de 3 % est précisé par [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F24585), ceux de 50 % et de 80 % par une [réponse ministérielle](https://www.assemblee-nationale.fr/dyn/15/questions/QANR5L15QE25719.pdf). Un contrat d'assurance-vie de 10 000 € ajoute ainsi 300 € par an, soit 25 € par mois.
 
-| Situation du foyer | Plafond mensuel |
-| --- | --- |
-| Personne seule | 651,69 € |
-| Personne seule avec un enfant | 977,54 € |
-| Personne seule avec deux enfants | 1 173,05 € |
-| Couple sans enfant | 977,54 € |
-| Couple avec un enfant | 1 173,05 € |
-| Couple avec deux enfants | 1 368,55 € |
-| Par enfant supplémentaire | + 260,68 € |
+Le forfait logement est de 78,20 € pour une personne, de 156,41 € pour deux et de 193,55 € à partir de trois, selon [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F19778). Si votre aide au logement est inférieure au forfait, seul son montant réel est compté.
 
-Un parent isolé peut bénéficier d'un montant majoré : 1 115,80 € avec un enfant, 1 394,75 € avec deux enfants. Les ressources retenues sont la moyenne mensuelle des trois mois qui précèdent la demande.
+## Quel est le plafond de ressources du RSA ?
 
-### **Cas spécifiques et exceptions**
+Le plafond est de 651,69 € par mois pour une personne seule et de 977,54 € pour un couple sans enfant. Ces montants, publiés par [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F19778), sont aussi ceux du RSA versé à un foyer sans aucune ressource ni forfait logement.
 
-Certaines situations particulières peuvent influencer l’éligibilité ou le montant du RSA. Par exemple, les étudiants et les travailleurs indépendants ont des conditions spécifiques à respecter. De plus, certains revenus, comme l'[indemnité de service civique](/salaire-service-civique/) d'un enfant à charge ou les revenus exceptionnels, peuvent être partiellement ou totalement exclus du calcul selon les situations. Les bénéficiaires du RSA doivent également être conscients des conditions d’attribution et des droits et obligations associés.
+| Enfants ou personnes à charge | Personne seule | Couple | Parent isolé (montant majoré) |
+|---|---|---|---|
+| 0 | 651,69 € | 977,54 € | 836,85 € (femme enceinte) |
+| 1 | 977,54 € | 1 173,05 € | 1 115,80 € |
+| 2 | 1 173,05 € | 1 368,55 € | 1 394,75 € |
+| Par personne en plus | + 260,68 € | + 260,68 € | + 278,95 € |
 
-### **Procédure de demande et évaluation**
+La majoration pour parent isolé est temporaire. Si la séparation ou le décès survient avant les 3 ans de l'enfant, elle dure jusqu'à ses 3 ans. Après cet âge, elle dure 12 mois, à condition de déclarer l'événement dans les 6 mois.
 
-Pour déterminer votre droit au RSA, il est recommandé de réaliser une simulation en ligne sur le site de la CAF ou de Pôle Emploi. La simulation RSA vous donnera une estimation de votre droit basé sur les informations fournies. Une fois la simulation réalisée, vous devrez déposer un dossier avec les justificatifs de revenus et la composition de votre foyer. Les démarches administratives sont essentielles pour assurer une évaluation précise de vos ressources.
+## Si son mari ou son épouse touche 1 500 euros, a-t-on droit au RSA ?
 
-### **Exemple de calcul**
+Non, pour un couple avec deux enfants ou moins : 1 500 € dépassent le plafond de 1 368,55 €. La règle est la même pour un couple marié, pacsé ou en concubinage.
 
-Prenons un couple avec un enfant, dont l'un des conjoints touche 1 500 € par mois et l'autre n'a aucun revenu. Le plafond est de 1 173,05 € : les ressources le dépassent, le foyer n'a donc pas droit au RSA.
+| Couple | Plafond | Ressources avec forfait logement | Droit au RSA |
+|---|---|---|---|
+| Sans enfant | 977,54 € | 1 656,41 € | Non |
+| 1 enfant | 1 173,05 € | 1 693,55 € | Non |
+| 2 enfants | 1 368,55 € | 1 693,55 € | Non |
+| 3 enfants | 1 629,23 € | 1 693,55 €, plus les allocations familiales | Non |
 
-Avec trois enfants, le plafond atteint 1 629,23 € (1 368,55 € + 260,68 €), soit plus que le salaire. Les allocations familiales et le forfait logement (193,55 € pour trois personnes ou plus) s'ajoutent toutefois aux ressources et peuvent annuler ce droit. Le simulateur de la CAF permet de vérifier votre cas.
+Le tableau suppose un salaire de 1 500 € net social et un logement qui ouvre droit au forfait. Sans forfait logement, un couple avec trois enfants passerait sous le plafond, mais les allocations familiales suffiraient à le dépasser.
 
-## **Comprendre le RSA**
+La prime d'activité obéit à d'autres règles et peut concerner un foyer qui n'a pas droit au RSA. Un salarié peut aussi étudier les autres formes de [complément de salaire](/complement-de-salaire/).
 
-De mon expérience, jongler entre plusieurs sources de revenus peut être complexe. Par exemple, lors de mon congé parental, j’ai dû recalculer plusieurs fois notre éligibilité au RSA en raison des changements dans notre situation professionnelle. Un ami à moi, travailleur indépendant, a également trouvé utile de comprendre les revenus pris en compte pour le RSA, surtout en période de fluctuations de son chiffre d’affaires.
+## Comment calculer son RSA ?
 
-Comprendre les revenus pris en compte pour le RSA est crucial pour déterminer votre éligibilité à cette prestation sociale. Les salaires, les revenus de remplacement, les revenus du patrimoine et les aides sociales sont tous inclus dans l’évaluation. Réaliser une simulation RSA et déposer un dossier complet avec tous les justificatifs nécessaires vous aidera à obtenir une estimation précise de votre droit au RSA. Pour plus d’informations détaillées sur les conditions de ressources, les conditions de séjour et les démarches administratives, consultez le guide complet sur le RSA.
+Le RSA est égal au montant forfaitaire du foyer, moins la moyenne mensuelle de ses ressources sur les trois mois de référence et le forfait logement. Trois exemples, avec une aide au logement au moins égale au forfait :
 
-En tant que blogueur passionné de business, finance et technologie, je suis convaincu que comprendre les subtilités des aides sociales comme le RSA est essentiel pour une gestion financière efficace, surtout en période de transition professionnelle ou de situation de handicap. Pour plus d'informations détaillées sur les conditions et les plafonds de ressources, vous pouvez consulter ce [guide complet sur le RSA](https://www.aide-sociale.fr/conditions-ressources-rsa/).
+| Foyer | Calcul | RSA mensuel |
+|---|---|---|
+| Personne seule, sans ressources, avec une aide au logement | 651,69 € - 78,20 € | 573,49 € |
+| Personne seule, 400 € de chômage, avec une aide au logement | 651,69 € - 400 € - 78,20 € | 173,49 € |
+| Couple sans enfant, 700 € de salaire, avec une aide au logement | 977,54 € - 700 € - 156,41 € | 121,13 € |
+
+Ces résultats sont indicatifs. Le [simulateur de la CAF](https://www.service-public.gouv.fr/particuliers/vosdroits/R558) tient compte de l'ensemble de votre situation.
+
+## Quelle période et quelle déclaration sont retenues ?
+
+Le RSA est recalculé tous les trois mois, à partir d'une déclaration trimestrielle. Pour une déclaration faite en mars, les ressources retenues sont celles de novembre, décembre et janvier, selon [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F19778).
+
+La déclaration est préremplie avec les salaires et les revenus de remplacement. Quatre réflexes évitent une erreur :
+
+1.  **Vérifiez chaque montant prérempli.** Comparez-le au montant net social de vos bulletins de paie.
+2.  **Ajoutez ce qui manque.** Les pensions alimentaires reçues sont à compléter vous-même.
+3.  **Signalez tout changement.** Une séparation, une naissance ou une reprise d'emploi modifie le calcul.
+4.  **Conservez vos justificatifs.** La CAF ou la MSA peut réclamer un trop-perçu pendant deux ans, et plus longtemps en cas de fraude.
+
+## Ce qu'il faut retenir
+
+-   Les ressources de tout le foyer comptent, y compris celles du conjoint non marié.
+-   La prime d'activité, les bourses sur critères sociaux et l'allocation de rentrée scolaire sont exclues.
+-   Le plafond est de 651,69 € pour une personne seule et de 977,54 € pour un couple sans enfant.
+-   Un salaire de 1 500 € dans un couple ferme le droit au RSA, en général même avec trois enfants.
+
+## FAQ
+
+### L'AAH est-elle prise en compte pour le RSA ?
+
+Oui, l'allocation aux adultes handicapés figure parmi les ressources retenues par [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F24585). Elle réduit donc le RSA du foyer, y compris si c'est le conjoint qui la perçoit. La prestation de compensation du handicap et l'allocation d'éducation de l'enfant handicapé sont en revanche exclues du calcul.
+
+### L'APL compte-t-elle dans les revenus du RSA ?
+
+Oui, mais dans la limite d'un forfait logement de 78,20 € pour une personne seule, de 156,41 € pour deux personnes et de 193,55 € à partir de trois. Si l'aide est inférieure au forfait, seul son montant réel est compté. Un forfait peut aussi s'appliquer si vous êtes propriétaire de votre logement ou hébergé gratuitement.
+
+### Le livret A est-il pris en compte pour le RSA ?
+
+Seuls les intérêts perçus dans l'année sont à déclarer, et non le capital. Le livret A échappe au taux fictif de 3 % appliqué aux placements qui ne produisent pas de revenu réel. L'argent laissé sur un compte courant n'est pas retenu.
+
+### Un étudiant peut-il toucher le RSA ?
+
+En principe non : les élèves, les étudiants et les stagiaires non rémunérés en sont exclus, selon [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F19778). Une exception existe pour les parents isolés, sous conditions. Les bourses sur critères sociaux ne sont pas comptées dans les ressources du foyer.
+
+### Faut-il déclarer un héritage ou la vente d'une maison ?
+
+Oui, un héritage, la vente d'un bien immobilier et les gains aux jeux font partie des ressources exceptionnelles prises en compte. L'argent placé ensuite est évalué selon les règles applicables à l'épargne. Contactez votre CAF ou votre MSA dès l'encaissement, car l'effet sur vos droits dépend de votre situation.
+
+### Les revenus d'un auto-entrepreneur comptent-ils pour le RSA ?
+
+Oui, les revenus d'activité non salariée sont pris en compte. Pour un micro-entrepreneur, le calcul retient le chiffre d'affaires après un abattement de 71 % pour la vente, 50 % pour les prestations de services et 34 % pour les activités libérales, comme le détaille le [règlement RSA du Lot-et-Garonne](https://www.lotetgaronne.fr/fileadmin/mediatheque/Lot-et-Garonne/01-Documents/Nos_services/Solidarite/Insertion-emploi/Reglement-departemental-RSA-2023.pdf). Suivez la consigne du formulaire de déclaration pour savoir quel montant saisir.
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"L'AAH est-elle prise en compte pour le RSA ?","acceptedAnswer":{"@type":"Answer","text":"Oui, l'allocation aux adultes handicapés figure parmi les ressources retenues par Service Public. Elle réduit donc le RSA du foyer, y compris si c'est le conjoint qui la perçoit. La prestation de compensation du handicap et l'allocation d'éducation de l'enfant handicapé sont en revanche exclues du calcul."}},
+{"@type":"Question","name":"L'APL compte-t-elle dans les revenus du RSA ?","acceptedAnswer":{"@type":"Answer","text":"Oui, mais dans la limite d'un forfait logement de 78,20 € pour une personne seule, de 156,41 € pour deux personnes et de 193,55 € à partir de trois. Si l'aide est inférieure au forfait, seul son montant réel est compté. Un forfait peut aussi s'appliquer si vous êtes propriétaire de votre logement ou hébergé gratuitement."}},
+{"@type":"Question","name":"Le livret A est-il pris en compte pour le RSA ?","acceptedAnswer":{"@type":"Answer","text":"Seuls les intérêts perçus dans l'année sont à déclarer, et non le capital. Le livret A échappe au taux fictif de 3 % appliqué aux placements qui ne produisent pas de revenu réel. L'argent laissé sur un compte courant n'est pas retenu."}},
+{"@type":"Question","name":"Un étudiant peut-il toucher le RSA ?","acceptedAnswer":{"@type":"Answer","text":"En principe non : les élèves, les étudiants et les stagiaires non rémunérés en sont exclus, selon Service Public. Une exception existe pour les parents isolés, sous conditions. Les bourses sur critères sociaux ne sont pas comptées dans les ressources du foyer."}},
+{"@type":"Question","name":"Faut-il déclarer un héritage ou la vente d'une maison ?","acceptedAnswer":{"@type":"Answer","text":"Oui, un héritage, la vente d'un bien immobilier et les gains aux jeux font partie des ressources exceptionnelles prises en compte. L'argent placé ensuite est évalué selon les règles applicables à l'épargne. Contactez votre CAF ou votre MSA dès l'encaissement, car l'effet sur vos droits dépend de votre situation."}},
+{"@type":"Question","name":"Les revenus d'un auto-entrepreneur comptent-ils pour le RSA ?","acceptedAnswer":{"@type":"Answer","text":"Oui, les revenus d'activité non salariée sont pris en compte. Pour un micro-entrepreneur, le calcul retient le chiffre d'affaires après un abattement de 71 % pour la vente, 50 % pour les prestations de services et 34 % pour les activités libérales, comme le détaille le règlement RSA du Lot-et-Garonne. Suivez la consigne du formulaire de déclaration pour savoir quel montant saisir."}}
+]}
+</script>
