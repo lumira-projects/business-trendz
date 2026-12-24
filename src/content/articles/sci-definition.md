@@ -124,7 +124,7 @@ Un apport en nature à une SCI soumise à l'IS supporte des droits d'enregistrem
 
 ## Combien coûte une SCI ?
 
-Le coût d'une SCI se compose de frais de création, puis de frais de gestion chaque année. Leur montant dépend surtout du choix de rédiger les statuts vous-même ou de les confier à un professionnel, et du régime fiscal retenu.
+Le coût d'une SCI se compose de frais de création, puis de frais de gestion chaque année. Leur montant dépend surtout du choix de rédiger les statuts vous-même ou de les confier à un professionnel, par exemple un notaire (voir [comment un notaire est rémunéré](/salaire-notaire/)), et du régime fiscal retenu.
 
 | Poste | Quand | Ce qui fait varier le coût |
 |---|---|---|
