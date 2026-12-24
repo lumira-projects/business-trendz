@@ -109,7 +109,7 @@ Un pharmacien praticien hospitalier (PH) à temps plein gagne de 4 633,98 € à
 
 L'indemnité d'engagement de service public exclusif ajoute 1 010 € brut par mois aux praticiens qui n'ont pas d'activité libérale. Un praticien au 1er échelon qui la perçoit atteint donc environ 5 644 € brut, avant gardes et astreintes.
 
-L'hôpital offre ainsi une progression plus forte que l'officine : le salaire de base double entre le premier et le dernier échelon. Il faut toutefois environ 32 ans pour parcourir la grille. Les autres métiers hospitaliers suivent des grilles différentes, comme le montre le [salaire des infirmières](/salaire-infirmiere/).
+L'hôpital offre ainsi une progression plus forte que l'officine : le salaire de base double entre le premier et le dernier échelon. Il faut toutefois environ 32 ans pour parcourir la grille. Les autres métiers hospitaliers suivent des grilles différentes, comme le montrent le [salaire des infirmières](/salaire-infirmiere/) et la [grille des sages-femmes](/salaire-sage-femme/).
 
 ## Combien gagne un pharmacien titulaire de son officine ?
 
