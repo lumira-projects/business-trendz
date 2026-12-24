@@ -82,7 +82,7 @@ En fonction des changements de points d'indice, une réévaluation des salaires 
 
 Au-delà du salaire de base, divers **bonus** viennent compléter la rémunération des infirmières :
 
--   **Primes de nuit** : Souvent équivalentes à 20% de la rémunération horaire, voire plus.
+-   **Primes de nuit** : À l'hôpital public, chaque heure travaillée entre 21 h et 6 h est majorée de [25 % du traitement brut horaire](https://www.fhf.fr/expertises/ressources-humaines/personnel-non-medical/un-nouveau-mecanisme-dindemnisation-du-travail-de-nuit-entre-en-vigueur-au-1er-janvier-2024), indemnité de résidence comprise, depuis le 1er janvier 2024. Hors indemnité de résidence, une infirmière du 1er grade touche ainsi environ 3,21 € à 5,50 € brut de plus par heure, soit 29 € à 50 € pour une nuit de neuf heures. Dans le privé, la majoration dépend de la convention collective.
 -   **Travail le weekend et jours fériés** : Ces périodes donnent lieu à une majoration de 25% à 50% du taux horaire.
 -   **Prime d'installation** : Dans certaines régions, les nouveaux arrivants peuvent bénéficier d'une prime unique pour les encourager à s'installer.
 
