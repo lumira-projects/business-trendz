@@ -25,9 +25,19 @@ Les infirmières peuvent travailler dans différents types d'établissements de 
 
 ### **L'expérience professionnelle**
 
-L'**expérience** joue un rôle majeur dans le salaire des infirmières. Une infirmière débutante gagnera moins qu'une infirmière ayant 20 ans d'expérience. Voici quelques exemples de fourchettes salariales selon les années d'expérience :
+L'**expérience** joue un rôle majeur dans le salaire des infirmières. À l'hôpital public, une infirmière en soins généraux titulaire progresse selon une grille de 11 échelons. S'y ajoute le complément de traitement indiciaire (CTI), issu du Ségur de la santé, de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461). Voici les montants à temps plein, hors autres primes :
 
-<table class="responsive-table"><tbody><tr><td><b>Années d'expérience</b></td><td><b>Salaire mensuel brut moyen (euros)</b></td></tr><tr><td><span style="font-weight: 400;">0-5 ans</span></td><td><span style="font-weight: 400;">2000 - 2400</span></td></tr><tr><td><span style="font-weight: 400;">6-15 ans</span></td><td><span style="font-weight: 400;">2500 - 3000</span></td></tr><tr><td><span style="font-weight: 400;">16-25 ans</span></td><td><span style="font-weight: 400;">3100 - 3500</span></td></tr><tr><td><span style="font-weight: 400;">26 ans et plus</span></td><td><span style="font-weight: 400;">3600 - 4000</span></td></tr></tbody></table>
+| Ancienneté (1er grade) | Échelon | Traitement brut | Total brut avec CTI |
+|---|---|---|---|
+| Début de carrière | 1 | 1 944,50 € | 2 185,71 € |
+| 4 ans et demi | 4 | 2 303,86 € | 2 545,07 € |
+| 9 ans | 6 | 2 550,00 € | 2 791,21 € |
+| 15 ans | 8 | 2 855,21 € | 3 096,42 € |
+| 26 ans | 11 | 3 337,64 € | 3 578,85 € |
+
+Sources : grille 2026 de [Juristique](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00048) et de [NetFonctionnaire](https://netfonctionnaire.fr/corps/infirmiers-soins-generaux/), CTI selon [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F461). Ancienneté calculée d'après la durée de chaque échelon.
+
+Une infirmière débute donc à environ 2 186 € brut par mois avec le CTI et atteint environ 3 579 € au dernier échelon du 1er grade. Dans le privé, la progression dépend de la convention collective et de l'employeur.
 
 À titre de repère, le [salaire médian français](/salaire-median-france/) est de 2 190 € net par mois dans le secteur privé en 2024. La plupart des infirmiers gagnent davantage : en 2023, leur salaire net médian atteignait 2 804 € à l'hôpital public et 2 527 € en clinique privée, selon la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf). À l'hôpital public, environ neuf infirmiers sur dix touchaient plus de 2 201 € net, toutes anciennetés confondues.
 
@@ -75,7 +85,7 @@ Au-delà du salaire de base, divers **bonus** viennent compléter la rémunérat
 
 Dans le **secteur public**, les salaires sont régis par des grilles indiciaires. Ces grilles sont rigides mais offrent une certaine transparence et stabilité. Par exemple :
 
-<table class="responsive-table"><tbody><tr><td><b>Grade</b></td><td><b>Échelon</b></td><td><b>Salaire brut mensuel de base (euros)</b></td></tr><tr><td><span style="font-weight: 400;">Infirmière</span></td><td><span style="font-weight: 400;">1 à 12</span></td><td><span style="font-weight: 400;">2000 - 3200</span></td></tr><tr><td><span style="font-weight: 400;">Cadre de santé</span></td><td><span style="font-weight: 400;">4 à 13</span></td><td><span style="font-weight: 400;">3400 - 4500</span></td></tr><tr><td><span style="font-weight: 400;">Infirmière spécialisée</span></td><td><span style="font-weight: 400;">1 à 10</span></td><td><span style="font-weight: 400;">3000 - 4400</span></td></tr></tbody></table>
+<table class="responsive-table"><tbody><tr><td><b>Grade</b></td><td><b>Échelon</b></td><td><b>Salaire brut mensuel de base (euros)</b></td></tr><tr><td><span style="font-weight: 400;">Infirmière</span></td><td><span style="font-weight: 400;">1 à 11</span></td><td><span style="font-weight: 400;">1945 - 3338</span></td></tr><tr><td><span style="font-weight: 400;">Cadre de santé</span></td><td><span style="font-weight: 400;">4 à 13</span></td><td><span style="font-weight: 400;">3400 - 4500</span></td></tr><tr><td><span style="font-weight: 400;">Infirmière spécialisée</span></td><td><span style="font-weight: 400;">1 à 10</span></td><td><span style="font-weight: 400;">3000 - 4400</span></td></tr></tbody></table>
 
 ### **Secteur privé**
 
