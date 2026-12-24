@@ -73,7 +73,9 @@ Mise en place pour revaloriser les métiers du soin suite à la pandémie de COV
 
 ### **Primes de nuit**
 
-Travailler de nuit apporte aussi des compensations financières. Les aides-soignantes effectuant des gardes de nuit reçoivent en moyenne entre 50 et 100 euros supplémentaires par mois.
+Travailler de nuit apporte aussi des compensations financières. À l'hôpital public, chaque heure travaillée entre 21 h et 6 h donne droit à une indemnité égale à [25 % du traitement brut horaire](https://www.fhf.fr/expertises/ressources-humaines/personnel-non-medical/un-nouveau-mecanisme-dindemnisation-du-travail-de-nuit-entre-en-vigueur-au-1er-janvier-2024), indemnité de résidence comprise, depuis le 1er janvier 2024.
+
+Hors indemnité de résidence, cela représente environ 3,03 € brut par heure au 1er échelon de la classe normale et 4,20 € au 11e. Une nuit complète de neuf heures rapporte donc entre 27 € et 38 € brut, soit environ 272 € à 378 € pour dix nuits dans le mois. Dans le privé, la majoration dépend de la convention collective.
 
 ### **Indemnités spécifiques (Gériatrie, Psychiatrie)**
 
