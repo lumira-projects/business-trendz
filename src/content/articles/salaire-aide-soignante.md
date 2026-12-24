@@ -1,6 +1,6 @@
 ---
 title: "Le salaire des aides-soignantes en France : Ce qu'il faut savoir"
-description: "Salaire d'une aide-soignante en France : environ 1 700 euros bruts en début de carrière, écarts public et privé, primes, évolution et différences régionales."
+description: "Salaire d'une aide-soignante : environ 2 139 € brut par mois en début de carrière à l'hôpital public, évolution, écarts public et privé, primes."
 pubDate: "2024-11-30T18:56:07.000Z"
 updatedDate: "2026-12-24T00:00:00.000Z"
 author: "François Aublin"
@@ -13,21 +13,26 @@ readingTime: 4
 
 L'évolution du salaire d'une aide-soignante en France est déterminée par plusieurs facteurs clés, notamment l'expérience, le secteur d'emploi et la localisation géographique. En 2023, les grilles salariales ont été révisées pour mieux refléter ces variables. Comprendre ces éléments est essentiel pour appréhender les différentes facettes de la rémunération des aides-soignants et aides-soignantes, notamment en tenant compte des primes et indemnités, des opportunités de progression de carrière, et des disparités géographiques.
 
-Salaire selon le niveau d'expérience
+## **Salaire selon le niveau d'expérience**
 
-En tant qu'aide-soignante débutante, le salaire peut varier considérablement selon plusieurs critères. Voici une répartition selon les niveaux d'expérience :
+À l'hôpital public, le salaire d'une aide-soignante titulaire suit une grille par échelons. S'y ajoute le complément de traitement indiciaire (CTI), issu du Ségur de la santé, de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461). Voici les montants à temps plein, hors autres primes :
+
+| Ancienneté (classe normale) | Échelon | Traitement brut | Total brut avec CTI |
+|---|---|---|---|
+| Début de carrière | 1 | 1 897,35 € (*) | 2 138,56 € |
+| 5 ans | 4 | 1 910,04 € | 2 151,25 € |
+| 9 ans et demi | 6 | 2 038,03 € | 2 279,24 € |
+| 25 ans et demi | 11 | 2 545,08 € | 2 786,29 € |
+
+(*) Le traitement du 1er échelon est de 1 836,20 €, complété jusqu'au SMIC par une indemnité différentielle. Sources : [grille détaillée par aide-sociale.fr](https://www.aide-sociale.fr/salaire-aide-soignante/) et [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F461), décembre 2026. Ancienneté calculée d'après la durée de chaque échelon.
 
 ### **Aide-soignante débutante**
 
-**Au début** de leur carrière, les aides-soignantes perçoivent généralement un salaire annuel brut approximatif de 20 000 à 26 000 euros. Le salaire moyen pour une aide-soignante débutante est d'environ 1 700 euros bruts mensuels, équivalant à environ 1 300 euros nets après déductions fiscales et sociales. Ces montants sont à mettre en perspective avec le [salaire médian en France en 2024](/salaire-median-france/), qui atteint 2 190 € net mensuel pour le secteur privé : une aide-soignante débutante se situe ainsi nettement en dessous de la médiane nationale, ce qui illustre les tensions de recrutement dans la profession.
+Aucune aide-soignante à temps plein ne peut gagner moins que le [SMIC](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), soit 1 897,35 € brut ou environ 1 502 € net par mois en décembre 2026. À l'hôpital public, une débutante titulaire touche environ 2 139 € brut avec le CTI. Ces montants sont à mettre en perspective avec le [salaire médian en France en 2024](/salaire-median-france/), qui atteint 2 190 € net mensuel pour le secteur privé : une aide-soignante débutante se situe en dessous de la médiane nationale.
 
-### **Aide-soignante avec quelques années d'expérience (3-5 ans)**
+### **Aide-soignante expérimentée**
 
-Avec quelques années d'expérience, le salaire peut augmenter de manière significative. Les aides-soignantes ayant de 3 à 5 années d'expérience peuvent s'attendre à un salaire brut mensuel compris entre 1 900 et 2 200 euros.
-
-### **Aide-soignante expérimentée (+10 ans)**
-
-Pour les aides-soignantes expérimentées ayant plus de dix ans d'expérience, les salaires peuvent culminer autour de 2 500 euros bruts mensuels, parfois plus selon le poste et le lieu de travail.
+La progression est lente au début : après cinq ans, le total brut n'augmente que d'environ 13 € par mois. Il dépasse 2 270 € vers dix ans d'ancienneté et atteint environ 2 786 € brut au dernier échelon de la classe normale. Le passage en classe supérieure permet d'aller plus haut, jusqu'à 2 756,76 € brut de traitement, hors CTI.
 
 ## **L'influence du secteur d'emploi**
 
@@ -52,7 +57,7 @@ Dans le **secteur privé**, la rémunération dépend de la convention collectiv
 
 ### **EHPAD (Établissements d'hébergement pour personnes âgées dépendantes)**
 
-Les EHPAD proposent également des salaires variés. En général, ils alignent leurs grilles salariales sur celles applicables aux hôpitaux privés, offrant des salaires allant de 1 720 à 2 450 euros bruts par mois, selon l’expérience.
+Le salaire dépend du statut de l'établissement. Les EHPAD publics appliquent la grille de la fonction publique hospitalière. Les EHPAD privés suivent leur convention collective, avec le SMIC comme plancher.
 
 ### **Soin à domicile**
 
@@ -64,7 +69,7 @@ Différentes primes et indemnités peuvent influencer le salaire d’une aide-so
 
 ### **Prime Segur**
 
-Mise en place pour revaloriser les métiers du soin suite à la pandémie de COVID-19, la **prime Segur** permet aux aides-soignantes de percevoir une augmentation brute mensuelle de 183 euros.
+Mise en place pour revaloriser les métiers du soin suite à la pandémie de COVID-19, la **prime Segur** prend la forme, à l'hôpital public, d'un complément de traitement indiciaire de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461), soit environ 183 € net.
 
 ### **Primes de nuit**
 
@@ -78,7 +83,7 @@ Certains services spécialisés comme la gériatrie ou la psychiatrie offrent de
 
 ### **Transition vers le poste d'infirmière**
 
-Beaucoup d’aides-soignantes choisissent de progresser dans leur carrière en devenant infirmières via des formations complémentaires. Le salaire d’une infirmière débutante commence autour de 2 000 euros bruts mensuels, bien au-dessus de celui d’une aide-soignante.
+Beaucoup d’aides-soignantes choisissent de progresser dans leur carrière en devenant infirmières via des formations complémentaires. À l'hôpital public, une infirmière gagne en moyenne 2 872 € net par mois, contre 2 397 € pour les aides-soignants et agents de service hospitalier, selon les chiffres 2023 de la DREES. Notre article détaille le [salaire des infirmières](/salaire-infirmiere/).
 
 ### **Possibilité de devenir cadre de santé**
 
@@ -86,7 +91,7 @@ Pour ceux qui aspirent à des postes à responsabilités accrues, la fonction de
 
 ### **Passage au rôle de secrétaire médicale**
 
-Passer à un poste administratif tel que **secrétaire médicale** peut offrir des salaires intermédiaires tout en diminuant les contraintes physiques liées au métier d’aide-soignante. Les salaires pour ces postes vont de 1 800 à 2 500 euros bruts mensuels.
+Passer à un poste administratif tel que **secrétaire médicale** peut offrir des salaires intermédiaires tout en diminuant les contraintes physiques liées au métier d’aide-soignante. À temps plein, le salaire part au minimum du SMIC, soit 1 897,35 € brut par mois.
 
 ## **Comparaison géographique**
 
