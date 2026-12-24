@@ -8,7 +8,7 @@ categories:
   - "Entreprise"
 heroImage: "/uploads/2024/08/salaire-infirmiere.webp"
 heroImageAlt: "Infirmier en tenue de soins turquoise, stéthoscope autour du cou, posant devant un bâtiment hospitalier"
-readingTime: 4
+readingTime: 5
 ---
 
 Les salaires des infirmières en France sont influencés par plusieurs facteurs allant de l'expérience, la spécialisation, jusqu'au type d'établissement de santé.
@@ -43,20 +43,27 @@ Une infirmière débute donc à environ 2 186 € brut par mois avec le CTI et a
 
 ### **La spécialisation**
 
-Certaines spécialisations permettent aux infirmières de bénéficier d'un **salaire plus élevé**. Par exemple :
+Certaines spécialisations permettent aux infirmières de bénéficier d'un **salaire plus élevé**. À l'hôpital public, elles relèvent de grilles plus favorables. Voici le traitement brut mensuel des titulaires à temps plein, du premier échelon au dernier échelon du grade le plus élevé :
 
--   **Infirmière anesthésiste diplômée d'État (IADE)** : Salaire mensuel brut moyen de 3700 à 4500 euros.
--   **Infirmière de bloc opératoire diplômée d'État (IBODE)** : Entre 2800 et 3800 euros.
--   **Infirmière puéricultrice** : Environ 2500 à 3200 euros.
--   **Praticien infirmier (Nurse practitioner)** : Peut atteindre 5000 euros ou plus dans certaines régions.
+| Spécialité | Début de grille | Fin de grille | Avec le CTI |
+|---|---|---|---|
+| Infirmière de bloc opératoire (IBODE) | 2 102,03 € | 3 785,62 € | 2 343,24 € à 4 026,83 € |
+| Infirmière puéricultrice | 2 102,03 € | 3 785,62 € | 2 343,24 € à 4 026,83 € |
+| Infirmière anesthésiste (IADE) | 2 215,25 € | 3 785,62 € | 2 456,46 € à 4 026,83 € |
+| Infirmière en pratique avancée (IPA) | 2 215,25 € | 3 785,62 € | 2 456,46 € à 4 026,83 € |
+
+Sources : grilles 2026 de Juristique ([IBODE](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00045), [puéricultrices](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00050), [IADE](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00044), [IPA](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00034)) et de NetFonctionnaire ([IBODE et puéricultrices](https://netfonctionnaire.fr/corps/infirmiers-soins-generaux/), [IADE](https://netfonctionnaire.fr/corps/infirmiers-anesthesistes/)). Ces montants ne comprennent pas les autres primes, ni les heures de nuit et de week-end.
 
 ### **Les responsabilités spécifiques**
 
-Les **responsabilités** d'une infirmière peuvent également influencer le salaire. Un cadre de santé ou une responsable d'équipe percevra un salaire plus élevé comparé à une infirmière de soins généraliste. Par exemple :
+Les **responsabilités** d'une infirmière influencent aussi le salaire. À l'hôpital public, une infirmière qui encadre une équipe peut devenir cadre de santé, puis cadre supérieur de santé :
 
--   **Infirmière chef de service** : Salaire brut mensuel moyen de 3800 à 4500 euros.
--   **Cadre de santé** : Entre 3400 et 4200 euros.
--   **Responsable d'unité** : Généralement entre 3200 et 4000 euros.
+| Grade | Début de grille | Fin de grille | Avec le CTI |
+|---|---|---|---|
+| Cadre de santé | 2 289,09 € | 3 785,62 € | 2 530,30 € à 4 026,83 € |
+| Cadre supérieur de santé | 2 879,83 € | 4 066,22 € | 3 121,04 € à 4 307,43 € |
+
+Sources : grilles 2026 de [Juristique](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00035) et de [NetFonctionnaire](https://netfonctionnaire.fr/corps/cadres-sante-paramedicaux/), en traitement brut mensuel à temps plein, hors autres primes.
 
 ## **Impact des réévaluations salariales et points d’indice**
 
@@ -85,7 +92,7 @@ Au-delà du salaire de base, divers **bonus** viennent compléter la rémunérat
 
 Dans le **secteur public**, les salaires sont régis par des grilles indiciaires. Ces grilles sont rigides mais offrent une certaine transparence et stabilité. Par exemple :
 
-<table class="responsive-table"><tbody><tr><td><b>Grade</b></td><td><b>Échelon</b></td><td><b>Salaire brut mensuel de base (euros)</b></td></tr><tr><td><span style="font-weight: 400;">Infirmière</span></td><td><span style="font-weight: 400;">1 à 11</span></td><td><span style="font-weight: 400;">1945 - 3338</span></td></tr><tr><td><span style="font-weight: 400;">Cadre de santé</span></td><td><span style="font-weight: 400;">4 à 13</span></td><td><span style="font-weight: 400;">3400 - 4500</span></td></tr><tr><td><span style="font-weight: 400;">Infirmière spécialisée</span></td><td><span style="font-weight: 400;">1 à 10</span></td><td><span style="font-weight: 400;">3000 - 4400</span></td></tr></tbody></table>
+<table class="responsive-table"><tbody><tr><td><b>Grade</b></td><td><b>Échelon</b></td><td><b>Salaire brut mensuel de base (euros)</b></td></tr><tr><td><span style="font-weight: 400;">Infirmière</span></td><td><span style="font-weight: 400;">1 à 11</span></td><td><span style="font-weight: 400;">1945 - 3338</span></td></tr><tr><td><span style="font-weight: 400;">Cadre de santé</span></td><td><span style="font-weight: 400;">1 à 11</span></td><td><span style="font-weight: 400;">2289 - 3786</span></td></tr><tr><td><span style="font-weight: 400;">Infirmière spécialisée</span></td><td><span style="font-weight: 400;">Selon le grade</span></td><td><span style="font-weight: 400;">2102 - 3786</span></td></tr></tbody></table>
 
 ### **Secteur privé**
 
