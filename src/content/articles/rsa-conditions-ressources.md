@@ -2,7 +2,7 @@
 title: "Quels sont les revenus pris en compte pour le RSA ?"
 description: "Revenus pris en compte pour le RSA : salaires, revenus d'activité, ressources du conjoint, cas d'un époux à 1 500 euros et calcul réalisé par la CAF ou la MSA."
 pubDate: "2024-07-23T05:50:06.000Z"
-updatedDate: "2024-08-12T10:06:30.000Z"
+updatedDate: "2026-12-24T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Lifestyle"
@@ -46,18 +46,19 @@ Les aides et prestations sociales reçues par le foyer influencent aussi le mont
 
 ## **Si son mari ou épouse touche 1500 euros, a-t-on le droit au RSA ?**
 
-Pour être éligible au RSA, les ressources du foyer ne doivent pas dépasser certains plafonds. Voici un tableau récapitulatif des plafonds mensuels pour différentes situations de foyer :
+Avec 1 500 € par mois, un couple sans enfant, ou avec un ou deux enfants, dépasse le plafond du RSA et n'y a donc pas droit. Voici les montants mensuels en vigueur, publiés par [Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F19778) :
 
 | Situation du foyer | Plafond mensuel |
 | --- | --- |
-| Personne seule | 635,71 € |
-| Personne seule avec un enfant | 953,57 € |
-| Personne seule avec deux enfants | 1 144,28 € |
-| Couple sans enfant | 953,57 € |
-| Couple avec un enfant | 1 144,28 € |
-| Couple avec deux enfants | 1 334,99 € |
+| Personne seule | 651,69 € |
+| Personne seule avec un enfant | 977,54 € |
+| Personne seule avec deux enfants | 1 173,05 € |
+| Couple sans enfant | 977,54 € |
+| Couple avec un enfant | 1 173,05 € |
+| Couple avec deux enfants | 1 368,55 € |
+| Par enfant supplémentaire | + 260,68 € |
 
-Ce tableau présente les plafonds mensuels en fonction de la situation du foyer, permettant de mieux comprendre les seuils de revenus applicables.
+Un parent isolé peut bénéficier d'un montant majoré : 1 115,80 € avec un enfant, 1 394,75 € avec deux enfants. Les ressources retenues sont la moyenne mensuelle des trois mois qui précèdent la demande.
 
 ### **Cas spécifiques et exceptions**
 
@@ -69,7 +70,9 @@ Pour déterminer votre droit au RSA, il est recommandé de réaliser une simulat
 
 ### **Exemple de calcul**
 
-Pour illustrer, prenons le cas d’un foyer où le mari touche 1 500 euros par mois. Selon les plafonds de ressources établis, ce montant est pris en compte dans le calcul du RSA. Si les autres ressources du foyer ne dépassent pas le seuil défini, le foyer peut être éligible au RSA. Par exemple, un couple avec un enfant dispose d’un plafond mensuel de 1 144,28 €, ce qui peut rendre l’éligibilité au RSA possible, surtout si des allocations familiales ou des aides au logement sont également perçues.
+Prenons un couple avec un enfant, dont l'un des conjoints touche 1 500 € par mois et l'autre n'a aucun revenu. Le plafond est de 1 173,05 € : les ressources le dépassent, le foyer n'a donc pas droit au RSA.
+
+Avec trois enfants, le plafond atteint 1 629,23 € (1 368,55 € + 260,68 €), soit plus que le salaire. Les allocations familiales et le forfait logement (193,55 € pour trois personnes ou plus) s'ajoutent toutefois aux ressources et peuvent annuler ce droit. Le simulateur de la CAF permet de vérifier votre cas.
 
 ## **Comprendre le RSA**
 
