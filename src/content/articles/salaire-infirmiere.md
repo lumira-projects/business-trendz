@@ -29,7 +29,7 @@ L'**expérience** joue un rôle majeur dans le salaire des infirmières. Une inf
 
 <table class="responsive-table"><tbody><tr><td><b>Années d'expérience</b></td><td><b>Salaire mensuel brut moyen (euros)</b></td></tr><tr><td><span style="font-weight: 400;">0-5 ans</span></td><td><span style="font-weight: 400;">2000 - 2400</span></td></tr><tr><td><span style="font-weight: 400;">6-15 ans</span></td><td><span style="font-weight: 400;">2500 - 3000</span></td></tr><tr><td><span style="font-weight: 400;">16-25 ans</span></td><td><span style="font-weight: 400;">3100 - 3500</span></td></tr><tr><td><span style="font-weight: 400;">26 ans et plus</span></td><td><span style="font-weight: 400;">3600 - 4000</span></td></tr></tbody></table>
 
-Pour contextualiser ces fourchettes, rappelons que le [salaire médian français (2 190 € net mensuel)](/salaire-median-france/) constitue la référence : une infirmière débutante se situe en dessous de cette médiane, une infirmière expérimentée (+16 ans) s'en approche ou la dépasse selon son établissement.
+À titre de repère, le [salaire médian français](/salaire-median-france/) est de 2 190 € net par mois dans le secteur privé en 2024. La plupart des infirmiers gagnent davantage : en 2023, leur salaire net médian atteignait 2 804 € à l'hôpital public et 2 527 € en clinique privée, selon la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf). À l'hôpital public, environ neuf infirmiers sur dix touchaient plus de 2 201 € net, toutes anciennetés confondues.
 
 ### **La spécialisation**
 
