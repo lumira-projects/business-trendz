@@ -45,6 +45,6 @@ Une sélection minutieuse s’impose en fonction de vos besoins. Voici les crit�
 -   **Expertise**: l’avocat fiscaliste doit posséder une expertise reconnue dans les domaines qui vous concernent ;
 -   **Réputation**: avis et témoignages de clients précédents ;
 -   **Disponibilité**: l’avocat doit être disponible pour répondre à vos questions et vous accompagner dans vos démarches ;
--   **Tarif**: demandez un devis pour connaître les honoraires de l’avocat et comparez avec d’autres offres.
+-   **Tarif**: demandez un devis pour connaître les honoraires de l’avocat, à distinguer du [revenu réel d'un avocat](/salaire-avocat/), et comparez avec d’autres offres.
 
 Rappelez-vous que vous lui confierez la gestion de vos affaires fiscales. Vous n’avez donc pas droit à l’erreur.
