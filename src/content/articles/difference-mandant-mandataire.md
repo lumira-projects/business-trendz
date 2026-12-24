@@ -47,7 +47,7 @@ Le mandat est régi par le **Titre XIII du Livre III du Code civil**, articles 1
 
 <strong>L'article 1985 du Code civil</strong> autorise le mandat sous trois formes : acte authentique (devant notaire), acte sous seing privé, voire mandat verbal. Le mandat verbal reste valable juridiquement, mais sa preuve obéit aux règles générales des contrats, ce qui le rend fragile au-delà de 1 500 euros.
 
-Le mandat est <strong>présumé gratuit</strong> selon l'article 1986 du Code civil, sauf convention contraire. Cette présomption est inversée dans la pratique professionnelle : un agent immobilier, un avocat, un agent commercial agissent toujours à titre onéreux, ce qui aggrave leur responsabilité conformément à l'article 1992 alinéa 2.
+Le mandat est <strong>présumé gratuit</strong> selon l'article 1986 du Code civil, sauf convention contraire. Cette présomption est inversée dans la pratique professionnelle : un agent immobilier, un avocat (voir le [salaire d'un avocat](/salaire-avocat/)), un agent commercial agissent toujours à titre onéreux, ce qui aggrave leur responsabilité conformément à l'article 1992 alinéa 2.
 
 ### Mandat écrit obligatoire : les exceptions à la liberté de forme
 
