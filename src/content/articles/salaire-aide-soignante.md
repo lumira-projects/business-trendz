@@ -87,7 +87,7 @@ Beaucoup d’aides-soignantes choisissent de progresser dans leur carrière en d
 
 ### **Possibilité de devenir cadre de santé**
 
-Pour ceux qui aspirent à des postes à responsabilités accrues, la fonction de cadre de santé représente une excellente option. Les **cadres de santé** supervisent les équipes soignantes et gagnent généralement entre 2 500 et 4 000 euros bruts mensuels.
+Pour ceux qui aspirent à des postes à responsabilités accrues, la fonction de cadre de santé représente une excellente option. Les **cadres de santé** supervisent les équipes soignantes. À l'hôpital public, leur traitement va de 2 289,09 € à 3 785,62 € brut par mois, soit 2 530,30 € à 4 026,83 € avec le CTI, selon les grilles 2026 de [Juristique](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00035) et de [NetFonctionnaire](https://netfonctionnaire.fr/corps/cadres-sante-paramedicaux/).
 
 ### **Passage au rôle de secrétaire médicale**
 
