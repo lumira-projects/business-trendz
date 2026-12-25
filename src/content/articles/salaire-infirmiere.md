@@ -52,7 +52,7 @@ Certaines spécialisations permettent aux infirmières de bénéficier d'un **sa
 | Infirmière anesthésiste (IADE) | 2 215,25 € | 3 785,62 € | 2 456,46 € à 4 026,83 € |
 | Infirmière en pratique avancée (IPA) | 2 215,25 € | 3 785,62 € | 2 456,46 € à 4 026,83 € |
 
-Sources : grilles 2026 de Juristique ([IBODE](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00045), [puéricultrices](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00050), [IADE](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00044), [IPA](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00034)) et de NetFonctionnaire ([IBODE et puéricultrices](https://netfonctionnaire.fr/corps/infirmiers-soins-generaux/), [IADE](https://netfonctionnaire.fr/corps/infirmiers-anesthesistes/)). Ces montants ne comprennent pas les autres primes, ni les heures de nuit et de week-end.
+Sources : grilles 2026 de Juristique ([IBODE](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00045), [puéricultrices](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00050), [IADE](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00044), [IPA](https://www.juristique.org/salaires-fonction-publique-hospitaliere/salaires-fph-00034)) et de NetFonctionnaire ([IBODE et puéricultrices](https://netfonctionnaire.fr/corps/infirmiers-soins-generaux/), [IADE](https://netfonctionnaire.fr/corps/infirmiers-anesthesistes/)). Ces montants ne comprennent pas les autres primes, ni les indemnités de nuit, de dimanche et de jours fériés.
 
 ### **Les responsabilités spécifiques**
 
@@ -83,7 +83,7 @@ En fonction des changements de points d'indice, une réévaluation des salaires 
 Au-delà du salaire de base, divers **bonus** viennent compléter la rémunération des infirmières :
 
 -   **Primes de nuit** : À l'hôpital public, chaque heure travaillée entre 21 h et 6 h est majorée de [25 % du traitement brut horaire](https://www.fhf.fr/expertises/ressources-humaines/personnel-non-medical/un-nouveau-mecanisme-dindemnisation-du-travail-de-nuit-entre-en-vigueur-au-1er-janvier-2024), indemnité de résidence comprise, depuis le 1er janvier 2024. Hors indemnité de résidence, une infirmière du 1er grade touche ainsi environ 3,21 € à 5,50 € brut de plus par heure, soit 29 € à 50 € pour une nuit de neuf heures. Dans le privé, la majoration dépend de la convention collective.
--   **Travail le weekend et jours fériés** : Ces périodes donnent lieu à une majoration de 25% à 50% du taux horaire.
+-   **Travail le dimanche et les jours fériés** : À l'hôpital public, une indemnité forfaitaire de [60 € brut pour 8 heures de travail](https://jobpublic.fr/blog/indemnite-de-nuit-a-lhopital-dimanches-et-jours-feries) s'applique [depuis le 1er janvier 2024](https://www.weka.fr/actualite/fonction-publique-hospitaliere/article_juridique/fonction-publique-hospitaliere-quelle-revalorisation-de-la-remuneration-en-2024-179515/). Elle est calculée au prorata pour une durée différente, soit 30 € pour 4 heures. Dans le privé, la compensation dépend de la convention collective.
 -   **Prime d'installation** : Dans certaines régions, les nouveaux arrivants peuvent bénéficier d'une prime unique pour les encourager à s'installer.
 
 ## **Comparaison secteur public vs secteur privé**
