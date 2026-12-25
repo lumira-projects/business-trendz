@@ -178,7 +178,7 @@ La **catégorie socioprofessionnelle (CSP)** structure le salaire bien davantage
 </figure>
 
 
-Le **médian des cadres** s'établit à environ 4 100 € net mensuel en 2024. L'**APEC** publie un médian annuel brut spécifique aux cadres : 55 000 € brut annuel fixe + variable en juin 2025 (+1,8 % vs juin 2024), 80 % des cadres se situant entre 38 000 € et 95 000 € brut. Le médian des employés et des ouvriers reste proche du SMIC, autour de 1 700 à 1 800 € net mensuel.
+Le **médian des cadres** s'établit à environ 4 100 € net mensuel en 2024. L'**APEC** publie un médian annuel brut spécifique aux cadres : 55 000 € brut annuel fixe + variable en juin 2025 (+1,8 % vs juin 2024), 80 % des cadres se situant entre 38 000 € et 95 000 € brut, avec des écarts selon le métier (58 000 € pour le [salaire d'un expert-comptable](/salaire-expert-comptable/) ou d'un auditeur). Le médian des employés et des ouvriers reste proche du SMIC, autour de 1 700 à 1 800 € net mensuel.
 
 | CSP | Salaire moyen net EQTP 2024 | Écart vs ensemble |
 |---|---|---|
