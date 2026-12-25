@@ -79,7 +79,9 @@ Hors indemnité de résidence, cela représente environ 3,03 € brut par heure 
 
 ### **Indemnités spécifiques (Gériatrie, Psychiatrie)**
 
-Certains services spécialisés comme la gériatrie ou la psychiatrie offrent des indemnités spécifiques pouvant aller de 50 à 150 euros par mois en fonction des politiques internes et des conventions collectives.
+En **gériatrie**, les aides-soignantes de la fonction publique hospitalière touchent la prime Grand âge, fixée à [118 € brut par mois](https://www.weka.fr/fiches-et-outils/prime-grand-age-13393/) depuis le 1er janvier 2020. Elle concerne les EHPAD, les unités de soins de longue durée, les services de soins de suite et de réadaptation gériatrique, les services de médecine gériatrique et les autres structures spécialisées dans la prise en charge des personnes âgées.
+
+En **psychiatrie**, une indemnité forfaitaire de risque est versée au personnel affecté de façon permanente dans certaines unités. Elle atteint [234,89 € brut par mois](https://www.aide-sociale.fr/prime-de-risque/) dans les unités pour malades difficiles et 118 € dans les services médico-psychologiques régionaux, qui suivent les personnes détenues. Son montant est calculé au prorata du temps de travail.
 
 ## **Évolution de carrière et opportunités de progression**
 
