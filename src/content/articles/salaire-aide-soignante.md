@@ -15,7 +15,7 @@ L'évolution du salaire d'une aide-soignante en France est déterminée par plus
 
 ## **Salaire selon le niveau d'expérience**
 
-À l'hôpital public, le salaire d'une aide-soignante titulaire suit une grille par échelons. S'y ajoute le complément de traitement indiciaire (CTI), issu du Ségur de la santé, de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461). Voici les montants à temps plein, hors autres primes :
+À l'hôpital public, le salaire d'une aide-soignante titulaire suit une grille par échelons, identique à celle qui fixe le [salaire d'une auxiliaire de puériculture](/salaire-auxiliaire-de-puericulture/). S'y ajoute le complément de traitement indiciaire (CTI), issu du Ségur de la santé, de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461). Voici les montants à temps plein, hors autres primes :
 
 | Ancienneté (classe normale) | Échelon | Traitement brut | Total brut avec CTI |
 |---|---|---|---|
