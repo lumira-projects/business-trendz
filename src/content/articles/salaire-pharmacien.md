@@ -165,7 +165,7 @@ En officine, un pharmacien adjoint débutant touche au moins 3 762,42 € brut p
 
 ### Qui gagne le plus entre un médecin et un pharmacien ?
 
-À l'hôpital public, les praticiens hospitaliers, médecins comme pharmaciens, relèvent de la même grille d'émoluments : de 4 634 € à 9 368 € brut par mois. La différence vient alors des gardes, des primes et de l'activité libérale éventuelle. En ville, la comparaison est plus délicate, car le revenu d'un médecin libéral dépend de sa spécialité et celui d'un pharmacien titulaire du chiffre d'affaires de son officine.
+À l'hôpital public, les praticiens hospitaliers, médecins comme pharmaciens, relèvent de la même grille d'émoluments : de 4 634 € à 9 368 € brut par mois. La différence vient alors des gardes, des primes et de l'activité libérale éventuelle. En ville, la comparaison est plus délicate, car le [revenu d'un médecin libéral](/salaire-medecin-generaliste/) dépend de sa spécialité et celui d'un pharmacien titulaire du chiffre d'affaires de son officine.
 
 ### Combien gagne un préparateur en pharmacie ?
 
