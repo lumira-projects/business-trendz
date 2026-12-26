@@ -16,7 +16,9 @@ Un vétérinaire salarié débutant gagne au minimum 2 730 € brut par mois pou
 
 Les vétérinaires inspecteurs de l'État suivent une troisième logique : une grille de la fonction publique, de 1 935 € à 3 923 € brut par mois dans le premier grade, hors primes.
 
-Ces montants ne mesurent pas la même chose. La grille des cliniques fixe un plancher, la moyenne des libéraux est un bénéfice déclaré à la caisse de retraite, et le traitement d'un inspecteur exclut ses primes. Chaque section précise la source et l'année. La grille des salariés change aussi au 1er janvier 2027, avec une nouvelle convention collective et un point revalorisé.
+Ces montants ne mesurent pas la même chose. La grille des cliniques fixe un plancher, la moyenne des libéraux est un revenu déclaré après charges, et le traitement d'un inspecteur exclut ses primes. Chaque section précise la source et l'année.
+
+Une nouvelle convention collective s'applique aussi aux salariés des cliniques au 1er janvier 2027. La hausse du point prévue à la même date n'est pas encore obligatoire partout.
 
 ## Quel est le salaire d'un vétérinaire en France ?
 
@@ -32,7 +34,7 @@ Il dépend d'abord du statut : salarié d'une clinique, libéral ou agent de l'�
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)"><div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">Inspecteur de l'État</div><div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:4px">1 935 €</div><div style="font-size:11px;color:#9A9A9A">brut par mois, 1er échelon</div></div>
 <div style="padding:1rem;background:linear-gradient(135deg,rgba(30,58,138,0.05),rgba(255,107,107,0.05));border-radius:12px;text-align:center;border:1px solid rgba(30,58,138,0.15)"><div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">Libéral, moyenne</div><div style="font-family:'Archivo Black',sans-serif;font-size:22px;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px">81 672 €</div><div style="font-size:11px;color:#9A9A9A">par an, revenus 2023</div></div>
 </div>
-<p style="margin:0;font-size:11px;color:#9A9A9A;border-top:1px solid rgba(10,10,10,0.06);padding-top:0.75rem">Salariés : 35 heures par semaine. Inspecteur : hors primes. Le revenu libéral est un bénéfice, à ne pas comparer directement à un salaire brut.</p>
+<p style="margin:0;font-size:11px;color:#9A9A9A;border-top:1px solid rgba(10,10,10,0.06);padding-top:0.75rem">Salariés : 35 heures par semaine. Inspecteur : hors primes. Le revenu libéral s'entend après charges et avant impôt : il ne se compare pas directement à un salaire brut.</p>
 </div>
 </figure>
 
@@ -73,11 +75,11 @@ En contrepartie, la durée du travail ne se compte plus en heures. Comparez donc
 
 ### Les gardes et les astreintes
 
-Au contrat en heures, une heure d'astreinte est payée au moins 3,60 € brut à l'échelon 2 et 4,97 € à l'échelon 4. Une heure de garde de nuit, de dimanche ou de jour férié est payée au moins 21,60 € et 29,84 € aux mêmes échelons. Ces montants s'ajoutent au salaire de base du tableau.
+Au contrat en heures, une heure d'astreinte est payée au moins 3,60 € brut à l'échelon 2 et 4,97 € à l'échelon 4. Une heure de garde de nuit, de dimanche ou de jour férié est payée au moins 21,60 € et 29,84 € aux mêmes échelons, soit 20 % de plus que l'heure normale. Ces taux viennent de la [grille détaillée par Le Cluster](https://le-cluster.fr/actualite/grilles-salaires-veterinaires-asv-2026-minima-conventionnels-obligatoires).
 
 ## Qu'est-ce qui change au 1er janvier 2027 ?
 
-Une convention collective unique, l'IDCC 3256, remplace celle des vétérinaires praticiens salariés (IDCC 2564) et celle des cabinets et cliniques (IDCC 1875). Son [arrêté d'extension](https://le-cluster.fr/actualite/veterinaires-salaries-asv-nouvelle-convention-collective-change-1er-janvier-2027) a été publié au Journal officiel du 19 décembre 2026.
+Une convention collective unique, l'IDCC 3256, remplace celle des vétérinaires praticiens salariés (IDCC 2564) et celle des cabinets et cliniques (IDCC 1875). Son arrêté d'extension a été publié au Journal officiel du 19 décembre 2026, comme l'explique [Le Cluster dans son analyse de la nouvelle convention](https://le-cluster.fr/actualite/veterinaires-salaries-asv-nouvelle-convention-collective-change-1er-janvier-2027).
 
 Le point doit passer de 17,96 € à 18,35 €, soit 2,17 % de plus. Cette hausse vient d'un autre texte, l'avenant n° 4 du 6 octobre 2026, qui n'était pas encore étendu à cette date.
 
@@ -88,7 +90,9 @@ Pour un débutant au contrat en heures, l'écart est de 59,28 € brut par mois.
 
 ## Combien gagne un vétérinaire libéral ?
 
-Un vétérinaire libéral a déclaré en moyenne 81 672 € de revenu pour 2023, contre 78 241 € l'année d'avant, d'après l'[Atlas démographique relayé par La Dépêche vétérinaire](https://www.depecheveterinaire.com/demographie-de-la-profession-veterinaire-la-croissance-se-poursuit_679D4E7FB768A566.html). La moyenne porte sur 9 498 cotisants. Il s'agit d'un revenu après charges professionnelles et cotisations obligatoires, avant impôt.
+Un vétérinaire libéral a déclaré en moyenne 81 672 € de revenu pour 2023, d'après l'[Atlas démographique relayé par La Dépêche vétérinaire](https://www.depecheveterinaire.com/demographie-de-la-profession-veterinaire-la-croissance-se-poursuit_679D4E7FB768A566.html). La moyenne porte sur 9 498 cotisants. Elle était de 78 241 € pour les revenus 2021, selon l'édition précédente de l'Atlas.
+
+Ce revenu s'entend après charges professionnelles et cotisations obligatoires, avant impôt. Il inclut les cotisations facultatives de type Madelin et une partie des dividendes. L'Ordre le juge comparable au salaire net d'un vétérinaire salarié.
 
 Le type d'animaux soignés crée un premier écart :
 
@@ -116,7 +120,7 @@ Le mode d'exercice pèse encore plus lourd. L'[Atlas 2024](https://www.veterinai
 | Exercice individuel | 59 768 € |
 | Collaborateur libéral | 48 462 € |
 
-Un collaborateur libéral exerce dans la clinique d'un confrère sans en être associé ni salarié. Son revenu moyen est proche de celui d'un salarié, avec moins de protection sociale. Un écart de statut comparable existe chez les [pharmaciens, entre adjoint et titulaire](/salaire-pharmacien/).
+Un collaborateur libéral exerce dans la clinique d'un confrère sans en être associé ni salarié. Son revenu moyen de 2021 dépasse d'environ 17 % le salaire net moyen d'un salarié en 2024, mais les années diffèrent et sa protection sociale n'est pas la même. Un écart de statut comparable existe chez les [pharmaciens, entre adjoint et titulaire](/salaire-pharmacien/).
 
 ## Quel est le salaire d'un vétérinaire dans la fonction publique ?
 
@@ -133,11 +137,13 @@ Un inspecteur de la santé publique vétérinaire (ISPV) débute à 1 934,65 €
 
 Source : [Emploithèque](https://www.emploitheque.org/grade-etat-106-ISPV-266), grille indiciaire 2026.
 
-Le départ paraît faible, mais les cinq premiers échelons s'enchaînent vite : il faut cinq ans pour atteindre le cinquième. Les primes s'ajoutent ensuite, sans barème public suffisamment clair pour être chiffré ici. Le fonctionnement du point d'indice est expliqué dans notre article sur le [salaire des fonctionnaires](/salaire-fonctionnaire/).
+Les primes changent beaucoup le total. La [note de service du ministère de l'Agriculture](https://info.agriculture.gouv.fr/boagri/instruction-2023-411/telechargement) de juin 2023 fixe l'indemnité de fonctions (IFSE) à 13 500 € brut par an pour un stagiaire. Elle va ensuite de 16 100 € à 42 400 € selon le poste occupé.
+
+Au premier échelon, un stagiaire dépasse ainsi 3 050 € brut par mois, prime comprise. Il faut ensuite cinq ans pour atteindre le cinquième échelon. Le fonctionnement du point d'indice est expliqué dans notre article sur le [salaire des fonctionnaires](/salaire-fonctionnaire/).
 
 ## Quels écarts entre hommes et femmes vétérinaires ?
 
-En libéral, les femmes déclarent en moyenne 66 633 € par an et les hommes 94 412 €, soit 29 % de moins. Chez les salariés, l'écart est de 10 % : 40 553 € net contre 44 846 €, en équivalent temps plein.
+En libéral, les femmes déclarent en moyenne 66 633 € par an et les hommes 94 412 €, soit 29 % de moins, selon l'[Atlas de l'Ordre repris par La Dépêche vétérinaire](https://www.depecheveterinaire.com/demographie-de-la-profession-veterinaire-la-croissance-se-poursuit_679D4E7FB768A566.html). Chez les salariés, l'écart est de 10 % : 40 553 € net contre 44 846 €, en équivalent temps plein.
 
 Ces moyennes de l'Atlas ne sont pas corrigées du temps de travail en libéral, ni de l'âge. Or les femmes sont plus jeunes dans la profession : 39 ans en moyenne, contre 48,1 ans pour les hommes. L'écart brut ne mesure donc pas, à lui seul, une différence de rémunération à situation égale.
 
@@ -156,7 +162,7 @@ Les leviers les plus rapides sont le contrôle de l'échelon et la négociation 
 - En clinique, le minimum 2026 va de 2 730 € brut par mois pour un débutant à 4 310 € pour un cadre spécialisé.
 - Le salaire moyen d'un vétérinaire salarié est de 41 500 € net par an en équivalent temps plein.
 - Un libéral déclare 81 672 € par an en moyenne, et davantage en rurale qu'en canine.
-- L'inspecteur de l'État débute à 1 935 € brut par mois, hors primes.
+- L'inspecteur de l'État débute à 1 935 € brut par mois, auxquels s'ajoutent au moins 13 500 € de prime annuelle.
 - Une nouvelle convention collective s'applique au 1er janvier 2027, mais la hausse du point n'est pas encore étendue à toutes les cliniques.
 
 ## FAQ
@@ -171,7 +177,7 @@ Oui par rapport à l'ensemble des salariés : un vétérinaire salarié touche e
 
 ### Quel est le salaire net d'un vétérinaire débutant ?
 
-Un vétérinaire salarié débutant touche environ 2 150 € net par mois avant impôt au minimum conventionnel de 2 729,92 € brut. Cette estimation retient 21 % de cotisations salariales. Au forfait jours, le minimum monte à 3 268,72 € brut, soit environ 2 580 € net. Les gardes, les astreintes et tout salaire négocié au-dessus du minimum s'ajoutent à ces montants.
+Un vétérinaire salarié débutant touche environ 2 150 € net par mois avant impôt au minimum conventionnel de 2 729,92 € brut. Il s'agit d'une estimation, avec une hypothèse de 21 % de cotisations salariales. Au forfait jours, le minimum monte à 3 268,72 € brut, soit environ 2 580 € net. Les gardes, les astreintes et tout salaire négocié au-dessus du minimum s'ajoutent à ces montants.
 
 ### Qui gagne le plus entre un médecin et un vétérinaire ?
 
@@ -179,14 +185,14 @@ Le médecin, en moyenne. Un [médecin généraliste libéral](/salaire-medecin-g
 
 ### Combien gagne une auxiliaire vétérinaire ?
 
-Une auxiliaire vétérinaire gagne au moins 1 975,60 € brut par mois à l'échelon 3 et 2 029,48 € à l'échelon 4 en 2026. Une auxiliaire spécialisée vétérinaire (ASV), classée à l'échelon 5, touche au moins 2 155,20 € brut. Avec un point à 18,35 €, le minimum d'une ASV passerait à 2 202 € en 2027. Chaque certificat de qualification reconnu par la branche ajoute trois points, soit 53,88 € brut par mois en 2026.
+Une auxiliaire vétérinaire gagne au moins 1 975,60 € brut par mois à l'échelon 3 et 2 029,48 € à l'échelon 4 en 2026, selon la [grille publiée par Le Cluster](https://le-cluster.fr/actualite/grilles-salaires-veterinaires-asv-2026-minima-conventionnels-obligatoires). Une auxiliaire spécialisée vétérinaire (ASV), classée à l'échelon 5, touche au moins 2 155,20 € brut. Avec un point à 18,35 €, le minimum d'une ASV passerait à 2 202 € en 2027. Chaque certificat de qualification reconnu par la branche ajoute trois points, soit 53,88 € brut par mois en 2026.
 
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Quel type de vétérinaire gagne le plus ?","acceptedAnswer":{"@type":"Answer","text":"En libéral, les vétérinaires qui soignent uniquement ou surtout des animaux d'élevage déclarent les revenus moyens les plus élevés : 102 143 € en 2023, contre 76 215 € pour les animaux de compagnie. L'exercice équin exclusif se situait à 72 277 € en 2021, selon l'Atlas 2024 de l'Ordre. Le mode d'exercice compte aussi : un associé gagnait 87 987 € en moyenne en 2021, un collaborateur libéral 48 462 €."}},
 {"@type":"Question","name":"Est-ce que les vétérinaires gagnent bien leur vie ?","acceptedAnswer":{"@type":"Answer","text":"Oui par rapport à l'ensemble des salariés : un vétérinaire salarié touche en moyenne 3 460 € net par mois en équivalent temps plein, contre un salaire médian de 2 190 € net dans le privé. Il faut toutefois rapporter ce montant à la longueur des études, aux gardes et aux astreintes. Les débuts sont plus modestes, avec un minimum de 2 730 € brut par mois au contrat en heures."}},
-{"@type":"Question","name":"Quel est le salaire net d'un vétérinaire débutant ?","acceptedAnswer":{"@type":"Answer","text":"Un vétérinaire salarié débutant touche environ 2 150 € net par mois avant impôt au minimum conventionnel de 2 729,92 € brut. Cette estimation retient 21 % de cotisations salariales. Au forfait jours, le minimum monte à 3 268,72 € brut, soit environ 2 580 € net. Les gardes, les astreintes et tout salaire négocié au-dessus du minimum s'ajoutent à ces montants."}},
+{"@type":"Question","name":"Quel est le salaire net d'un vétérinaire débutant ?","acceptedAnswer":{"@type":"Answer","text":"Un vétérinaire salarié débutant touche environ 2 150 € net par mois avant impôt au minimum conventionnel de 2 729,92 € brut. Il s'agit d'une estimation, avec une hypothèse de 21 % de cotisations salariales. Au forfait jours, le minimum monte à 3 268,72 € brut, soit environ 2 580 € net. Les gardes, les astreintes et tout salaire négocié au-dessus du minimum s'ajoutent à ces montants."}},
 {"@type":"Question","name":"Qui gagne le plus entre un médecin et un vétérinaire ?","acceptedAnswer":{"@type":"Answer","text":"Le médecin, en moyenne. Un médecin généraliste libéral gagne environ 110 000 € par an avant impôt selon les données les plus récentes, contre 81 672 € pour un vétérinaire libéral en 2023. Les années et les méthodes diffèrent, mais l'ordre est clair. Les médecins sont payés en grande partie par l'Assurance maladie, alors que les propriétaires d'animaux règlent eux-mêmes leur vétérinaire."}},
-{"@type":"Question","name":"Combien gagne une auxiliaire vétérinaire ?","acceptedAnswer":{"@type":"Answer","text":"Une auxiliaire vétérinaire gagne au moins 1 975,60 € brut par mois à l'échelon 3 et 2 029,48 € à l'échelon 4 en 2026. Une auxiliaire spécialisée vétérinaire (ASV), classée à l'échelon 5, touche au moins 2 155,20 € brut. Avec un point à 18,35 €, le minimum d'une ASV passerait à 2 202 € en 2027. Chaque certificat de qualification reconnu par la branche ajoute trois points, soit 53,88 € brut par mois en 2026."}}
+{"@type":"Question","name":"Combien gagne une auxiliaire vétérinaire ?","acceptedAnswer":{"@type":"Answer","text":"Une auxiliaire vétérinaire gagne au moins 1 975,60 € brut par mois à l'échelon 3 et 2 029,48 € à l'échelon 4 en 2026, selon la grille publiée par Le Cluster. Une auxiliaire spécialisée vétérinaire (ASV), classée à l'échelon 5, touche au moins 2 155,20 € brut. Avec un point à 18,35 €, le minimum d'une ASV passerait à 2 202 € en 2027. Chaque certificat de qualification reconnu par la branche ajoute trois points, soit 53,88 € brut par mois en 2026."}}
 ]}
 </script>
