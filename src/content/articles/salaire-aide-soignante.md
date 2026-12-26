@@ -2,20 +2,20 @@
 title: "Le salaire des aides-soignantes en France : Ce qu'il faut savoir"
 description: "Salaire d'une aide-soignante : environ 2 139 € brut par mois en début de carrière à l'hôpital public, évolution, écarts public et privé, primes."
 pubDate: "2024-11-30T18:56:07.000Z"
-updatedDate: "2026-12-24T00:00:00.000Z"
+updatedDate: "2026-12-26T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Finance"
 heroImage: "/uploads/2024/11/a_realistic_photograph_of_a_compassionat.webp"
 heroImageAlt: "Aide-soignante en tenue bleue debout dans une chambre d'hôpital, un lit médicalisé en arrière-plan"
-readingTime: 4
+readingTime: 5
 ---
 
 L'évolution du salaire d'une aide-soignante en France est déterminée par plusieurs facteurs clés, notamment l'expérience, le secteur d'emploi et la localisation géographique. En 2023, les grilles salariales ont été révisées pour mieux refléter ces variables. Comprendre ces éléments est essentiel pour appréhender les différentes facettes de la rémunération des aides-soignants et aides-soignantes, notamment en tenant compte des primes et indemnités, des opportunités de progression de carrière, et des disparités géographiques.
 
 ## **Salaire selon le niveau d'expérience**
 
-À l'hôpital public, le salaire d'une aide-soignante titulaire suit une grille par échelons, identique à celle qui fixe le [salaire d'une auxiliaire de puériculture](/salaire-auxiliaire-de-puericulture/). S'y ajoute le complément de traitement indiciaire (CTI), issu du Ségur de la santé, de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461). Voici les montants à temps plein, hors autres primes :
+À l'hôpital public, le salaire d'une aide-soignante titulaire suit une grille par échelons, identique à celle qui fixe le [salaire d'une auxiliaire de puériculture](/salaire-auxiliaire-de-puericulture/). S'y ajoute le complément de traitement indiciaire (CTI), issu du Ségur de la santé, de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461). Voici les montants à temps plein, hors prime de sujétion (10 % du traitement) et autres primes :
 
 | Ancienneté (classe normale) | Échelon | Traitement brut | Total brut avec CTI |
 |---|---|---|---|
@@ -28,7 +28,7 @@ L'évolution du salaire d'une aide-soignante en France est déterminée par plus
 
 ### **Aide-soignante débutante**
 
-Aucune aide-soignante à temps plein ne peut gagner moins que le [SMIC](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), soit 1 897,35 € brut ou environ 1 502 € net par mois en décembre 2026. À l'hôpital public, une débutante titulaire touche environ 2 139 € brut avec le CTI. Ces montants sont à mettre en perspective avec le [salaire médian en France en 2024](/salaire-median-france/), qui atteint 2 190 € net mensuel pour le secteur privé : une aide-soignante débutante se situe en dessous de la médiane nationale.
+Aucune aide-soignante à temps plein ne peut gagner moins que le [SMIC](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), soit 1 897,35 € brut ou environ 1 502 € net par mois en décembre 2026. À l'hôpital public, une débutante titulaire touche environ 2 139 € brut avec le CTI, avant la prime de sujétion. Ces montants sont à mettre en perspective avec le [salaire médian en France en 2024](/salaire-median-france/), qui atteint 2 190 € net mensuel pour le secteur privé : une aide-soignante débutante se situe en dessous de la médiane nationale.
 
 ### **Aide-soignante expérimentée**
 
@@ -70,6 +70,12 @@ Différentes primes et indemnités peuvent influencer le salaire d’une aide-so
 ### **Prime Segur**
 
 Mise en place pour revaloriser les métiers du soin suite à la pandémie de COVID-19, la **prime Segur** prend la forme, à l'hôpital public, d'un complément de traitement indiciaire de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461), soit environ 183 € net.
+
+### **Prime spéciale de sujétion**
+
+À l'hôpital public, la **prime spéciale de sujétion** est égale à [10 % du traitement indiciaire brut](https://www.fonction-publique.gouv.fr/etre-agent-public/ma-remuneration/le-regime-indemnitaire-fixe/la-prime-speciale-de-sujetion-pss). Elle est attribuée au corps des aides-soignants, sans lien avec les horaires de nuit ou de week-end.
+
+En classe normale, elle représente environ 184 € brut par mois au 1er échelon, 204 € au 6e et 255 € au 11e, à temps plein. Elle s'ajoute au traitement et au CTI.
 
 ### **Primes de nuit**
 
