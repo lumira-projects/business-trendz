@@ -19,7 +19,7 @@ La rémunération des fonctionnaires se compose principalement de deux élément
 
 ### **Traitement indiciaire**
 
-Le **traitement indiciaire** est basé sur un barème commun à tous les fonctionnaires. Ce barème se réfère à une grille indiciaire qui détermine le montant du salaire brut en fonction du grade et de l’échelon. Chaque échelon est associé à un indice majoré.
+Le **traitement indiciaire** est basé sur un barème commun à tous les fonctionnaires, dont le sommet sert aussi de référence pour l'[indemnité d'un député](/salaire-depute/). Ce barème se réfère à une grille indiciaire qui détermine le montant du salaire brut en fonction du grade et de l’échelon. Chaque échelon est associé à un indice majoré.
 
 ### **Le rôle de l'indice et du point d'indice**
 
