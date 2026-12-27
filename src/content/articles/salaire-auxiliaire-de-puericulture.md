@@ -2,7 +2,7 @@
 title: "Salaire auxiliaire de puériculture : combien par mois ?"
 description: "Salaire auxiliaire de puériculture : 1 700 € net par mois au départ à l'hôpital, 1 657 € en médiane dans le privé. Grille 2026, crèche, maternité et primes."
 pubDate: "2026-12-25T00:00:00.000Z"
-updatedDate: "2026-12-25T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -38,7 +38,7 @@ Le salaire net se situe entre 1 502 € et 1 701 € par mois au départ, selon 
 
 Ces repères viennent de la [comparaison entre crèche privée et hôpital de Salerya](https://salerya.fr/metiers/sante/auxiliaire-puericulture/creche-privee-vs-hopital/), qui reprend les salaires par profession de l'Insee pour le privé. La moyenne du privé est de [1 719 € net](https://salerya.fr/metiers/sante/auxiliaire-puericulture/) en 2025.
 
-Le [salaire médian en France](/salaire-median-france/) était de 2 190 € net dans le privé en 2024. Une auxiliaire de puériculture se situe donc nettement en dessous.
+Le [salaire médian en France](/salaire-median-france/) est de 2 238 € net dans le privé en 2025. Une auxiliaire de puériculture se situe donc nettement en dessous.
 
 ## Quelle est la grille de salaire dans la fonction publique ?
 

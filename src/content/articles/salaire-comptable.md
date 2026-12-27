@@ -2,7 +2,7 @@
 title: "Salaire comptable : combien gagne-t-on en France ?"
 description: "Salaire comptable : 2 279 € net par mois en moyenne, 2 400 € brut au départ. Montants par poste, expérience et ville, et grille des cabinets 2026 et 2027."
 pubDate: "2026-12-26T00:00:00.000Z"
-updatedDate: "2026-12-26T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -47,7 +47,7 @@ L'Insee distingue plusieurs niveaux de poste, et l'écart entre eux dépasse lar
 
 Source : données Insee du secteur privé reprises par SalairesFrance, pour les [employés qualifiés](https://www.salaires-france.fr/metier/employes-qualifies-des-services-comptables-ou-financiers/), les [employés non qualifiés](https://www.salaires-france.fr/metier/employes-non-qualifies-des-services-comptables-ou-financiers/), les [techniciens](https://www.salaires-france.fr/metier/maitrise-et-techniciens-des-services-financiers-ou-comptables/) et les [cadres de PME](https://www.salaires-france.fr/metier/cadres-des-services-financiers-ou-comptables-des-petites-et-moyennes-entreprises/).
 
-Ces catégories mêlent comptabilité et finance : la dernière inclut par exemple des responsables financiers. À titre de comparaison, le [salaire médian en France](/salaire-median-france/) était de 2 190 € net par mois dans le privé la même année.
+Ces catégories mêlent comptabilité et finance : la dernière inclut par exemple des responsables financiers. À titre de comparaison, le [salaire médian en France](/salaire-median-france/) était de 2 190 € net par mois dans le privé la même année. Il est passé à 2 238 € en 2025.
 
 ## Quel est le salaire d'un comptable débutant ?
 

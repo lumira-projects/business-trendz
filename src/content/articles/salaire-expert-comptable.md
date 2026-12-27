@@ -2,7 +2,7 @@
 title: "Salaire expert-comptable : combien gagne-t-on en France ?"
 description: "Salaire expert-comptable : 58 000 € brut par an en médiane pour un salarié, 47 801 € minimum. Montants par âge, région et statut, du stagiaire à l'associé."
 pubDate: "2026-12-25T00:00:00.000Z"
-updatedDate: "2026-12-25T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -36,7 +36,7 @@ La moitié des cadres de l'audit et de l'expertise comptable gagne plus de 58 00
 </div>
 </figure>
 
-Après cotisations salariales, 58 000 € brut correspondent à environ 3 600 à 3 800 € net par mois avant impôt. C'est notre estimation, en retirant 22 à 25 % du brut. À titre de comparaison, le [salaire médian en France](/salaire-median-france/) est de 2 190 € net.
+Après cotisations salariales, 58 000 € brut correspondent à environ 3 600 à 3 800 € net par mois avant impôt. C'est notre estimation, en retirant 22 à 25 % du brut. À titre de comparaison, le [salaire médian en France](/salaire-median-france/) est de 2 238 € net dans le privé en 2025.
 
 La part variable compte : 67 % de ces cadres en touchent une, contre 50 % de l'ensemble des cadres. Son montant médian est de 4 500 € par an.
 
@@ -161,7 +161,7 @@ Un expert-comptable salarié touche environ 3 600 à 3 800 € net par mois avan
 
 ### Est-ce qu'un expert-comptable gagne bien sa vie ?
 
-Oui : il touche environ 3 600 à 3 800 € net par mois, contre 2 190 € pour le salaire médian en France. Sa rémunération médiane de 58 000 € brut dépasse aussi celle de l'ensemble des cadres, à 55 000 €, selon l'Apec. L'écart avec les autres cadres reste toutefois limité, à 3 000 € par an, alors que le métier demande huit ans de formation et de stage. Chez les salariés, les rémunérations les plus élevées se trouvent après 45 ans : 10 % dépassent 110 000 € brut par an.
+Oui : il touche environ 3 600 à 3 800 € net par mois, contre 2 238 € pour le salaire médian du privé en 2025. Sa rémunération médiane de 58 000 € brut dépasse aussi celle de l'ensemble des cadres, à 55 000 €, selon l'Apec. L'écart avec les autres cadres reste toutefois limité, à 3 000 € par an, alors que le métier demande huit ans de formation et de stage. Chez les salariés, les rémunérations les plus élevées se trouvent après 45 ans : 10 % dépassent 110 000 € brut par an.
 
 ### Quel salaire après un DSCG ?
 
