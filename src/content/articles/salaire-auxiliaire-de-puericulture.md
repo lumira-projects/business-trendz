@@ -62,7 +62,7 @@ Le traitement brut va de 1 836,20 € au premier échelon, porté à 1 897,35 �
 
 La grille des crèches municipales est la même, à une exception près : le 7e échelon de la classe supérieure y vaut [environ 30 € de plus](https://jobpublic.fr/blog/grille-indiciaire-auxiliaire-de-puericulture-2026-salaire).
 
-La progression est lente. Il faut 25 ans et demi pour parcourir toute la classe normale, et les trois premiers échelons sont tous payés au SMIC, soit cinq ans sans hausse du traitement de base.
+La progression est lente. Il faut 25 ans et demi pour parcourir toute la classe normale, et les trois premiers échelons sont tous payés au SMIC, soit cinq ans sans hausse du traitement de base (contre dix ans pour le [salaire d'une ATSEM](/salaire-atsem/)).
 
 ## Combien gagne une auxiliaire de puériculture à l'hôpital ou en maternité ?
 
