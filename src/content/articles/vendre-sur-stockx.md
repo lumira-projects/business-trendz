@@ -326,90 +326,32 @@ Vous pouvez mélanger les catégories, sauf l'électronique. Imprimez bien la fa
 
 ## FAQ
 
-**Combien de temps faut-il pour être payé après une vente sur StockX ?**
+### Combien de temps faut-il pour être payé après une vente sur StockX ?
+
 StockX émet le versement le soir où l'article passe la vérification. Comptez ensuite environ 30 minutes pour recevoir l'argent sur PayPal, ou jusqu'à 5 jours ouvrés par virement bancaire. Un virement peut coûter environ 2 $ selon la devise.
 
-**Peut-on vendre des articles d'occasion ou portés sur StockX ?**
+### Peut-on vendre des articles d'occasion ou portés sur StockX ?
+
 Non, pas depuis la France. La vente classique sur StockX exige des articles neufs, non portés, dans leur emballage d'origine complet. StockX a ouvert un espace pour l'occasion, Listings, mais il est réservé pour l'instant aux acheteurs et à certains vendeurs des États-Unis.
 
-**Que se passe-t-il si je n'expédie pas dans les 2 jours ouvrés ?**
+### Que se passe-t-il si je n'expédie pas dans les 2 jours ouvrés ?
+
 StockX tente de trouver un autre vendeur, puis annule la vente s'il n'y en a pas. Vous risquez une pénalité de 15 $ ou son équivalent en monnaie locale, une hausse de votre commission et des restrictions sur votre compte, voire sa suspension. Vous pouvez demander une prolongation de 24 heures depuis votre compte.
 
-**Les frais d'expédition sont-ils à ma charge en tant que vendeur ?**
+### Les frais d'expédition sont-ils à ma charge en tant que vendeur ?
+
 Oui. StockX fournit l'étiquette et déduit l'expédition de votre versement. Le tarif de base est de 7 € depuis la France pour un article seul, et il augmente pour les colis lourds.
 
-**Comment StockX détermine-t-il si un article est authentique ?**
+### Comment StockX détermine-t-il si un article est authentique ?
+
 L'équipe de vérification inspecte l'article dans un centre StockX et contrôle son authenticité, son état et sa conformité à la fiche produit. Seuls quelques vendeurs professionnels sélectionnés par StockX expédient directement à l'acheteur.
 
-**Peut-on annuler un Ask après l'avoir placé ?**
+### Peut-on annuler un Ask après l'avoir placé ?
+
 Oui, tant qu'il n'a pas trouvé d'acheteur : vous pouvez aussi en modifier le prix. Une fois la vente conclue, vous êtes engagé, et ne pas expédier expose à une pénalité.
 
-**StockX est-il disponible pour les vendeurs en France et en Belgique ?**
+### StockX est-il disponible pour les vendeurs en France et en Belgique ?
+
 Oui. Les frais d'expédition de base sont de 7 € depuis la France et de 5 € depuis la Belgique. Le centre de vérification de StockX dans l'Union européenne se trouve à Eindhoven, aux Pays-Bas. Les versements se font par virement bancaire ou PayPal.
 
 ---
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Combien de temps faut-il pour être payé après une vente sur StockX ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "StockX émet le versement le soir où l'article passe la vérification. Comptez ensuite environ 30 minutes pour recevoir l'argent sur PayPal, ou jusqu'à 5 jours ouvrés par virement bancaire. Un virement peut coûter environ 2 $ selon la devise."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Peut-on vendre des articles d'occasion ou portés sur StockX ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non, pas depuis la France. La vente classique sur StockX exige des articles neufs, non portés, dans leur emballage d'origine complet. StockX a ouvert un espace pour l'occasion, Listings, mais il est réservé pour l'instant aux acheteurs et à certains vendeurs des États-Unis."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Que se passe-t-il si je n'expédie pas dans les 2 jours ouvrés ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "StockX tente de trouver un autre vendeur, puis annule la vente s'il n'y en a pas. Vous risquez une pénalité de 15 $ ou son équivalent en monnaie locale, une hausse de votre commission et des restrictions sur votre compte, voire sa suspension. Vous pouvez demander une prolongation de 24 heures depuis votre compte."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Les frais d'expédition sont-ils à ma charge en tant que vendeur ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. StockX fournit l'étiquette et déduit l'expédition de votre versement. Le tarif de base est de 7 € depuis la France pour un article seul, et il augmente pour les colis lourds."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Comment StockX détermine-t-il si un article est authentique ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "L'équipe de vérification inspecte l'article dans un centre StockX et contrôle son authenticité, son état et sa conformité à la fiche produit. Seuls quelques vendeurs professionnels sélectionnés par StockX expédient directement à l'acheteur."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Peut-on annuler un Ask après l'avoir placé ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui, tant qu'il n'a pas trouvé d'acheteur : vous pouvez aussi en modifier le prix. Une fois la vente conclue, vous êtes engagé, et ne pas expédier expose à une pénalité."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "StockX est-il disponible pour les vendeurs en France et en Belgique ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. Les frais d'expédition de base sont de 7 € depuis la France et de 5 € depuis la Belgique. Le centre de vérification de StockX dans l'Union européenne se trouve à Eindhoven, aux Pays-Bas. Les versements se font par virement bancaire ou PayPal."
-      }
-    }
-  ]
-}
-</script>

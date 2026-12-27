@@ -13,6 +13,7 @@ import { execSync } from 'child_process';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import yaml from 'js-yaml';
+import { FAQ_HEADING } from '../src/lib/rehype-faq-schema.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const ARTICLES_DIR = path.join(ROOT, 'src/content/articles');
@@ -131,8 +132,15 @@ function checkArticle(slug) {
       errors.push(`JSON-LD invalide : ${e.message}`);
     }
   }
-  const hasFaq = /^## FAQ/m.test(body) || /^## Questions fréquentes/m.test(body);
-  if (hasFaq && !body.includes('"FAQPage"')) warnings.push('section FAQ sans JSON-LD FAQPage');
+  if (/"FAQPage"/.test(body)) errors.push('JSON-LD FAQPage dans le corps : généré au build depuis la section FAQ, à supprimer');
+  const faqSection = body.split(/^(?=## )/m).find((s) => s.startsWith('## ') && FAQ_HEADING.test(s.split('\n')[0]));
+  if (faqSection) {
+    const questions = [...faqSection.matchAll(/^### (.+)$/gm)].map((m) => m[1]);
+    if (!questions.length) errors.push('section FAQ sans question en H3 : aucun JSON-LD FAQPage ne sera généré');
+    for (const q of questions) {
+      if (/^\d+[.)]\s|\*\*/.test(q)) warnings.push(`question de FAQ numérotée ou en gras : ${q}`);
+    }
+  }
 
   // Les liens en adresse complète vers le site sont contrôlés comme les liens relatifs.
   const linkBody = body.replace(/(\]\(|href=")https?:\/\/(?:www\.)?business-trendz\.com(?=[/)"#\s])\/?/g, '$1/');

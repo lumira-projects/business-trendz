@@ -44,9 +44,17 @@ Ces éléments sont pris en compte par les assureurs pour évaluer le risque ass
 
 ## Questions fréquentes sur l'assurance VTC
 
--   **Les pièces à fournir varient-elles selon les endroits ?** Globalement non, bien que certains assureurs puissent demander des documents en plus en fonction de leurs critères internes.
--   **Comment s'assurer de la validité des documents ?** Il convient de contrôler régulièrement les dates de péremption et de mettre à jour les pièces concernées dès que nécessaire.
--   **Comment les collectifs de chauffeurs peuvent-ils aider ?** Certaines structures de chauffeurs VTC offrent des ressources ou séances d’accompagnement pour faciliter le montage de dossier.
+### Les pièces à fournir varient-elles selon les endroits ?
+
+Globalement non, bien que certains assureurs puissent demander des documents en plus en fonction de leurs critères internes.
+
+### Comment s'assurer de la validité des documents ?
+
+Il convient de contrôler régulièrement les dates de péremption et de mettre à jour les pièces concernées dès que nécessaire.
+
+### Comment les collectifs de chauffeurs peuvent-ils aider ?
+
+Certaines structures de chauffeurs VTC offrent des ressources ou séances d’accompagnement pour faciliter le montage de dossier.
 
 ## Points clés à retenir
 

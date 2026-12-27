@@ -163,6 +163,7 @@ Les moteurs de recherche et les IA (AI Overviews, ChatGPT, Perplexity) extraient
 - **H2 explicites**, jamais créatifs : une sous-question réelle (« Comment calculer X ? », « Quelle différence entre X et Y ? »).
 - **Paragraphes de 3 phrases maximum.** Un tableau dès qu'il y a 3 éléments ou plus à comparer.
 - **Entités précises** plutôt que des formulations vagues : noms d'organismes, de lois, de dispositifs, de marques (« l'URSSAF », « le régime micro-BIC » plutôt que « l'administration », « certains régimes »).
+- **FAQ** : chaque réponse commence par la réponse (chiffre, oui/non, définition), se comprend seule et met un lien vers la source de son chiffre clé. Une question déjà traitée par l'intro ou un H2 n'a pas sa place dans la FAQ. Pas de FAQ s'il ne reste aucune vraie question.
 - **Dernière section avant la FAQ** : « Ce qu'il faut retenir » si utile, jamais « Conclusion ».
 
 ### Formulations interdites
@@ -179,7 +180,7 @@ Checklist du relecteur (étape 8 du pipeline) :
 - Chaque chiffre a une source vérifiable citée avec un lien ; aucun chiffre, nom, citation ou avis inventé.
 - Les H2 couvrent ce que couvre le top Google, plus l'angle différenciant.
 - Aucune règle éditoriale enfreinte (tiret cadratin, emoji, H1, formulations interdites, affirmation sur ce que font les autres, année hors règle evergreen).
-- FAQ et JSON-LD FAQPage identiques (mêmes questions, mêmes réponses).
+- FAQ : questions en H3, réponse dès la première phrase, chiffres clés sourcés avec un lien, aucune question qui répète un H2 ou l'intro.
 - Liens internes pertinents, ancres descriptives ; liens entrants limités à une phrase chacun.
 - `description` de 140 à 160 caractères, avec la requête et une valeur différenciante.
 
@@ -212,19 +213,13 @@ Aucune ligne commençant par ` ``` ` dans un fichier d'article. Le JSON-LD et le
 
 Le layout génère déjà **Article** et **BreadcrumbList** pour chaque article. Ne jamais les réécrire dans le corps. Seuls schémas à ajouter, en fin d'article :
 
-- **FAQPage** : dès qu'il y a une section FAQ, avec les mêmes questions et réponses que dans le texte.
 - **ItemList** : pour les articles locaux (voir la commande dédiée).
 
-Modèle FAQPage (à copier tel quel, sans backticks) :
+**FAQPage** est généré au build à partir de la section FAQ affichée (`src/lib/rehype-faq-schema.mjs`). Ne jamais l'écrire dans l'article : `npm run check` le refuse. Pour que la FAQ soit reconnue :
 
-    <script type="application/ld+json">
-    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-    {"@type":"Question","name":"[Question 1] ?","acceptedAnswer":{"@type":"Answer","text":"[Réponse 1]"}},
-    {"@type":"Question","name":"[Question 2] ?","acceptedAnswer":{"@type":"Answer","text":"[Réponse 2]"}}
-    ]}
-    </script>
-
-(Modèle indenté ici pour l'affichage : dans l'article, aucune indentation.)
+- un H2 qui contient « FAQ » ou « Questions fréquentes » ;
+- chaque question en H3, sans numéro ni gras, suivie de sa réponse ;
+- le texte qui suit la FAQ est séparé par un H2, une ligne `---`, un bloc HTML ou un paragraphe entièrement en italique.
 
 ---
 

@@ -52,7 +52,7 @@ Structure :
 
 ## 5. JSON-LD
 
-En fin de fichier, sans backticks ni indentation : le bloc **FAQPage** (modèle dans `CLAUDE.md`) puis le bloc **ItemList** ci-dessous. Ne mettre `aggregateRating` que pour les entreprises dont la note vient du scraping.
+En fin de fichier, sans backticks ni indentation : le bloc **ItemList** ci-dessous (le FAQPage est généré au build, ne pas l'écrire). Ne mettre `aggregateRating` que pour les entreprises dont la note vient du scraping.
 
     <script type="application/ld+json">
     {"@context":"https://schema.org","@type":"ItemList","name":"[title]","numberOfItems":[N],"itemListElement":[

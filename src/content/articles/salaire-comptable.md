@@ -159,7 +159,7 @@ Changer de niveau de poste rapporte plus que l'ancienneté. Voici les leviers, d
 
 ### Quel est le salaire net d'un comptable par mois ?
 
-Un employé comptable qualifié touche en moyenne 2 279 € net par mois avant impôt, en équivalent temps plein, selon les données 2024 de l'Insee. Un technicien comptable ou financier atteint 2 658 € net en moyenne. En cabinet, Talents AEC situe le salaire net moyen autour de 2 420 € par mois. Ces montants sont calculés avant le prélèvement à la source.
+Un employé comptable qualifié touche en moyenne 2 279 € net par mois avant impôt, en équivalent temps plein, selon les [données 2024 de l'Insee](https://www.salaires-france.fr/metier/employes-qualifies-des-services-comptables-ou-financiers/). Un technicien comptable ou financier atteint 2 658 € net en moyenne. En cabinet, Talents AEC situe le salaire net moyen autour de 2 420 € par mois. Ces montants sont calculés avant le prélèvement à la source.
 
 ### Est-ce que 2 500 € net est un bon salaire pour un comptable ?
 
@@ -167,22 +167,12 @@ Oui : c'est 221 € de plus par mois que la moyenne des employés comptables qua
 
 ### Combien gagne un assistant comptable ?
 
-En cabinet, un assistant relève du coefficient 220, avec un minimum de 2 170,35 € brut par mois en 2026. Le minimum passe à 2 436,51 € pour un assistant confirmé (coefficient 260) et à 2 569,60 € pour un assistant principal (coefficient 280). En entreprise, le montant dépend de la convention collective de l'employeur, sans pouvoir descendre sous le SMIC.
+En cabinet, un assistant relève du coefficient 220, avec un [minimum de 2 170,35 € brut par mois](https://www.compta-online.com/grille-des-salaires-dans-les-cabinets-expertise-comptable-ao3107) en 2026. Le minimum passe à 2 436,51 € pour un assistant confirmé (coefficient 260) et à 2 569,60 € pour un assistant principal (coefficient 280). En entreprise, le montant dépend de la convention collective de l'employeur, sans pouvoir descendre sous le SMIC.
 
 ### Quel salaire pour un comptable avec un bac+3 ou un bac+5 ?
 
-Le diplôme seul ne garantit aucun salaire : la convention des cabinets se fonde d'abord sur le poste occupé et les compétences requises. En cabinet, les postes d'assistant ont un minimum de 2 170 € à 2 570 € brut par mois en 2026. Avec le DSCG (bac+5), un diplômé qui suit le stage d'expertise comptable accède au moins au coefficient 220 après douze mois au plus, s'il remplit ses obligations de stage.
+En cabinet, un comptable diplômé qui occupe un poste d'assistant touche au minimum 2 170 € à 2 570 € brut par mois en 2026, selon son coefficient. Le diplôme seul ne garantit aucun salaire : la convention des cabinets se fonde d'abord sur le poste occupé et les compétences requises. Avec le DSCG (bac+5), un diplômé qui suit le stage d'expertise comptable accède au moins au coefficient 220 après douze mois au plus, s'il remplit ses obligations de stage.
 
 ### Quelle différence de salaire entre un comptable et un expert-comptable ?
 
 L'écart est de 10 000 € brut par an en médiane chez les cadres : 48 000 € pour les métiers de la comptabilité et 58 000 € pour l'audit et l'expertise comptable, selon l'Apec. Il est plus grand avec un comptable non cadre. L'expert-comptable a suivi environ huit ans d'études et de stage, et peut s'installer à son compte.
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Quel est le salaire net d'un comptable par mois ?","acceptedAnswer":{"@type":"Answer","text":"Un employé comptable qualifié touche en moyenne 2 279 € net par mois avant impôt, en équivalent temps plein, selon les données 2024 de l'Insee. Un technicien comptable ou financier atteint 2 658 € net en moyenne. En cabinet, Talents AEC situe le salaire net moyen autour de 2 420 € par mois. Ces montants sont calculés avant le prélèvement à la source."}},
-{"@type":"Question","name":"Est-ce que 2 500 € net est un bon salaire pour un comptable ?","acceptedAnswer":{"@type":"Answer","text":"Oui : c'est 221 € de plus par mois que la moyenne des employés comptables qualifiés, à 2 279 € net, et 310 € de plus que le salaire médian du privé en 2024. Ce montant reste en revanche inférieur à la moyenne des techniciens comptables et financiers, à 2 658 € net. À Paris, il faut aussi tenir compte du coût du logement."}},
-{"@type":"Question","name":"Combien gagne un assistant comptable ?","acceptedAnswer":{"@type":"Answer","text":"En cabinet, un assistant relève du coefficient 220, avec un minimum de 2 170,35 € brut par mois en 2026. Le minimum passe à 2 436,51 € pour un assistant confirmé (coefficient 260) et à 2 569,60 € pour un assistant principal (coefficient 280). En entreprise, le montant dépend de la convention collective de l'employeur, sans pouvoir descendre sous le SMIC."}},
-{"@type":"Question","name":"Quel salaire pour un comptable avec un bac+3 ou un bac+5 ?","acceptedAnswer":{"@type":"Answer","text":"Le diplôme seul ne garantit aucun salaire : la convention des cabinets se fonde d'abord sur le poste occupé et les compétences requises. En cabinet, les postes d'assistant ont un minimum de 2 170 € à 2 570 € brut par mois en 2026. Avec le DSCG (bac+5), un diplômé qui suit le stage d'expertise comptable accède au moins au coefficient 220 après douze mois au plus, s'il remplit ses obligations de stage."}},
-{"@type":"Question","name":"Quelle différence de salaire entre un comptable et un expert-comptable ?","acceptedAnswer":{"@type":"Answer","text":"L'écart est de 10 000 € brut par an en médiane chez les cadres : 48 000 € pour les métiers de la comptabilité et 58 000 € pour l'audit et l'expertise comptable, selon l'Apec. Il est plus grand avec un comptable non cadre. L'expert-comptable a suivi environ huit ans d'études et de stage, et peut s'installer à son compte."}}
-]}
-</script>

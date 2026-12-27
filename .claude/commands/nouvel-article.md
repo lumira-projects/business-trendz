@@ -29,7 +29,7 @@ Structure :
 - **4 à 6 sections H2** : chaque H2 répond à une sous-question réelle de la requête. H3 si nécessaire.
 - **Section pratique** : conseils, erreurs à éviter ou méthode en 3 à 5 points numérotés.
 - **FAQ** (`## FAQ`) : 5 questions minimum en H3, des questions de longue traîne différentes des H2, réponses directes de 50 à 100 mots.
-- **JSON-LD FAQPage** en fin de fichier (modèle dans `CLAUDE.md`), sans backticks.
+- **JSON-LD FAQPage** : généré au build depuis la FAQ, ne pas l'écrire.
 
 Infographies : 1 ou 2 si les chiffres s'y prêtent, en copiant un modèle de `.claude/references/infographies.html`.
 
