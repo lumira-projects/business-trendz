@@ -30,25 +30,25 @@ Le **salaire moyen dépasse le salaire médian de 559 €** : 2 797 € contre 2
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
 <div style="padding:1.5rem 1.75rem">
 <p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Distribution des salaires · secteur privé, France 2025 · Source : Insee</p>
-<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:1rem">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:12px;margin-bottom:1rem">
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">1er décile</div>
-<div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:4px">1 519 €</div>
+<div style="font-family:'Archivo Black',sans-serif;font-size:22px;white-space:nowrap;color:#0A0A0A;margin-bottom:4px">1 519 €</div>
 <div style="font-size:11px;color:#9A9A9A">10 % gagnent moins</div>
 </div>
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">Médiane</div>
-<div style="font-family:'Archivo Black',sans-serif;font-size:22px;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px">2 238 €</div>
+<div style="font-family:'Archivo Black',sans-serif;font-size:22px;white-space:nowrap;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px">2 238 €</div>
 <div style="font-size:11px;color:#9A9A9A">50 % gagnent moins</div>
 </div>
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">Moyenne</div>
-<div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:4px">2 797 €</div>
+<div style="font-family:'Archivo Black',sans-serif;font-size:22px;white-space:nowrap;color:#0A0A0A;margin-bottom:4px">2 797 €</div>
 <div style="font-size:11px;color:#9A9A9A">plus de 60 % gagnent moins</div>
 </div>
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">9e décile</div>
-<div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:4px">4 441 €</div>
+<div style="font-family:'Archivo Black',sans-serif;font-size:22px;white-space:nowrap;color:#0A0A0A;margin-bottom:4px">4 441 €</div>
 <div style="font-size:11px;color:#9A9A9A">10 % gagnent plus</div>
 </div>
 </div>
@@ -183,20 +183,20 @@ L'Insee détaille cet écart dans une autre étude, avec un périmètre un peu d
 <div style="height:5px;background:linear-gradient(135deg,#1E3A8A 0%,#6366F1 35%,#EC4899 70%,#FF6B6B 100%)"></div>
 <div style="padding:1.5rem 1.75rem">
 <p style="margin:0 0 1.25rem;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#9A9A9A;font-weight:600">Écart de rémunération femmes-hommes · secteur privé 2024 · Source : Insee</p>
-<div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:1rem">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(115px,1fr));gap:12px;margin-bottom:1rem">
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">Revenu salarial</div>
-<div style="font-family:'Archivo Black',sans-serif;font-size:22px;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px">-21,8 %</div>
+<div style="font-family:'Archivo Black',sans-serif;font-size:22px;white-space:nowrap;background:linear-gradient(135deg,#1E3A8A,#FF6B6B);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:4px">-21,8 %</div>
 <div style="font-size:11px;color:#9A9A9A">temps partiel inclus</div>
 </div>
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">À temps de travail égal</div>
-<div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:4px">-14,0 %</div>
+<div style="font-family:'Archivo Black',sans-serif;font-size:22px;white-space:nowrap;color:#0A0A0A;margin-bottom:4px">-14,0 %</div>
 <div style="font-size:11px;color:#9A9A9A">équivalent temps plein</div>
 </div>
 <div style="padding:1rem;background:#FAFAFA;border-radius:12px;text-align:center;border:1px solid rgba(10,10,10,0.06)">
 <div style="font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:#9A9A9A;margin-bottom:6px">Même emploi, même établissement</div>
-<div style="font-family:'Archivo Black',sans-serif;font-size:22px;color:#0A0A0A;margin-bottom:4px">-3,6 %</div>
+<div style="font-family:'Archivo Black',sans-serif;font-size:22px;white-space:nowrap;color:#0A0A0A;margin-bottom:4px">-3,6 %</div>
 <div style="font-size:11px;color:#9A9A9A">équivalent temps plein</div>
 </div>
 </div>
