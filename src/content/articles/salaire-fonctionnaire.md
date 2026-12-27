@@ -2,7 +2,7 @@
 title: "Salaire fonctionnaire : structure, calcul et paiement en 2024"
 description: "Salaire fonctionnaire en 2024 : traitement indiciaire, primes, calcul de la rémunération, calendrier de paiement et solutions en cas de retard de versement."
 pubDate: "2024-08-11T18:01:32.000Z"
-updatedDate: "2024-08-12T10:04:47.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
@@ -11,7 +11,7 @@ heroImageAlt: "Fonctionnaire à lunettes examinant attentivement une fiche de pa
 readingTime: 4
 ---
 
-Le salaire des fonctionnaires en France est un sujet essentiel car il détermine leurs conditions de vie au quotidien. À titre de référence, le [salaire médian en France](/salaire-median-france/) s'établit à 2 190 € net mensuel pour le secteur privé en 2024, tandis que le médian de la fonction publique atteint 2 290 € selon l'INSEE. Composé principalement du traitement indiciaire et de diverses indemnités, ce salaire repose sur des barèmes spécifiques qui tiennent compte du grade, de l'échelon, et de l'ancienneté. Le calcul du salaire des fonctionnaires s'articule autour de l'indice majoré et de la valeur du point d'indice, offrant ainsi une grille claire et précise pour déterminer la rémunération mensuelle de chaque agent public.
+Le salaire des fonctionnaires en France est un sujet essentiel car il détermine leurs conditions de vie au quotidien. À titre de référence, le [salaire médian en France](/salaire-median-france/) s'établit à 2 190 € net mensuel pour le secteur privé en 2024, contre 2 450 € dans la fonction publique la même année, selon l'[INSEE](https://www.insee.fr/fr/statistiques/7457170). Composé principalement du traitement indiciaire et de diverses indemnités, ce salaire repose sur des barèmes spécifiques qui tiennent compte du grade, de l'échelon, et de l'ancienneté. Le calcul du salaire des fonctionnaires s'articule autour de l'indice majoré et de la valeur du point d'indice, offrant ainsi une grille claire et précise pour déterminer la rémunération mensuelle de chaque agent public.
 
 ## **Comprendre la structure du salaire des fonctionnaires**
 
@@ -23,15 +23,15 @@ Le **traitement indiciaire** est basé sur un barème commun à tous les fonctio
 
 ### **Le rôle de l'indice et du point d'indice**
 
-L’**indice** est un nombre entier attribué à chaque agent public suivant son grade et son ancienneté. Le **point d’indice** correspond à la valeur monétaire d’un point d'indice, fixé par décret. Pour calculer le traitement indiciaire, on multiplie l'indice majoré (qui inclut primes et avancements) par la valeur du point d'indice.
+L’**indice** est un nombre entier attribué à chaque agent public suivant son grade et son ancienneté. Le **point d’indice** correspond à la valeur monétaire d’un point d'indice, fixé par décret. Pour calculer le traitement indiciaire, on multiplie l'indice majoré par la valeur du point d'indice. Les primes s'ajoutent ensuite : elles ne sont pas comprises dans l'indice. Depuis le 1er juillet 2023, le point vaut 59,07 € brut par an, soit environ 4,92 € par mois ([Service Public](https://www.service-public.gouv.fr/particuliers/vosdroits/F461)).
 
 ### **Calcul du salaire basé sur le grade et l'ancienneté**
 
-Pour illustrer ce calcul, prenons un exemple pratique : supposons qu’un fonctionnaire au grade A avec un indice majoré de 500 et une valeur du point d’indice fixée à 58 € :
+Pour illustrer ce calcul, prenons un exemple pratique : un fonctionnaire de catégorie A dont l'indice majoré est de 500.
 
 -   Indice majoré = 500
--   Valeur du point d’indice = 58 €
--   Traitement indiciaire mensuel = 500 x 58 € = 29 000 € annuellement soit 2 416,67 € par mois
+-   Valeur annuelle du point d’indice = 59,0734 €
+-   Traitement indiciaire brut = 500 x 59,0734 € = 29 536,70 € par an, soit 2 461,39 € par mois
 
 Cela montre comment l'indice et la valeur du point sont déterminants dans la construction du traitement indiciaire.
 

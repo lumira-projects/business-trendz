@@ -2,7 +2,7 @@
 title: "Salaire médian France 2026 : chiffre INSEE, régions, secteurs et déciles"
 description: "Découvrez le salaire médian en France en 2026 (2 190 € net selon INSEE), avec déciles, régions, secteurs, écart femmes-hommes et comparaison Eurostat."
 pubDate: "2024-08-28T15:25:07.000Z"
-updatedDate: "2026-05-19T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 categories:
   - "Finance"
   - "Business"
@@ -16,7 +16,7 @@ Le salaire médian en France s'élève à **2 190 € nets par mois** en équiva
 
 ## Salaire médian en France en 2026 : le chiffre officiel et comment le lire
 
-Le **salaire médian net en France atteint 2 190 € par mois en EQTP** pour le secteur privé en 2024, dernière année disponible auprès de l'INSEE (publication Insee Première n°2079, octobre 2025). En brut, ce médian correspond à environ **2 884 € par mois**, soit un ratio brut/net standard de 76 %. La fonction publique présente un médian légèrement différent : 2 555 € net mensuel EQTP en 2023 selon l'INSEE, dernière année consolidée.
+Le **salaire médian net en France atteint 2 190 € par mois en EQTP** pour le secteur privé en 2024, dernière année disponible auprès de l'INSEE (publication Insee Première n°2079, octobre 2025). En brut, ce médian correspond à environ **2 884 € par mois**, soit un ratio brut/net standard de 76 %. Dans la fonction publique, le médian est plus élevé : 2 450 € net mensuel EQTP en 2024, selon l'[INSEE](https://www.insee.fr/fr/statistiques/7457170).
 
 Ce chiffre est calculé sur l'ensemble des salariés du privé, hors [apprentis](/salaire-alternance/), stagiaires et bénéficiaires de contrats aidés. Il intègre les primes, les avantages en nature et la participation, mais exclut les revenus du capital. L'**équivalent temps plein (EQTP)** signifie que les salariés à temps partiel sont ramenés à un volume horaire standardisé de 35 heures, ce qui permet la comparaison entre individus.
 
@@ -239,9 +239,9 @@ Le **salaire moyen net en EQTP atteint 2 652 € dans la fonction publique en 20
 | Ensemble fonction publique | 2 652 € |
 | Secteur privé | 2 735 € |
 
-Le **médian public est cependant plus élevé que le médian privé** : environ 2 290 € net mensuel EQTP dans la fonction publique en 2023, contre 2 183 € dans le privé la même année. Cette inversion entre moyenne et médiane s'explique par la **moindre dispersion des salaires publics** : les grilles indiciaires plafonnent les hauts salaires, ce qui tasse la moyenne sans pénaliser le médian.
+Le **médian public est cependant plus élevé que le médian privé** : 2 450 € net mensuel EQTP dans la fonction publique en 2024, contre 2 190 € dans le privé, selon l'[INSEE](https://www.insee.fr/fr/statistiques/7457170). Cette inversion entre moyenne et médiane s'explique par la **moindre dispersion des salaires publics** : les grilles indiciaires plafonnent les hauts salaires, ce qui tasse la moyenne sans pénaliser le médian.
 
-Le **rapport interdécile D9/D1 atteint 2,91 dans le privé en 2024** (son plus bas niveau depuis dix ans), contre environ 2,4 dans la fonction publique. Cela signifie qu'un cadre dirigeant du secteur privé gagne près de 3 fois plus qu'un employé en bas de l'échelle, contre 2,4 fois dans le public.
+Le **rapport interdécile D9/D1 atteint 2,91 dans le privé en 2024** (son plus bas niveau depuis dix ans), contre 2,3 dans la fonction publique. Cela signifie qu'un cadre dirigeant du secteur privé gagne près de 3 fois plus qu'un employé en bas de l'échelle, contre 2,3 fois dans le public.
 
 Le pouvoir d'achat du salaire net moyen a progressé de **3,2 % dans le privé entre 2013 et 2023**, contre seulement **1,2 % dans la fonction publique** sur la même décennie. Cette divergence reflète le gel prolongé du point d'indice de la fonction publique entre 2010 et 2022. Les revalorisations récentes (point d'indice +3,5 % en juillet 2022, +1,5 % en juillet 2023) n'ont pas encore comblé l'écart.
 
