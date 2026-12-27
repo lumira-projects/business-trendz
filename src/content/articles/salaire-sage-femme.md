@@ -113,7 +113,7 @@ Il n'existe pas de grille nationale unique dans le privé. Le salaire dépend de
 
 Une sage-femme libérale tirait de son cabinet un revenu moyen de 36 900 € en 2021, soit environ 3 075 € par mois avant impôt. C'est le dernier chiffre de la DREES, publié en septembre 2026 et [détaillé par le cabinet Contomed](https://www.contomed.fr/salaire-sage-femme-liberale/).
 
-En comptant les salaires de celles qui exercent aussi en établissement, le revenu d'activité moyen atteignait [42 200 €, en hausse de 6,3 % par an entre 2017 et 2021](https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260915_revenu-des-professionnels-de-sante-liberaux) hors inflation. C'est une progression plus rapide que celle des infirmières (3 %) ou des kinésithérapeutes (1,4 %).
+En comptant les salaires de celles qui exercent aussi en établissement, le revenu d'activité moyen atteignait [42 200 €, en hausse de 6,3 % par an entre 2017 et 2021](https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260915_revenu-des-professionnels-de-sante-liberaux) hors inflation. C'est une progression plus rapide que celle des infirmières (3 %) ou des kinésithérapeutes (1,4 %), dont nous détaillons les [revenus en libéral et à l'hôpital](/salaire-kine/).
 
 ### Honoraires et revenu : deux chiffres à ne pas confondre
 
