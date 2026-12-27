@@ -2,7 +2,7 @@
 title: "Mentions légales"
 description: "Propriétaire du site :"
 pubDate: "2024-07-09T14:03:53.000Z"
-updatedDate: "2026-05-16T12:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 ---
 
 **Propriétaire du site :**  
@@ -19,7 +19,10 @@ Paris, 75002
 France
 
 **Hébergement :**  
-Le site business-trendz.com est hébergé par OVH, dont le siège social est situé à [ovh.com](ovh.com).
+Le site business-trendz.com est hébergé par Cloudflare, Inc.  
+101 Townsend St, San Francisco, CA 94107, États-Unis  
+Téléphone : +1 (650) 319-8930  
+Site web : [cloudflare.com](https://www.cloudflare.com/fr-fr/)
 
 **Protection des données personnelles :**  
 Conformément au Règlement Général sur la Protection des Données (RGPD) et à la loi Informatique et Libertés, vous disposez des droits d’accès, de rectification, de suppression, et d’opposition aux données personnelles vous concernant. Pour exercer ces droits, vous pouvez adresser votre demande à l’adresse email contact@business-trendz.com ou par courrier postal à l'adresse indiquée ci-dessus, accompagnée d’une copie d’un titre d’identité.
