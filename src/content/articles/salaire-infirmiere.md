@@ -76,7 +76,12 @@ Des augmentations ont été accordées suite à diverses réformes visant à rev
 
 ### **Effets des changements d’indices**
 
-En fonction des changements de points d'indice, une réévaluation des salaires a été mise en place. Cela peut se traduire par une **augmentation de plusieurs centaines d'euros par an**, indiquant une volonté de reconnaitre l'importance des soignants dans le système de santé.
+À l'hôpital public, le traitement brut est égal à l'indice majoré multiplié par la valeur du point d'indice. Les deux dernières hausses générales datent de 2023 et 2024, selon la [Fédération hospitalière de France](https://www.fhf.fr/expertises/ressources-humaines/personnel-non-medical/augmentation-du-point-dindice-et-attribution-de-points-dindice-majore) :
+
+-   **1er juillet 2023** : la valeur du point augmente de 1,5 %. Pour un traitement de 2 000 € brut par mois, cela représente 30 € de plus par mois, soit 360 € brut par an.
+-   **1er janvier 2024** : chaque agent reçoit 5 points d'indice supplémentaires, soit environ 24,61 € brut par mois à temps plein, ou 295 € brut par an.
+
+La valeur du point est [restée stable depuis juillet 2023](https://www.fonction-publique.gouv.fr/files/files/publications/stats-rapides/itb_gi_2026_t2.pdf), à 4,92 € brut par mois, selon les dernières données de la DGAFP (deuxième trimestre 2026).
 
 ### **Bonus et compensations additionnelles**
 
@@ -84,7 +89,7 @@ Au-delà du salaire de base, divers **bonus** viennent compléter la rémunérat
 
 -   **Primes de nuit** : À l'hôpital public, chaque heure travaillée entre 21 h et 6 h est majorée de [25 % du traitement brut horaire](https://www.fhf.fr/expertises/ressources-humaines/personnel-non-medical/un-nouveau-mecanisme-dindemnisation-du-travail-de-nuit-entre-en-vigueur-au-1er-janvier-2024), indemnité de résidence comprise, depuis le 1er janvier 2024. Hors indemnité de résidence, une infirmière du 1er grade touche ainsi environ 3,21 € à 5,50 € brut de plus par heure, soit 29 € à 50 € pour une nuit de neuf heures. Dans le privé, la majoration dépend de la convention collective.
 -   **Travail le dimanche et les jours fériés** : À l'hôpital public, une indemnité forfaitaire de [60 € brut pour 8 heures de travail](https://jobpublic.fr/blog/indemnite-de-nuit-a-lhopital-dimanches-et-jours-feries) s'applique [depuis le 1er janvier 2024](https://www.weka.fr/actualite/fonction-publique-hospitaliere/article_juridique/fonction-publique-hospitaliere-quelle-revalorisation-de-la-remuneration-en-2024-179515/). Elle est calculée au prorata pour une durée différente, soit 30 € pour 4 heures. Dans le privé, la compensation dépend de la convention collective.
--   **Prime d'installation** : Dans certaines régions, les nouveaux arrivants peuvent bénéficier d'une prime unique pour les encourager à s'installer.
+-   **Prime spéciale d'installation** : Les [fonctionnaires hospitaliers](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000699835) qui débutent en Île-de-France ou dans l'agglomération lilloise peuvent la recevoir une seule fois, sous conditions. Son montant est d'[environ 2 146 € brut, et jusqu'à 2 211 €](https://jobpublic.fr/blog/prime-speciale-dinstallation-montant-et-conditions) avec l'indemnité de résidence. Elle n'est pas due si l'agent bénéficie d'un logement concédé par nécessité absolue de service.
 
 ## **Comparaison secteur public vs secteur privé**
 
