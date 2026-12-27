@@ -2,7 +2,7 @@
 title: "Salaire des infirmières en France en 2024 : tout savoir"
 description: "Les salaires des infirmières en France sont influencés par plusieurs facteurs allant de l'expérience, la spécialisation, jusqu'au type d'établissement de santé."
 pubDate: "2024-08-26T15:30:28.000Z"
-updatedDate: "2026-12-24T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Entreprise"
@@ -39,7 +39,7 @@ Sources : grille 2026 de [Juristique](https://www.juristique.org/salaires-foncti
 
 Une infirmière débute donc à environ 2 186 € brut par mois avec le CTI et atteint environ 3 579 € au dernier échelon du 1er grade. Dans le privé, la progression dépend de la convention collective et de l'employeur.
 
-À titre de repère, le [salaire médian français](/salaire-median-france/) est de 2 190 € net par mois dans le secteur privé en 2024. La plupart des infirmiers gagnent davantage : en 2023, leur salaire net médian atteignait 2 804 € à l'hôpital public et 2 527 € en clinique privée, selon la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf). À l'hôpital public, environ neuf infirmiers sur dix touchaient plus de 2 201 € net, toutes anciennetés confondues.
+À titre de repère, le [salaire médian français](/salaire-median-france/) est de 2 238 € net par mois dans le secteur privé en 2025. La plupart des infirmiers gagnent davantage : en 2023, leur salaire net médian atteignait 2 804 € à l'hôpital public et 2 527 € en clinique privée, selon la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf). À l'hôpital public, environ neuf infirmiers sur dix touchaient plus de 2 201 € net, toutes anciennetés confondues.
 
 ### **La spécialisation**
 

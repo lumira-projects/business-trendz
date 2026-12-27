@@ -2,7 +2,7 @@
 title: "Salaire notaire : combien gagne-t-on en France ?"
 description: "Salaire notaire : 189 600 € de résultat annuel moyen en libéral, 4 337 € brut par mois au minimum pour un salarié. Grille 2026 et revenus des débutants."
 pubDate: "2026-12-24T00:00:00.000Z"
-updatedDate: "2026-12-24T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -36,7 +36,7 @@ Le revenu d'un notaire dépend d'abord de sa place dans l'office : propriétaire
 </div>
 </figure>
 
-Au 31 octobre 2025, la France comptait [12 361 notaires libéraux répartis dans 7 175 offices](https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-02/26a03.pdf). Même le minimum du notaire salarié, 4 337 € brut par mois, dépasse nettement le [salaire médian français](/salaire-median-france/), d'environ 2 884 € brut.
+Au 31 octobre 2025, la France comptait [12 361 notaires libéraux répartis dans 7 175 offices](https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-02/26a03.pdf). Même le minimum du notaire salarié, 4 337 € brut par mois, dépasse nettement le [salaire médian français](/salaire-median-france/), d'environ 2 955 € brut dans le privé en 2025.
 
 ## Combien gagne un notaire libéral ?
 
