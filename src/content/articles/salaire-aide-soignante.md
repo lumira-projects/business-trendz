@@ -109,7 +109,9 @@ Le lieu de travail joue également un rôle crucial dans la détermination du sa
 
 ### **Île-de-France**
 
-Les aide-soignantes travaillant en **Île-de-France** bénéficient souvent de primes géographiques atteignant jusqu'à 200 euros par mois.
+En **Île-de-France**, une aide-soignante de l'hôpital public peut toucher une indemnité de résidence, égale à [0 %, 1 % ou 3 % du traitement brut](https://www.justice.fr/fiche/indemnite-residence-fonction-publique) selon la commune où elle travaille. Au taux de 3 %, elle représente environ 55 € brut par mois au 1er échelon de la classe normale et 76 € au 11e. Cette indemnité n'est pas propre à la région : elle existe [partout en France, selon le classement des communes](https://www.fonction-publique.gouv.fr/etre-agent-public/ma-remuneration/le-traitement-indiciaire-brut/lindemnite-de-residence).
+
+Les fonctionnaires hospitaliers qui débutent en Île-de-France peuvent aussi recevoir, sous conditions, la [prime spéciale d'installation](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000699835). Versée une seule fois, elle s'élève à [environ 2 146 € brut, et jusqu'à 2 211 €](https://jobpublic.fr/blog/prime-speciale-dinstallation-montant-et-conditions) avec l'indemnité de résidence.
 
 ### **Provinces**
 
