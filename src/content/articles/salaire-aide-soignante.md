@@ -2,7 +2,7 @@
 title: "Le salaire des aides-soignantes en France : Ce qu'il faut savoir"
 description: "Salaire d'une aide-soignante : environ 2 139 € brut par mois en début de carrière à l'hôpital public, évolution, écarts public et privé, primes."
 pubDate: "2024-11-30T18:56:07.000Z"
-updatedDate: "2026-12-26T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Finance"
@@ -28,7 +28,7 @@ L'évolution du salaire d'une aide-soignante en France est déterminée par plus
 
 ### **Aide-soignante débutante**
 
-Aucune aide-soignante à temps plein ne peut gagner moins que le [SMIC](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), soit 1 897,35 € brut ou environ 1 502 € net par mois en décembre 2026. À l'hôpital public, une débutante titulaire touche environ 2 139 € brut avec le CTI, avant la prime de sujétion. Ces montants sont à mettre en perspective avec le [salaire médian en France en 2024](/salaire-median-france/), qui atteint 2 190 € net mensuel pour le secteur privé : une aide-soignante débutante se situe en dessous de la médiane nationale.
+Aucune aide-soignante à temps plein ne peut gagner moins que le [SMIC](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300), soit 1 897,35 € brut ou environ 1 502 € net par mois en décembre 2026. À l'hôpital public, une débutante titulaire touche environ 2 139 € brut avec le CTI, avant la prime de sujétion. Ces montants sont à mettre en perspective avec le [salaire médian en France](/salaire-median-france/), de 2 238 € net par mois dans le secteur privé en 2025 : une aide-soignante débutante se situe en dessous de la médiane nationale.
 
 ### **Aide-soignante expérimentée**
 

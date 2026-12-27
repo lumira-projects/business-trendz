@@ -2,7 +2,7 @@
 title: "Salaire vétérinaire : combien gagne-t-on en France ?"
 description: "Salaire vétérinaire : 2 730 € brut par mois minimum pour un salarié débutant, 81 672 € par an en moyenne en libéral. Grille 2026, hausse 2027 et écarts."
 pubDate: "2026-12-26T00:00:00.000Z"
-updatedDate: "2026-12-26T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -38,7 +38,7 @@ Il dépend d'abord du statut : salarié d'une clinique, libéral ou agent de l'�
 </div>
 </figure>
 
-En moyenne, un vétérinaire salarié d'une clinique gagne 41 500 € net par an en équivalent temps plein, soit environ 3 460 € par mois. Ce chiffre de 2024 vient de l'Atlas démographique de l'Ordre national des vétérinaires, [détaillé par La Dépêche vétérinaire](https://www.depecheveterinaire.com/demographie-de-la-profession-veterinaire-la-croissance-se-poursuit_679D4E7FB768A566.html). Il dépasse nettement le [salaire médian en France](/salaire-median-france/), de 2 190 € net par mois dans le privé.
+En moyenne, un vétérinaire salarié d'une clinique gagne 41 500 € net par an en équivalent temps plein, soit environ 3 460 € par mois. Ce chiffre de 2024 vient de l'Atlas démographique de l'Ordre national des vétérinaires, [détaillé par La Dépêche vétérinaire](https://www.depecheveterinaire.com/demographie-de-la-profession-veterinaire-la-croissance-se-poursuit_679D4E7FB768A566.html). Il dépasse nettement le [salaire médian en France](/salaire-median-france/), de 2 238 € net par mois dans le privé en 2025.
 
 Les salariés représentent 42 % des inscrits à l'Ordre et les libéraux 57 %, selon la même source.
 
@@ -173,7 +173,7 @@ En libéral, les vétérinaires qui soignent uniquement ou surtout des animaux d
 
 ### Est-ce que les vétérinaires gagnent bien leur vie ?
 
-Oui par rapport à l'ensemble des salariés : un vétérinaire salarié touche en moyenne 3 460 € net par mois en équivalent temps plein, contre un salaire médian de 2 190 € net dans le privé. Il faut toutefois rapporter ce montant à la longueur des études, aux gardes et aux astreintes. Les débuts sont plus modestes, avec un minimum de 2 730 € brut par mois au contrat en heures.
+Oui par rapport à l'ensemble des salariés : un vétérinaire salarié touche en moyenne 3 460 € net par mois en équivalent temps plein, contre un salaire médian de 2 238 € net dans le privé en 2025. Il faut toutefois rapporter ce montant à la longueur des études, aux gardes et aux astreintes. Les débuts sont plus modestes, avec un minimum de 2 730 € brut par mois au contrat en heures.
 
 ### Quel est le salaire net d'un vétérinaire débutant ?
 

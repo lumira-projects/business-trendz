@@ -2,7 +2,7 @@
 title: "Salaire avocat : combien gagne un avocat en France ?"
 description: "Salaire avocat : 50 495 € net par an en revenu médian, 31 085 € avant 2 ans d'exercice. Revenus par ancienneté, statut et barreau, écart femmes-hommes."
 pubDate: "2026-12-24T00:00:00.000Z"
-updatedDate: "2026-12-24T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -38,7 +38,7 @@ Le revenu moyen d'un avocat est de 86 655 € par an, mais le revenu médian de 
 
 L'écart entre médiane et moyenne s'explique par la concentration des revenus. En 2023, les 13 % d'avocats les mieux rémunérés (au moins 135 225 € par an) percevaient [la moitié du revenu total de la profession](https://www.cnbf.fr/wp-content/uploads/2026/05/CNBF-Rapport-2024.pdf).
 
-À l'autre bout, un quart des avocats déclarait moins de 27 761 €. Ce seuil, environ 2 310 € par mois, dépasse à peine le [salaire médian français](/salaire-median-france/) de 2 190 € net.
+À l'autre bout, un quart des avocats déclarait moins de 27 761 €. Ce seuil, environ 2 310 € par mois, dépasse à peine le [salaire médian français](/salaire-median-france/), de 2 238 € net dans le privé en 2025.
 
 D'autres sources affichent 52 148 € de médiane et 88 536 € de moyenne. Ce sont les [chiffres-clés 2026 du CNB](https://cnb.avocat.fr/chiffres-cles-2026-de-la-profession-d-avocat), qui correspondent aux revenus de 2023.
 

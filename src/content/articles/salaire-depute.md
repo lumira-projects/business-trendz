@@ -2,7 +2,7 @@
 title: "Salaire député : combien gagne-t-on en France ?"
 description: "Salaire député : 7 637 € brut et 5 953 € net par mois avant impôt. Détail de l'indemnité, frais de mandat, avantages, retraite et comparaison avec un ministre."
 pubDate: "2026-12-26T00:00:00.000Z"
-updatedDate: "2026-12-26T00:00:00.000Z"
+updatedDate: "2026-12-27T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -128,7 +128,7 @@ Un député gagne autant qu'un sénateur en brut, moins qu'un ministre et moins 
 
 Les montants des ministres viennent de [Public Sénat](https://www.publicsenat.fr/actualites/politique/montants-modalites-comment-est-fixee-la-remuneration-des-ministres), comme ceux des [maires](https://www.publicsenat.fr/actualites/politique/municipales-2026-combien-touche-un-maire-dans-lexercice-de-son-mandat). Le [Parlement européen](https://www.europarl.europa.eu/meps/en/about/meps) publie ceux de ses membres.
 
-Par rapport au [salaire médian en France](/salaire-median-france/), de 2 190 € net par mois dans le privé en 2024, l'indemnité nette d'un député est 2,7 fois plus élevée.
+Par rapport au [salaire médian en France](/salaire-median-france/), de 2 238 € net par mois dans le privé en 2025, l'indemnité nette d'un député est 2,7 fois plus élevée.
 
 ## Ce qu'il faut retenir
 
