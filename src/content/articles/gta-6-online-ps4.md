@@ -113,13 +113,3 @@ Oui. Rockstar propose une migration de profil depuis le menu Pause de la version
 ### Les joueurs PS4 et PS5 peuvent-ils jouer ensemble à GTA Online ?
 
 Non. Les versions PS4 et PS5 de GTA Online sont séparées et Rockstar précise que la migration n'ouvre pas de jeu croisé. Si vous voulez rejoindre des amis passés sur PS5, il faut passer vous aussi sur PS5. À l'inverse, si vos amis sont restés sur PS4, mieux vaut attendre avant de migrer votre personnage.
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"Peut-on jouer à GTA 6 sur PS4 avec un abonnement PlayStation Plus ?","acceptedAnswer":{"@type":"Answer","text":"Non. Aucun abonnement ne rend GTA 6 jouable sur PS4. Le jeu n'existe que sur PS5 et PS5 Pro côté PlayStation. Le streaming dans le cloud est réservé à la PS5 et au PS Portal, avec PlayStation Plus Premium, d'après la fiche officielle du jeu. La PS4 ne peut pas lancer le jeu, même en streaming."}},
-{"@type":"Question","name":"GTA 6 a-t-il un mode multijoueur ?","acceptedAnswer":{"@type":"Answer","text":"Pas pour l'instant. La fiche PlayStation présente GTA 6 comme une expérience solo pour un joueur, et Rockstar n'a annoncé aucune date pour un mode en ligne. Des médias évoquent 2027, mais sans confirmation officielle. Pour jouer en ligne avec d'autres joueurs, GTA Online, le multijoueur de GTA 5, reste l'option disponible."}},
-{"@type":"Question","name":"GTA Online va-t-il fermer sur PS4 ?","acceptedAnswer":{"@type":"Answer","text":"Rockstar n'a annoncé aucune date d'arrêt de GTA Online sur PS4 à ce jour. Le service fonctionne toujours et a reçu sa mise à jour hivernale en décembre 2026. Un précédent existe toutefois : GTA Online a fermé sur PS3 et Xbox 360 en décembre 2021. Une fermeture future sur PS4 n'est donc pas exclue."}},
-{"@type":"Question","name":"Peut-on transférer son personnage GTA Online de PS4 à PS5 ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Rockstar propose une migration de profil depuis le menu Pause de la version PS5 de GTA 5. Un seul profil peut être transféré, sans progression croisée ni jeu croisé, et le personnage n'est plus accessible sur PS4 ensuite. Depuis juin 2026, la version PS5 de GTA 5 est gratuite pour les possesseurs de la version PS4."}},
-{"@type":"Question","name":"Les joueurs PS4 et PS5 peuvent-ils jouer ensemble à GTA Online ?","acceptedAnswer":{"@type":"Answer","text":"Non. Les versions PS4 et PS5 de GTA Online sont séparées et Rockstar précise que la migration n'ouvre pas de jeu croisé. Si vous voulez rejoindre des amis passés sur PS5, il faut passer vous aussi sur PS5. À l'inverse, si vos amis sont restés sur PS4, mieux vaut attendre avant de migrer votre personnage."}}
-]}
-</script>

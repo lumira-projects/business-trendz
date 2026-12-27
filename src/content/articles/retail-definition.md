@@ -121,14 +121,16 @@ L'essor du commerce en ligne a poussé les acteurs du retail à adopter une appr
 -   Solution de commerce omnicanal pour une expérience client fluide.
 -   Vision précise et en temps réel des flux logistiques.
 
-## **FAQ du Retail**
+## FAQ du Retail
 
-### **Qu'est-ce que le New Retail ?**
+### Qu'est-ce que le New Retail ?
 
 Le New Retail combine les pratiques phygitales et omnicanales pour offrir une expérience client enrichie et fluide.
 
-### **Qu'est-ce qu’une stratégie omnicanale ?**
+### Qu'est-ce qu’une stratégie omnicanale ?
 
 Une stratégie omnicanale utilise tous les canaux commerciaux pour offrir une expérience client cohérente et sans friction, intégrant à la fois les points de vente physiques et les plateformes digitales.
+
+---
 
 Le secteur du retail est en constante évolution, s'adaptant aux nouvelles attentes des consommateurs et aux avancées technologiques. Qu'il s'agisse de personnalisation, d'optimisation de la supply-chain ou d'intégration omnicanale, les solutions et tendances actuelles montrent que le retail est bien plus que la simple vente au détail.

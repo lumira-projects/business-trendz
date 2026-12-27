@@ -118,13 +118,3 @@ La fiche du PlayStation Store indique que GTA 6 est un jeu solo jouable hors lig
 ### La DualSense apporte-t-elle quelque chose dans GTA 6 ?
 
 Oui. La fiche PlayStation Store indique que GTA 6 prend en charge les vibrations et les effets de gâchette de la manette DualSense. Rockstar et Sony n'ont pas détaillé publiquement l'usage précis de ces fonctions en jeu.
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"GTA 6 tourne-t-il à 60 images par seconde sur PS5 Pro ?","acceptedAnswer":{"@type":"Answer","text":"Non. D'après l'analyse de Digital Foundry rapportée par Push Square, GTA 6 propose un seul mode à 30 images par seconde sur PS5 comme sur PS5 Pro, sans option graphique à choisir. L'avantage de la PS5 Pro tient à une image plus nette, reconstruite proche de la 4K grâce au PSSR, et à des 30 images par seconde beaucoup plus stables que sur la PS5 standard."}},
-{"@type":"Question","name":"GTA 6 est-il jouable sur PS4 ?","acceptedAnswer":{"@type":"Answer","text":"Non. GTA 6 est sorti uniquement sur PS5 et Xbox Series X|S. La fiche du PlayStation Store ne liste que la PS5 comme plateforme. Un joueur PS4 doit passer à une PS5 ou à une Xbox Series X|S pour y jouer. Le jeu en ligne GTA Online, lui, reste un titre distinct, issu de GTA 5."}},
-{"@type":"Question","name":"Combien coûte GTA 6 sur le PlayStation Store ?","acceptedAnswer":{"@type":"Answer","text":"Sur le PlayStation Store français, l'édition standard coûte 79,99 € et l'édition Ultimate 99,99 €. L'Ultimate ajoute notamment plusieurs véhicules, deux ateliers de tuning exclusifs, une planque de gang, des tenues et des armes. Ces prix peuvent changer lors des promotions : vérifiez la fiche avant d'acheter, et comparez avec les versions physiques vendues en magasin."}},
-{"@type":"Question","name":"Faut-il PlayStation Plus pour jouer à GTA 6 sur PS5 ?","acceptedAnswer":{"@type":"Answer","text":"La fiche du PlayStation Store indique que GTA 6 est un jeu solo jouable hors ligne. Un abonnement n'est donc pas nécessaire pour l'histoire, même si certaines fonctions peuvent demander une connexion internet et un compte Rockstar Games. PlayStation Plus Premium est en revanche requis pour lancer le jeu en streaming cloud sur PS5 ou PlayStation Portal."}},
-{"@type":"Question","name":"La DualSense apporte-t-elle quelque chose dans GTA 6 ?","acceptedAnswer":{"@type":"Answer","text":"Oui. La fiche PlayStation Store indique que GTA 6 prend en charge les vibrations et les effets de gâchette de la manette DualSense. Rockstar et Sony n'ont pas détaillé publiquement l'usage précis de ces fonctions en jeu."}}
-]}
-</script>

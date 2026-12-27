@@ -220,103 +220,38 @@ Voici des retours concrets d'utilisateurs réguliers de l'ENT Rouen.
 
 ## FAQ : questions fréquentes sur l'ENT Rouen
 
-### 1. Je n'arrive pas à me connecter à l'ENT Rouen, que faire ?
+### Je n'arrive pas à me connecter à l'ENT Rouen, que faire ?
 
 Vérifiez que vous utilisez votre adresse e-mail universitaire complète comme identifiant (`prenom.nom@etu.univ-rouen.fr`). Si vous avez oublié votre mot de passe, cliquez sur **"Mot de passe oublié"** sur la page de connexion. Si le problème persiste, contactez le support via support@univ-rouen.fr ou le formulaire d'assistance.
 
-### 2. Mon emploi du temps ne s'affiche pas correctement, que faire ?
+### Mon emploi du temps ne s'affiche pas correctement, que faire ?
 
 Videz le cache de votre navigateur (Ctrl+Maj+Suppr). Vérifiez que vos inscriptions pédagogiques ont été validées auprès du secrétariat. Si le problème persiste, synchronisez l'emploi du temps avec Google Calendar via le flux iCal pour avoir une version de secours.
 
-### 3. Je ne vois pas mes notes dans l'ENT Rouen, est-ce normal ?
+### Je ne vois pas mes notes dans l'ENT Rouen, est-ce normal ?
 
 Oui, les enseignants publient les notes à des moments différents. Vérifiez régulièrement votre espace étudiant. Si les résultats n'apparaissent pas après une semaine, contactez directement l'enseignant via la messagerie ENT ou le secrétariat de votre filière.
 
-### 4. Comment télécharger l'application mobile My U.Rouen ?
+### Comment télécharger l'application mobile My U.Rouen ?
 
 Recherchez "My U.Rouen" sur l'App Store (iPhone) ou Google Play (Android). L'application est gratuite et officielle. Elle utilise les mêmes identifiants que la version web de l'ENT Rouen.
 
-### 5. Comment synchroniser l'emploi du temps ENT Rouen avec Google Calendar ?
+### Comment synchroniser l'emploi du temps ENT Rouen avec Google Calendar ?
 
 Depuis l'ENT Rouen, accédez à la section "Emploi du temps", puis cherchez l'option "Exporter" ou "Abonnement iCal". Copiez le lien généré. Dans Google Calendar, cliquez sur "Autres agendas" → "Depuis une URL" → collez le lien. La mise à jour est automatique.
 
-### 6. Puis-je utiliser l'ENT Rouen sur smartphone ?
+### Puis-je utiliser l'ENT Rouen sur smartphone ?
 
 Oui. Deux options s'offrent à vous : le navigateur mobile ou l'application officielle **My U.Rouen**. L'application est recommandée pour les usages du quotidien (emploi du temps, notes, messagerie).
 
-### 7. Que faire en cas de message d'erreur lors de l'accès à une ressource ?
+### Que faire en cas de message d'erreur lors de l'accès à une ressource ?
 
 Essayez d'abord avec un autre navigateur (Chrome ou Firefox). Si l'erreur persiste, signalez-le au support technique avec une capture d'écran. Précisez l'URL de la ressource et le code d'erreur affiché.
 
-### 8. Comment contacter le support technique de l'ENT Rouen ?
+### Comment contacter le support technique de l'ENT Rouen ?
 
 Envoyez un e-mail à support@univ-rouen.fr, appelez le 02 35 14 60 00 (lundi-vendredi, 9h–17h), ou utilisez le formulaire de contact disponible sur ent-wayf.normandie-univ.fr/contacts.html. Décrivez précisément le problème et joignez une capture d'écran si possible.
 
-### 9. Mes données personnelles sont-elles protégées sur l'ENT Rouen ?
+### Mes données personnelles sont-elles protégées sur l'ENT Rouen ?
 
 Oui. L'Université de Rouen est soumise au RGPD. Vos données ne sont utilisées que pour la gestion pédagogique et administrative. Vous pouvez exercer vos droits (accès, rectification, suppression) en contactant le Délégué à la Protection des Données de l'université.
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Je n'arrive pas à me connecter à l'ENT Rouen, que faire ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Vérifiez que vous utilisez votre adresse e-mail universitaire complète comme identifiant (prenom.nom@etu.univ-rouen.fr). Si vous avez oublié votre mot de passe, cliquez sur \"Mot de passe oublié\" sur la page de connexion. Si le problème persiste, contactez le support via support@univ-rouen.fr ou le formulaire d'assistance en ligne."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Comment télécharger l'application mobile My U.Rouen ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Recherchez \"My U.Rouen\" sur l'App Store (iPhone) ou Google Play (Android). L'application est gratuite et officielle. Elle utilise les mêmes identifiants que la version web de l'ENT Rouen."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Comment synchroniser l'emploi du temps ENT Rouen avec Google Calendar ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Depuis l'ENT Rouen, accédez à la section \"Emploi du temps\", puis cherchez l'option \"Exporter\" ou \"Abonnement iCal\". Copiez le lien généré. Dans Google Calendar, cliquez sur \"Autres agendas\" → \"Depuis une URL\" → collez le lien. La mise à jour est automatique."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Puis-je utiliser l'ENT Rouen sur smartphone ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. Deux options s'offrent à vous : le navigateur mobile ou l'application officielle My U.Rouen. L'application est recommandée pour les usages du quotidien (emploi du temps, notes, messagerie)."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Mes données personnelles sont-elles protégées sur l'ENT Rouen ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. L'Université de Rouen est soumise au RGPD. Vos données ne sont utilisées que pour la gestion pédagogique et administrative. Vous pouvez exercer vos droits (accès, rectification, suppression) en contactant le Délégué à la Protection des Données de l'université."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Je ne vois pas mes notes dans l'ENT Rouen, est-ce normal ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui, les enseignants publient les notes à des moments différents. Vérifiez régulièrement votre espace étudiant. Si les résultats n'apparaissent pas après une semaine, contactez directement l'enseignant via la messagerie ENT ou le secrétariat de votre filière."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Comment contacter le support technique de l'ENT Rouen ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Envoyez un e-mail à support@univ-rouen.fr, appelez le 02 35 14 60 00 (lundi-vendredi, 9h-17h), ou utilisez le formulaire de contact disponible sur le site de l'université. Décrivez précisément le problème et joignez une capture d'écran si possible."
-      }
-    }
-  ]
-}
-</script>

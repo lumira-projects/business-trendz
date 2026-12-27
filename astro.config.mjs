@@ -1,6 +1,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync } from 'node:fs';
+import rehypeFaqSchema from './src/lib/rehype-faq-schema.mjs';
 
 // Date de dernière modification de chaque article (updatedDate, sinon pubDate),
 // pour renseigner <lastmod> dans le sitemap.
@@ -25,6 +26,7 @@ export default defineConfig({
     format: 'directory',
   },
   markdown: {
+    rehypePlugins: [rehypeFaqSchema],
     shikiConfig: {
       theme: 'github-light',
       wrap: true,
