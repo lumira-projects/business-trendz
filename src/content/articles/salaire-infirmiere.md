@@ -69,7 +69,7 @@ Sources : grilles 2026 de [Juristique](https://www.juristique.org/salaires-fonct
 
 ### **Récentes réévaluations salariales**
 
-Des augmentations ont été accordées suite à diverses réformes visant à revaloriser les salaires des professions médicales et paramédicales, dont le [salaire des sages-femmes](/salaire-sage-femme/). Par exemple :
+Des augmentations ont été accordées suite à diverses réformes visant à revaloriser les salaires des professions médicales et paramédicales, dont le [salaire des sages-femmes](/salaire-sage-femme/) et celui des [orthophonistes hospitalières](/salaire-orthophoniste/). Par exemple :
 
 -   Octroi de primes spécifiques telles que la **prime Ségur**, liée aux accords de juin 2020, qui offre une augmentation de 183 euros nets mensuels.
 -   Révision des points d'indice dans la fonction publique hospitalière, entraînant une **augmentation générale des salaires**.
