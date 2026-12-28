@@ -69,7 +69,7 @@ Différentes primes et indemnités peuvent influencer le salaire d’une aide-so
 
 ### **Prime Segur**
 
-Mise en place pour revaloriser les métiers du soin suite à la pandémie de COVID-19, la **prime Segur** prend la forme, à l'hôpital public, d'un complément de traitement indiciaire de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461), soit environ 183 € net.
+Mise en place pour revaloriser les métiers du soin suite à la pandémie de COVID-19, la **prime Segur** prend la forme, à l'hôpital public, d'un complément de traitement indiciaire de [241,21 € brut par mois](https://www.service-public.gouv.fr/particuliers/vosdroits/F461), soit environ 183 € net. Il entre aussi dans le [salaire d'un ambulancier](/salaire-ambulancier/) à l'hôpital public.
 
 ### **Prime spéciale de sujétion**
 
