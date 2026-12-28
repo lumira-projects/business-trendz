@@ -1,6 +1,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { readdirSync, readFileSync } from 'node:fs';
+import { rehypeHeadingIds } from '@astrojs/markdown-remark';
+import rehypeToc from './src/lib/rehype-toc.mjs';
 import rehypeFaqSchema from './src/lib/rehype-faq-schema.mjs';
 
 // Date de dernière modification de chaque article (updatedDate, sinon pubDate),
@@ -26,7 +28,7 @@ export default defineConfig({
     format: 'directory',
   },
   markdown: {
-    rehypePlugins: [rehypeFaqSchema],
+    rehypePlugins: [rehypeHeadingIds, rehypeToc, rehypeFaqSchema],
     shikiConfig: {
       theme: 'github-light',
       wrap: true,
