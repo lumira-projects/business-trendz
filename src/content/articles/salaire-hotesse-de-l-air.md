@@ -29,7 +29,7 @@ L'**expérience** est un facteur crucial dans la détermination du salaire d'une
 
 ### **Compagnies aériennes : majeures vs low-cost**
 
-Les **salaires** varient grandement selon la compagnie aérienne. Par exemple, les compagnies aériennes majeures comme **Air France** offrent généralement des salaires plus élevés comparativement aux compagnies **low-cost** telles que Ryanair ou Transavia.
+Les **salaires** varient grandement selon la compagnie aérienne, comme le [salaire d'un pilote de ligne](/salaire-pilote-de-ligne/). Par exemple, les compagnies aériennes majeures comme **Air France** offrent généralement des salaires plus élevés comparativement aux compagnies **low-cost** telles que Ryanair ou Transavia.
 
 #### **Air France**
 
