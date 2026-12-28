@@ -69,7 +69,7 @@ Outre le traitement indiciaire, plusieurs autres facteurs influencent la rémun�
 
 ### **Indemnités et primes**
 
-**Elles représentent** une part non négligeable du salaire des fonctionnaires. Elles peuvent être compensatoires, liées à la performance ou relatives aux risques associés à certaines fonctions.
+**Elles représentent** une part non négligeable du salaire des fonctionnaires. Elles peuvent être compensatoires, liées à la performance ou relatives aux risques associés à certaines fonctions, comme l'indemnité de feu, égale à 25 % du traitement, qui s'ajoute au [salaire d'un pompier professionnel](/salaire-pompier/).
 
 ### **Prestations familiales**
 
