@@ -97,7 +97,7 @@ En secteur 1, l'Assurance maladie [prend en charge une partie des cotisations so
 
 ## Quel est le salaire d'un médecin généraliste salarié à l'hôpital ?
 
-Un praticien hospitalier à temps plein débute à 4 634 € brut par mois et termine à 9 368 € brut, hors gardes et primes. La grille est la même pour toutes les spécialités, y compris la médecine générale et la [pharmacie hospitalière](/salaire-pharmacien/).
+Un praticien hospitalier à temps plein débute à 4 634 € brut par mois et termine à 9 368 € brut, hors gardes et primes. La grille est la même pour toutes les spécialités, y compris la médecine générale, la [chirurgie](/salaire-chirurgien/) et la [pharmacie hospitalière](/salaire-pharmacien/).
 
 | Échelon | Ancienneté à l'entrée dans l'échelon | Brut mensuel |
 |---|---|---|
