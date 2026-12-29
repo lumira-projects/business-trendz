@@ -138,4 +138,4 @@ Pour un développeur fullstack freelance à Paris, l'étude 2026 de Hays relève
 
 ### Quelle formation pour devenir développeur web ?
 
-Welcome to the Jungle cite plusieurs voies : BTS ou DUT en informatique, licence ou master en informatique ou multimédia, école d'ingénieurs avec spécialisation informatique, ou formations courtes dans des écoles dédiées au développement web. Le diplôme joue surtout à l'embauche : ensuite, l'expérience, les projets réalisés et la maîtrise des technologies recherchées pèsent davantage sur le salaire.
+Welcome to the Jungle cite plusieurs voies : BTS ou DUT en informatique, licence ou master en informatique ou multimédia, école d'ingénieurs avec spécialisation informatique (voir le [salaire d'un ingénieur](/salaire-ingenieur/)), ou formations courtes dans des écoles dédiées au développement web. Le diplôme joue surtout à l'embauche : ensuite, l'expérience, les projets réalisés et la maîtrise des technologies recherchées pèsent davantage sur le salaire.

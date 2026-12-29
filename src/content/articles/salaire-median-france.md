@@ -171,7 +171,7 @@ La catégorie socioprofessionnelle pèse encore plus. Un cadre gagne en moyenne 
 </div>
 </figure>
 
-Pour les cadres, l'Apec publie un vrai salaire médian : **54 000 € brut par an** en 2026, part variable comprise. Il était de 55 000 € en 2025, d'après le [Journal du Net](https://www.journaldunet.com/business/1557655-la-remuneration-mediane-des-cadres-du-prive-baisse-de-1-8-selon-l-apec/). Certains métiers font mieux, comme le montre le [salaire d'un expert-comptable](/salaire-expert-comptable/).
+Pour les cadres, l'Apec publie un vrai salaire médian : **54 000 € brut par an** en 2026, part variable comprise. Il était de 55 000 € en 2025, d'après le [Journal du Net](https://www.journaldunet.com/business/1557655-la-remuneration-mediane-des-cadres-du-prive-baisse-de-1-8-selon-l-apec/). Certains métiers font mieux, comme le montrent le [salaire d'un expert-comptable](/salaire-expert-comptable/) et le [salaire d'un ingénieur](/salaire-ingenieur/).
 
 ## Femmes et hommes : un écart de 4 à 22 % selon la méthode de calcul
 
