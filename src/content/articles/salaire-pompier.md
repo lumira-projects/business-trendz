@@ -111,7 +111,7 @@ Les gardes en caserne sont moins payées que les interventions. Elles donnent dr
 
 ## Combien gagne un pompier de Paris ?
 
-Un sapeur-pompier de Paris gagne [1 982 € brut par mois](https://www.sengager.fr/tous-nos-postes/sapeur-pompier-de-paris) après une première année de service, hors primes, pour un célibataire sans enfant. La brigade de sapeurs-pompiers de Paris (BSPP) est une unité militaire de l'armée de Terre : la solde remplace la grille des SDIS.
+Un sapeur-pompier de Paris gagne [1 982 € brut par mois](https://www.sengager.fr/tous-nos-postes/sapeur-pompier-de-paris) après une première année de service, hors primes, pour un célibataire sans enfant. La brigade de sapeurs-pompiers de Paris (BSPP) est une unité militaire de l'armée de Terre : la solde remplace la grille des SDIS, comme pour le [salaire d'un gendarme](/salaire-gendarme/).
 
 Le logement et les repas sont inclus, selon l'armée de Terre. S'y ajoutent 45 jours de permissions par an et une réduction de 75 % à la SNCF. Pour comparer avec un poste en SDIS, tenez compte de ces avantages : le brut seul ne suffit pas.
 
