@@ -40,7 +40,7 @@ Concrètement, l'acompte ne crée aucune dette. Il s'agit simplement de recevoir
 
 Le droit à l'acompte de l'article L3242-1 concerne les **salariés mensualisés**, c'est-à-dire la grande majorité des salariés en CDI ou en CDD payés au mois.
 
-Le même article exclut expressément quatre catégories de la mensualisation : les travailleurs à domicile, les travailleurs saisonniers, les travailleurs intermittents et les travailleurs temporaires (intérimaires). Ces salariés ne bénéficient donc pas de ce droit sur ce fondement.
+Le même article exclut expressément quatre catégories de la mensualisation : les travailleurs à domicile (par exemple pour un [travail d'emballage à domicile](/travail-a-domicile-emballage/)), les travailleurs saisonniers, les travailleurs intermittents et les travailleurs temporaires (intérimaires). Ces salariés ne bénéficient donc pas de ce droit sur ce fondement.
 
 Pour les salariés non mensualisés, la logique est différente : l'[article L3242-3](https://code.travail.gouv.fr/code-du-travail/l3242-3) impose que leur paie soit versée au moins deux fois par mois, à seize jours au plus d'intervalle. Le versement en deux fois est alors la règle, sans qu'il soit nécessaire de le demander.
 
