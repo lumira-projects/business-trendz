@@ -177,7 +177,7 @@ Il n'existe pas de statistique officielle sur la première année : la moyenne d
 
 ### Combien d'années d'études faut-il pour devenir orthophoniste ?
 
-Cinq ans après le baccalauréat, pour obtenir le certificat de capacité d'orthophoniste, qui a le [grade de master](https://www.mon-salaire-en-net.fr/blog/combien-gagne-vraiment-un-orthophoniste/). L'entrée dans les centres de formation est sélective et le nombre de places est fixé chaque année par décret. À l'hôpital public, le métier est classé en catégorie A.
+Cinq ans après le baccalauréat, pour obtenir le certificat de capacité d'orthophoniste, qui a le [grade de master](https://www.mon-salaire-en-net.fr/blog/combien-gagne-vraiment-un-orthophoniste/). L'entrée dans les centres de formation est sélective et le nombre de places est fixé chaque année par décret. À l'hôpital public, le métier est classé en catégorie A, ce qui est aussi le cas du psychologue (voir le [salaire d'un psychologue](/salaire-psychologue/)).
 
 ### Combien gagne une orthophoniste après 10 ou 20 ans à l'hôpital ?
 
