@@ -76,7 +76,7 @@ En contrat de professionnalisation, le salaire minimum va de 55 % du Smic pour u
 | 21 à 25 ans | 70 % (1 328,15 €) | 80 % (1 517,88 €) |
 | 26 ans et plus | Smic (1 897,35 €), ou 85 % du minimum conventionnel s'il est plus élevé | Même règle |
 
-Source : [fiche Service-Public.fr sur le contrat de professionnalisation](https://www.service-public.gouv.fr/particuliers/vosdroits/F15478). Comme pour l'apprentissage, le passage à 21 ans relève le salaire à partir du 1er jour du mois suivant l'anniversaire. Le passage de 25 à 26 ans, en revanche, ne modifie pas la rémunération en cours de contrat.
+Source : [fiche Service-Public.fr sur le contrat de professionnalisation](https://www.service-public.gouv.fr/particuliers/vosdroits/F15478). Comme pour l'apprentissage, le passage à 21 ans relève le salaire à partir du 1er jour du mois suivant l'anniversaire. Le passage de 25 à 26 ans, en revanche, ne modifie pas la rémunération en cours de contrat. Une branche peut prévoir mieux, comme le montre le [salaire d'une assistante dentaire](/salaire-assistante-dentaire/) en formation (90 % du Smic avant 26 ans).
 
 ### Apprentissage ou professionnalisation : quel contrat paie le mieux ?
 
