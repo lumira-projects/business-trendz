@@ -38,7 +38,7 @@ Le salaire net se situe entre 1 502 € et 1 701 € par mois au départ, selon 
 
 Ces repères viennent de la [comparaison entre crèche privée et hôpital de Salerya](https://salerya.fr/metiers/sante/auxiliaire-puericulture/creche-privee-vs-hopital/), qui reprend les salaires par profession de l'Insee pour le privé. La moyenne du privé est de [1 719 € net](https://salerya.fr/metiers/sante/auxiliaire-puericulture/) en 2025.
 
-Le [salaire médian en France](/salaire-median-france/) est de 2 238 € net dans le privé en 2025. Une auxiliaire de puériculture se situe donc nettement en dessous.
+Le [salaire médian en France](/salaire-median-france/) est de 2 238 € net dans le privé en 2025. Une auxiliaire de puériculture se situe donc nettement en dessous. Dans le privé, sa moyenne est aussi inférieure au salaire des [assistantes dentaires](/salaire-assistante-dentaire/) et métiers voisins (2 084 € net).
 
 ## Quelle est la grille de salaire dans la fonction publique ?
 
