@@ -62,7 +62,7 @@ Supposons qu'un entrepreneur souhaite s'associer avec trois autres personnes pou
 
 ### **EURL vs. EIRL : entrepreneuriat individuel**
 
-Un autre exemple pourrait être celui d’un entrepreneur souhaitant travailler seul. L'EURL lui permettrait de bénéficier d'une responsabilité limitée, avec des formalités administratives relativement simples. À contrario, une **EIRL** offrirait une responsabilisation similaire mais avec une possibilité accrue de séparation patrimoniale fixe via une déclaration d'affectation.
+Un autre exemple pourrait être celui d’un entrepreneur souhaitant travailler seul. L'EURL lui permettrait de bénéficier d'une responsabilité limitée, avec des formalités administratives relativement simples. L'**EIRL**, elle, n'est plus ouverte à la création depuis 2022 : l'entreprise individuelle sépare désormais automatiquement les patrimoines professionnel et personnel. Pour créer une société seul, le choix se fait [entre la SASU et l'EURL](/sasu-ou-eurl/).
 
 ## **Nombre de stakeholders et capital social nécessaire**
 
