@@ -151,4 +151,4 @@ Non, en libéral : [195 329 € par an en moyenne pour un chirurgien](https://ww
 
 ### Un chirurgien-dentiste est-il payé comme un chirurgien ?
 
-Non, ce sont deux professions distinctes, avec des études et des revenus différents. Un chirurgien-dentiste salarié du privé gagne [7 400 € net par mois en moyenne](https://www.insee.fr/fr/outil-interactif/5369554/salaires-par-profession-dans-le-secteur-prive) en 2025, en équivalent temps plein, selon l'Insee. La grille des praticiens hospitaliers citée plus haut ne décrit pas ce salaire.
+Non, ce sont deux professions distinctes, avec des études et des revenus différents. Un chirurgien-dentiste salarié du privé gagne [7 351 € net par mois en moyenne](https://www.insee.fr/fr/outil-interactif/5369554/salaires-par-profession-dans-le-secteur-prive) en 2025, en équivalent temps plein, selon l'Insee. À l'hôpital public, en revanche, la grille est la même : notre page sur le [salaire d'un dentiste](/salaire-dentiste/) compare les trois statuts.
