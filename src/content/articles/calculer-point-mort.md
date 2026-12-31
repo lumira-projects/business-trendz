@@ -104,7 +104,7 @@ Temps pour atteindre le point mort = 333.33 heures / 100 heures/mois ≈ 3.33 mo
 Atteindre le point mort a plusieurs implications importantes pour l'entreprise :
 
 -   Comprendre si le **modèle économique** actuel est viable.
--   Régler les stratégies de **prix** et les marges.
+-   Régler les stratégies de **prix** et les marges, à partir du [calcul de la marge commerciale](/calcul-marge-commerciale/).
 -   Optimiser les **coûts** et la structure des dépenses.
 -   Aider à définir des **objectifs financiers** réalistes et motivants.
 -   Guider les décisions relatives aux **investissements** futurs et expansions.
