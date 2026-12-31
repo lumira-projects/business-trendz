@@ -117,7 +117,7 @@ Plusieurs compléments s'ajoutent à cette base :
 - **Garde :** 422,03 € brut pour une nuit, un dimanche ou un jour férié.
 - **Temps de travail additionnel :** 335,60 € brut par période.
 
-En net, la moitié des médecins, dentistes et pharmaciens de l'hôpital public gagnaient plus de 6 614 € par mois en 2023, en équivalent temps plein. La médiane est de 6 851 € dans le privé à but non lucratif et de 5 960 € dans les cliniques privées, où beaucoup de médecins exercent en libéral. Ce chiffre de la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf) couvre toutes les spécialités.
+En net, la moitié des médecins, [dentistes](/salaire-dentiste/) et pharmaciens de l'hôpital public gagnaient plus de 6 614 € par mois en 2023, en équivalent temps plein. La médiane est de 6 851 € dans le privé à but non lucratif et de 5 960 € dans les cliniques privées, où beaucoup de médecins exercent en libéral. Ce chiffre de la [DREES](https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/ES%202026%20-%20Fiche%2008%20-%20Les%20salaires%20dans%20les%20%C3%A9tablissements%20de%20sant%C3%A9.pdf) couvre toutes les spécialités.
 
 ## Combien gagne un médecin généraliste débutant ?
 
