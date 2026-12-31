@@ -22,7 +22,7 @@ La **régulation** est le premier filtre. Pour commercialiser ses services en Fr
 
 Les **frais** déterminent la rentabilité long terme bien plus que la performance brute. Une étude classique montre que sur 30 ans, **1 % de frais annuels en moins peut représenter 25 à 30 % de capital final supplémentaire** sur un investissement en actions diversifié. La grille à scruter inclut le courtage, les droits de garde, les frais de change si l'on achète des actions américaines, les frais d'inactivité et le coût de retrait.
 
-La **fiscalité** dépend de l'enveloppe. Le PEA est un **Plan d'Épargne en Actions** : une enveloppe fiscale réservée aux résidents français permettant d'investir en actions européennes avec une exonération d'impôt sur le revenu après 5 ans de détention. Le compte-titres ordinaire (CTO) est soumis au prélèvement forfaitaire unique. Pour 2026, le PFU global passe à **31,4 % (12,8 % d'impôt sur le revenu + 18,6 % de prélèvements sociaux)** suite à la hausse de la CSG votée pour 2026.
+La **fiscalité** dépend de l'enveloppe, d'où l'intérêt de [comparer PEA et assurance-vie](/pea-ou-assurance-vie/) avant d'ouvrir un compte. Le PEA est un **Plan d'Épargne en Actions** : une enveloppe fiscale réservée aux résidents français permettant d'investir en actions européennes avec une exonération d'impôt sur le revenu après 5 ans de détention. Le compte-titres ordinaire (CTO) est soumis au prélèvement forfaitaire unique. Pour 2026, le PFU global passe à **31,4 % (12,8 % d'impôt sur le revenu + 18,6 % de prélèvements sociaux)** suite à la hausse de la CSG votée pour 2026.
 
 ## Comparatif des 8 meilleurs sites pour investir en bourse en 2026
 
