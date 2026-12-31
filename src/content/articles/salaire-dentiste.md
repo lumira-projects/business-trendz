@@ -142,7 +142,7 @@ Le dentiste, en moyenne et à source égale. En 2024, l'UNASA relève [107 474 �
 
 ### Quel type de dentiste gagne le plus ?
 
-L'orthodontiste, parmi les catégories suivies par l'UNASA. Son bénéfice moyen atteint [200 382 € en 2024](https://angak.fr/wp-content/uploads/2025/07/2024_Statistiques_UNASA.pdf), contre 107 474 € pour les chirurgiens-dentistes, comptés à part. L'échantillon est toutefois réduit : 37 cabinets d'orthodontie.
+L'[orthodontiste](/salaire-orthodontiste/), parmi les catégories suivies par l'UNASA. Son bénéfice moyen atteint [200 382 € en 2024](https://angak.fr/wp-content/uploads/2025/07/2024_Statistiques_UNASA.pdf), contre 107 474 € pour les chirurgiens-dentistes, comptés à part. L'échantillon est toutefois réduit : 37 cabinets d'orthodontie.
 
 ### Combien gagne un interne en odontologie ?
 
@@ -150,4 +150,4 @@ Un interne touche [1 617 € brut par mois la première année](https://www.juri
 
 ### Combien d'années d'études faut-il pour devenir dentiste ?
 
-[Six ans après le bac](https://www.onisep.fr/ressources/univers-metier/metiers/chirurgien-dentiste-chirurgienne-dentiste), pour obtenir le diplôme d'État de docteur en chirurgie dentaire. L'inscription à l'Ordre national des chirurgiens-dentistes est ensuite obligatoire pour exercer. Une spécialité comme l'orthodontie demande ensuite [trois ans d'internat](https://www.letudiant.fr/metiers/secteur/medical/orthodontiste.html).
+[Six ans après le bac](https://www.onisep.fr/ressources/univers-metier/metiers/chirurgien-dentiste-chirurgienne-dentiste), pour obtenir le diplôme d'État de docteur en chirurgie dentaire. L'inscription à l'Ordre national des chirurgiens-dentistes est ensuite obligatoire pour exercer. L'orthodontie demande [huit ans au total](https://www.onisep.fr/ressources/univers-metier/metiers/orthodontiste), internat compris.
