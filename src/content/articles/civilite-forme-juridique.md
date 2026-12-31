@@ -2,7 +2,7 @@
 title: "Forme juridique : L’erreur qui peut détruire votre entreprise !"
 description: "Forme juridique : comment ce choix engage votre responsabilité, vos obligations fiscales et sociales, le capital requis et l'avenir de votre entreprise."
 pubDate: "2024-10-01T17:27:44.000Z"
-updatedDate: "2024-10-02T13:31:35.000Z"
+updatedDate: "2026-12-31T00:00:00.000Z"
 author: "François Aublin"
 categories:
   - "Business"
@@ -26,7 +26,7 @@ Il existe plusieurs formes juridiques disponibles pour les entreprises en France
 -   **SAS (Société par Actions Simplifiée)**
 -   **EURL (Entreprise Unipersonnelle à Responsabilité Limitée)**
 -   **Entreprise Individuelle (EI)**
--   **Responsabilité Limitée (EIRL)**
+-   **SASU (Société par Actions Simplifiée Unipersonnelle)**
 
 ## **L'influence de la forme juridique sur la responsabilité**
 
@@ -36,9 +36,9 @@ Chaque structure juridique impose différents niveaux de responsabilité aux ent
 
 Dans une SARL ou une SAS, la responsabilité des associés est limitée au montant de leurs apports. En cas de dettes importantes, leur patrimoine personnel n'est généralement pas mis en jeu, sauf en cas de faute grave de gestion.
 
-### **Responsabilité illimitée**
+### **Entreprise individuelle : des patrimoines séparés**
 
-Pour une **entreprise individuelle (EI)**, l'entrepreneur est totalement responsable des dettes de l'entreprise. S'il ne protège pas suffisamment son patrimoine personnel, il risque de lourdes conséquences financières.
+Pour une **entreprise individuelle (EI)**, les patrimoines professionnel et personnel sont [séparés automatiquement](https://entreprendre.service-public.gouv.fr/vosdroits/F36354) depuis le 15 mai 2022. Les créanciers professionnels ne peuvent en principe saisir que le patrimoine professionnel. Cette protection a des limites : l'entrepreneur peut y renoncer au profit d'un créancier, et l'administration fiscale ou les organismes sociaux peuvent saisir ses biens personnels dans certains cas, notamment en cas de fraude.
 
 ## **Obligations fiscales et sociales selon la forme juridique**
 
@@ -50,7 +50,11 @@ Les entreprises individuelles sont soumises à l'impôt sur le revenu tandis que
 
 ### **Régime social**
 
-Les dirigeants de SARL sont soumis au régime social des travailleurs indépendants (RSI), alors que ceux de SAS relèvent du **régime général de la sécurité sociale**. Chacun présente des avantages et des inconvénients en termes de coût et de couverture sociale. Cette distinction tient au [statut de mandataire social du dirigeant](/difference-mandant-mandataire/), dont le régime varie selon la forme juridique choisie.
+Le gérant majoritaire d'une SARL est [affilié au régime des travailleurs indépendants](https://www.justice.fr/fiche/cotisations-sociales-societe-responsabilite-limitee-sarl-faut-savoir). Le gérant minoritaire ou égalitaire et le président de SAS sont [assimilés salariés](https://bpifrance-creation.fr/encyclopedie/statut-du-dirigeant-son-conjoint/regime-social-du-dirigeant/statut-social-du-dirigeant) et relèvent du **régime général de la Sécurité sociale**.
+
+Le RSI, l'ancien régime des indépendants, a été [supprimé le 1er janvier 2018](https://www.entreprises.cci-paris-idf.fr/web/formalites/consequences-suppression-rsi). Ses missions ont été reprises par l'Urssaf pour les cotisations, la CPAM pour l'assurance maladie et la Carsat pour la retraite.
+
+Chaque statut présente des avantages et des inconvénients en termes de coût et de couverture sociale. Cette distinction tient au [statut de mandataire social du dirigeant](/difference-mandant-mandataire/), dont le régime varie selon la forme juridique choisie.
 
 ## **Exemples pratiques de l'impact du choix de la forme juridique**
 
@@ -60,9 +64,11 @@ L’impact du choix de la forme juridique peut être illustré à travers des ex
 
 Supposons qu'un entrepreneur souhaite s'associer avec trois autres personnes pour créer une entreprise. La SARL offre une gouvernance plus rigide avec des statuts relativement fixes, tandis que la SAS permet une grande flexibilité dans la rédaction des statuts, permettant une adaptation sur mesure des pouvoirs et responsabilités.
 
-### **EURL vs. EIRL : entrepreneuriat individuel**
+### **Entreprise individuelle ou EURL : entreprendre seul**
 
-Un autre exemple pourrait être celui d’un entrepreneur souhaitant travailler seul. L'EURL lui permettrait de bénéficier d'une responsabilité limitée, avec des formalités administratives relativement simples. L'**EIRL**, elle, n'est plus ouverte à la création depuis 2022 : l'entreprise individuelle sépare désormais automatiquement les patrimoines professionnel et personnel. Pour créer une société seul, le choix se fait [entre la SASU et l'EURL](/sasu-ou-eurl/).
+Un autre exemple pourrait être celui d’un entrepreneur souhaitant travailler seul. L'EURL lui permettrait de bénéficier d'une responsabilité limitée, avec des formalités administratives relativement simples. L'entreprise individuelle est une autre possibilité, sans création de société.
+
+L'ancien statut d'EIRL [ne peut plus être créé depuis la loi du 14 février 2022](https://entreprendre.service-public.gouv.fr/vosdroits/F31498), mais les EIRL existantes poursuivent leur activité. Pour créer une société seul, le choix se fait [entre la SASU et l'EURL](/sasu-ou-eurl/).
 
 ## **Nombre de stakeholders et capital social nécessaire**
 
