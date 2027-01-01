@@ -9,7 +9,7 @@ categories:
   - "Finance"
 heroImage: "/uploads/2027/01/salaire-secretaire-medicale.webp"
 heroImageAlt: "Jeune secrétaire médicale en gilet beige, souriante, rangeant un dossier sur une étagère derrière le comptoir d'accueil d'un cabinet"
-readingTime: 6
+readingTime: 8
 ---
 
 Une secrétaire médicale gagne au minimum de 2 033 € à 2 566 € brut par mois dans un cabinet qui applique la nouvelle grille de la branche, signée le 3 décembre 2026. À l'hôpital public, une titulaire débute à environ 2 139 € brut avec le complément issu du Ségur de la santé.
