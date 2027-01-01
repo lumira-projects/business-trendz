@@ -16,7 +16,7 @@ Une ATSEM titulaire à temps complet débute à 1 897,35 € brut par mois, soit
 
 Le salaire de départ correspond exactement au SMIC de décembre 2026. La grille officielle commence plus bas, à 1 806,66 €, et la commune verse la différence.
 
-Les ATSEM, agents territoriaux spécialisés des écoles maternelles, sont employées par la commune et non par l'Éducation nationale. Leur paie dépend donc de la grille nationale, des primes votées par la mairie et du temps de travail prévu au contrat.
+Les ATSEM, agents territoriaux spécialisés des écoles maternelles, sont employées par la commune et non par l'Éducation nationale, à la différence des AESH, dont le [salaire suit une grille de l'État](/salaire-aesh/). Leur paie dépend donc de la grille nationale, des primes votées par la mairie et du temps de travail prévu au contrat.
 
 ## Quel est le salaire net d'une ATSEM par mois ?
 
