@@ -40,7 +40,7 @@ Dans la même base de l'Insee, les aides-soignants du privé gagnent 2 200 € n
 
 ## Quel est le salaire minimum d'un ambulancier dans le privé ?
 
-Il est de 12,51 € brut de l'heure pour un auxiliaire et de 12,79 € pour un diplômé d'État qui travaille en ambulance. Les entreprises de transport sanitaire appliquent la convention collective des transports routiers (IDCC 16), qui prévoit trois niveaux :
+Il est de 12,51 € brut de l'heure pour un auxiliaire et de 12,79 € pour un diplômé d'État qui travaille en ambulance. Les entreprises de transport sanitaire appliquent la convention collective des transports routiers (IDCC 16), la même que pour le [salaire d'un chauffeur poids lourd](/salaire-chauffeur-poids-lourd/). Pour les ambulanciers, elle prévoit trois niveaux :
 
 | Niveau | Profil | Minimum à l'embauche | Après 2 ans | Après 5 ans | Après 10 ans | Après 15 ans |
 |---|---|---|---|---|---|---|
