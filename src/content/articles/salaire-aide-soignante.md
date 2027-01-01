@@ -101,7 +101,7 @@ Pour ceux qui aspirent à des postes à responsabilités accrues, la fonction de
 
 ### **Passage au rôle de secrétaire médicale**
 
-Passer à un poste administratif tel que **secrétaire médicale** peut offrir des salaires intermédiaires tout en diminuant les contraintes physiques liées au métier d’aide-soignante. À temps plein, le salaire part au minimum du SMIC, soit 1 897,35 € brut par mois.
+Passer à un poste administratif tel que [secrétaire médicale](/salaire-secretaire-medicale/) peut offrir des salaires intermédiaires tout en diminuant les contraintes physiques liées au métier d’aide-soignante. À temps plein, le salaire part au minimum du SMIC, soit 1 897,35 € brut par mois.
 
 ## **Comparaison géographique**
 
